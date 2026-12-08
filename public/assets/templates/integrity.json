@@ -1,0 +1,98 @@
+{
+  "01-blank-a4-portrait.pmd": {
+    "bytes": 28160,
+    "sha256": "eefdb42e549770021eb873ebecefd6a9d5082e06151f163bb1f7142af4918cea"
+  },
+  "02-blank-a3-portrait.pmd": {
+    "bytes": 28160,
+    "sha256": "6b6175dbd473939b023b70d2d4bb73b7c2cecce26ef262f2cf4ee6448bdab73c"
+  },
+  "03-blank-a5-portrait.pmd": {
+    "bytes": 28160,
+    "sha256": "110cfd09ca4e68be4d5316e07106458d7add032f140b4c92ac21943fbe3e91c8"
+  },
+  "04-blank-tabloid.pmd": {
+    "bytes": 28160,
+    "sha256": "c8306e01fb78f3a96344f42d1a096662f7431f9649a5122745353b493018097b"
+  },
+  "05-blank-letter-portrait.pmd": {
+    "bytes": 28160,
+    "sha256": "cf6f71643bf464e468cda227bb2807ce255bc8cfac27a32233ae6b75bb4c41dc"
+  },
+  "06-blank-legal-portrait.pmd": {
+    "bytes": 28160,
+    "sha256": "70a0fdf64c7d22e77c0be52a26b32ab70877a95ff646674edaf589b4a3df2e1d"
+  },
+  "07-blank-b5.pmd": {
+    "bytes": 28160,
+    "sha256": "2dc7164f056bd9effcb83460dafa8d21dc2e7626e3862fdfc67474b9e351fbff"
+  },
+  "08-blank-custom-173x241mm.pmd": {
+    "bytes": 28160,
+    "sha256": "25434b85d2fe13857e20b983775d6fd7e7685283d87c0e37230ac77fc65284b1"
+  },
+  "26-blank-browser-small-500x335.pmd": {
+    "bytes": 28160,
+    "sha256": "c97d3d0bcdc73bcf1c724b112ae7e5590e6a4cb1d199f6df42587e2b7e1b837a"
+  },
+  "27-blank-browser-large-600x450.pmd": {
+    "bytes": 28160,
+    "sha256": "9537bfd5895efaf24bd822692a5aa39e7f415e34a1f1f50141053487c69c252f"
+  },
+  "28-blank-640x480.pmd": {
+    "bytes": 28160,
+    "sha256": "3b785405d42c34e3906e9eda0917625fdc170c2a8e5e949401dd8c9a5fa6149c"
+  },
+  "29-blank-svga-slide-800x600.pmd": {
+    "bytes": 28160,
+    "sha256": "b20215e062ff3f5f675cec8b20fc7e553735a973365d7c742f37cdbad9b5576c"
+  },
+  "30-blank-1024x768.pmd": {
+    "bytes": 28160,
+    "sha256": "1dee974018fc51bc04fb5ec0f36db55758898690deb6f9eb110720632a58811e"
+  },
+  "31-blank-ntsc-video-648x486.pmd": {
+    "bytes": 28160,
+    "sha256": "83373cebaae85780ad64ca71428333aba3711b435b3b1620f070bdd002feedfb"
+  },
+  "32-blank-pal-video-768x576.pmd": {
+    "bytes": 28160,
+    "sha256": "357baffd2bdba7611ca9f84cb258fd27e708a9b06abf26f1e50e52f6a32544c4"
+  },
+  "33-blank-magazine.pmd": {
+    "bytes": 28160,
+    "sha256": "a6310f4a13aec85565131c11be6a240cd1ec6e734e2dde192676de89e85f0856"
+  },
+  "34-blank-magazine-narrow.pmd": {
+    "bytes": 28160,
+    "sha256": "9a05e3882ceacf4de7855acd0329ba85a3cd9127d46586004796ec6c9ff557f9"
+  },
+  "35-blank-magazine-wide.pmd": {
+    "bytes": 28160,
+    "sha256": "f877621c1c8e10d367fd3d265745bc0d218a0bbe1fc55c91624010d2fbb8f91f"
+  },
+  "36-blank-magazine-broad.pmd": {
+    "bytes": 28160,
+    "sha256": "e3fa3d28403ba80e91298b4a7eae1d1ed8ec4092bb356a7a0e19bbf30749fd98"
+  },
+  "37-blank-compact-disc.pmd": {
+    "bytes": 28160,
+    "sha256": "fa8e07b8522771d501c3247b9a852407d73c5a49cccea28c6ccbeb22192865ec"
+  },
+  "38-blank-letterhalf.pmd": {
+    "bytes": 28160,
+    "sha256": "54978dfc96939ca394b042f0f296a7dc27ef68b01d790bfe837852a1797f190f"
+  },
+  "39-blank-legalhalf.pmd": {
+    "bytes": 28160,
+    "sha256": "a01365f26f24f3c5e4cd93939e9c64c5c4fe263da63a1b7861b5ce90d89fd0f8"
+  },
+  "blank-sizes.json": {
+    "bytes": 1019,
+    "sha256": "6720db473328b32f414b9baff86d0532dbc9f9b571ad6ed3b67d3c3505c0ec97"
+  },
+  "image-layout.bin": {
+    "bytes": 29696,
+    "sha256": "7229211e4355fc45c5240680f777eeded26d58404afe22cc8279632e260a3e29"
+  }
+}

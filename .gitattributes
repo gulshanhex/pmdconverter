@@ -1,0 +1,12 @@
+# Keep bundled third-party/runtime assets out of GitHub's project-language statistics.
+public/assets/pdfjs/** linguist-vendored
+public/assets/templates/** linguist-generated
+public/media/** linguist-generated
+
+# Treat binary fixtures as generated project assets, not source languages.
+*.pmd linguist-generated
+*.wasm linguist-vendored
+*.bcmap linguist-vendored
+*.pfb linguist-vendored
+*.ttf linguist-vendored
+*.icc linguist-vendored

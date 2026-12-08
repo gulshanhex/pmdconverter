@@ -1,0 +1,49 @@
+{
+  "name": "pmd-converter",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Browser-local PDF and image to Adobe PageMaker 7 PMD converter with a reusable JavaScript API and CLI.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gulshanhex/pmdconverter.git"
+  },
+  "homepage": "https://pmdconverter.app",
+  "bugs": {
+    "url": "https://github.com/gulshanhex/pmdconverter/issues"
+  },
+  "files": ["cli/", "src/", "public/assets/", "LICENSE", "README.md", "THIRD_PARTY.md", "CHANGELOG.md"],
+  "keywords": [
+    "pdf",
+    "pmd",
+    "pagemaker",
+    "adobe-pagemaker",
+    "ole2",
+    "cfb",
+    "browser",
+    "pdfjs"
+  ],
+  "type": "module",
+  "bin": {
+    "pmd-converter": "./cli/pmd-converter.mjs"
+  },
+  "types": "./src/converter.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/converter.d.ts",
+      "default": "./src/converter.js"
+    },
+    "./writer": "./src/lib/pmd/cfb.js",
+    "./image-writer": "./src/lib/pmd/image-publication.js",
+    "./geometry": "./src/lib/pmd/geometry.js",
+    "./tiff": "./src/lib/image/tiff.js",
+    "./jpeg": "./src/lib/image/jpeg.js",
+    "./zip": "./src/features/converter/zip.js"
+  },
+  "engines": {
+    "node": ">=24.22.3 <25"
+  },
+  "scripts": { "test": "node --test", "cli": "node cli/pmd-converter.mjs", "check": "npm test" },
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}
