@@ -1,147 +1,148 @@
 # PMD Converter
 
-Open-source MIT-licensed tools for converting images and PDF pages into Adobe PageMaker 7 `.pmd` publications. The reusable JavaScript module is separate from the Astro website, so other projects can use the engine or build their own UI in any language.
+A local PageMaker 7 toolbox: a color terminal dashboard, PDF/image conversion, batch ZIP, 22 blank templates, PMD inspection, and a browser workspace with Design Studio. Source code is MIT licensed.
 
-## Fastest install: curl on Linux or macOS
+![The interactive PMD Converter dashboard](docs/screenshots/cli-dashboard.png)
 
-The installer needs internet only once. After installation, the command runs locally.
+## Install with visible progress
 
-```bash
+Install Node.js **24.22.3 or newer**, npm, and Git first. Internet is needed for the first installation. **The installed CLI, JavaScript API, local web app and local Design Studio work offline.** The hosted PWA separately verifies its online engine before conversion/export.
+
+macOS / Linux:
+
+```sh
 curl -fsSL https://raw.githubusercontent.com/gulshanhex/pmdconverter/main/install.sh | bash
 export PATH="$HOME/.local/bin:$PATH"
 pmd-converter
 ```
 
-The installer clones this repository into `~/.local/share/pmd-converter`, runs `npm install`, and creates `~/.local/bin/pmd-converter`. It requires Node.js 24 and npm for the one-time installation.
+The installer prints four numbered steps, dependency output, verification results, a version number and **INSTALLATION COMPLETE**. A failed step exits with an error and does not print a success message. An existing non-Git install directory is never deleted.
 
-## Android phone with Termux
+From a Git checkout (all platforms):
 
-Termux is supported. Install the runtime once, then use the same terminal UI on the phone:
-
-```bash
-pkg update && pkg install nodejs git python curl
-curl -fsSL https://raw.githubusercontent.com/gulshanhex/pmdconverter/main/install.sh | bash
-export PATH="$HOME/.local/bin:$PATH"
-pmd-converter
-```
-
-For files in Android shared storage, run `termux-setup-storage`, then use paths such as `/sdcard/Download/input.png`. The standalone browser tool is available at `http://127.0.0.1:8765/web/` after `./start-web.sh 8765`. See [docs/termux.md](./docs/termux.md).
-
-## Install from GitHub manually
-
-```bash
+```sh
 git clone https://github.com/gulshanhex/pmdconverter.git
 cd pmdconverter
-npm install
-pmd-converter
+node scripts/setup.mjs
+npm run cli
 ```
 
-You can also install the local package globally:
+Setup prints elapsed times and a “Still running” heartbeat for slow steps. Its default launcher is `npm run cli`; cloning/installing locally does not automatically put `pmd-converter` on PATH. To install that global command:
 
-```bash
-npm install -g .
-pmd-converter
+```sh
+npm install --global . --foreground-scripts
+pmd-converter doctor
 ```
 
-For Windows PowerShell, download `install.ps1` from this repository and run it from an elevated or user PowerShell session:
+Windows PowerShell:
 
 ```powershell
 irm https://raw.githubusercontent.com/gulshanhex/pmdconverter/main/install.ps1 | iex
 ```
 
-## Terminal UI
+Or run `install.cmd` inside a checkout. The PowerShell installer shows its actual command path and tells you when that folder needs adding to PATH.
 
-Run the command without arguments. A guided terminal menu opens:
+![Actual setup output with completed checks](docs/screenshots/cli-setup.png)
 
-```bash
-pmd-converter
+## Your terminal toolbox
+
+Run `pmd-converter` or `pmdconverter` for the same arrow-key dashboard. Both command names are installed by npm and the remote installers. Enter chooses a tool; Ctrl+C cancels. Colors respect `NO_COLOR` / `--no-color`; redirected commands use plain text.
+
+| Tool | Command |
+| --- | --- |
+| Guided dashboard | `pmd-converter` |
+| PDF or image conversion | `pmd-converter convert input.pdf -o pages.zip` |
+| Batch files | `pmd-converter convert a.png b.jpg -o images.zip` |
+| Selected PDF pages | `pmd-converter convert book.pdf --pages 1-3,5 --out-dir pages` |
+| Blank presets | `pmd-converter templates` |
+| Save a blank PMD | `pmd-converter templates a4-portrait -o blank.pmd` |
+| Inspect container/dimensions | `pmd-converter inspect design.pmd` |
+| Local browser workspace | `pmd-converter web` |
+| Open local Design Studio | `pmd-converter studio` |
+| Installation checks | `pmd-converter doctor` |
+
+The original `pmd-converter input.png --output output.pmd` syntax still works. Use `--dpi auto` or `24..300`, `--quality 1..100`, `--preset a4-portrait`, and `--placement margins|uniform|full|template`. Existing output files need `--force` to replace. `--json` returns one final machine-readable result and uses a nonzero exit code on failure.
+
+Encrypted PDFs: use the dashboard’s masked password prompt, or set `PMD_PASSWORD` in your process environment. Passwords are not put in command-line arguments. A multi-page PDF needs ZIP output or an output folder; each page produces a separate PMD.
+
+## Local browser workspace and Design Studio
+
+```sh
+pmd-converter web
+# or: npm run web
+# or: ./start-web.sh 4177
+pmd-converter studio --port 4178 --no-open
 ```
 
-Choose image conversion, enter the input path, output path, optional DPI, and JPEG quality. The existing direct command remains available:
+Open the printed `http://127.0.0.1:PORT/` URL; Studio lives at `/studio/`. Keep the terminal running. There is no Astro build or Python server required on the installed machine. The server listens on loopback only and does not accept document uploads. `--no-open` is useful over SSH and in Termux.
 
-```bash
-pmd-converter ./input.png --output ./output.pmd --dpi 150 --quality 92
-```
+![The local browser workspace](docs/screenshots/local-web.png)
 
-Useful checks:
+The release contains a built snapshot of the [site repository](https://github.com/gulshanhex/pmdconverter-site). Its installed runtime skips the hosted online verification and service worker. Drafts autosave in IndexedDB for that browser, host and port. Keep the same port to return to drafts; use **Download project backup** to transfer projects between origins or devices.
 
-```bash
-pmd-converter --help
-pmd-converter --version
-```
+Design Studio supports ten publication categories, independent pages/sides, text, imported images, shapes, numeric positioning, dragging/resizing, layer order, undo/redo, guides and preview. A two-sided visiting card exports `front.pmd` and `back.pmd` in a ZIP. **The Studio draft keeps editable elements; every exported PMD page contains one image.** Ready-made artwork is future work; the versioned catalog foundation and contributor example are in the site repo.
 
-## Standalone web tool without Astro
+The small HTML/CSS/JS converter under `public/tool/` is retained as a fallback for source development. The older `web/` entry point remains available for compatibility; the supported launcher is `pmd-converter web`.
 
-The repository includes a plain HTML/CSS/JavaScript tool under `web/`. It uses the reusable browser module directly and does not require Astro.
+## JavaScript APIs
 
-```bash
-git clone https://github.com/gulshanhex/pmdconverter.git
-cd pmdconverter
-npm install
-./start-web.sh
-```
-
-Open `http://localhost:8000/web/`. Use `python3 -m http.server 8000 --directory .` if the shell script is not executable. PDF and image conversion runs in the browser, and files are not uploaded by this standalone tool.
-
-## Python bridge
-
-The Python package provides a Python-friendly command and function while reusing the tested PMD engine installed by the GitHub/Node setup:
-
-```bash
-cd pmdconverter
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install ./python
-python -m pmd_converter ./input.png --output ./output.pmd
-```
-
-Python code can call the same tool:
-
-```python
-from pmd_converter import convert_image
-convert_image("input.png", "output.pmd", dpi=150, quality=92)
-```
-
-The Python bridge expects `pmd-converter` to be available on `PATH`. This keeps the binary writer in one tested implementation while making the tool easy to call from Python scripts.
-
-## JavaScript browser API
+Browser (serve the bundled `public/assets/pdfjs/` and `public/assets/templates/` on the same origin):
 
 ```js
 import { openPdf, convertImageToPmd } from 'pmd-converter';
-
-const pdf = await openPdf(file, {
-  pdfjsPath: '/assets/pdfjs/pdf.mjs',
-  templatesPath: '/assets/templates/'
-});
+const pdf = await openPdf(file, { pdfjsPath: '/assets/pdfjs/', templatesPath: '/assets/templates/' });
 try {
   const result = await pdf.convertPage(1);
-  const blob = new Blob([result.bytes], { type: 'application/octet-stream' });
+  // result.bytes is a Uint8Array publication.
 } finally {
   await pdf.close();
 }
 ```
 
-The package also exports `convertImageToPmd`, `buildZip`, TypeScript declarations, and low-level writer, geometry, image encoder, and ZIP subpaths.
+Node, without a browser or server:
 
-## Verify a checkout
+```js
+import { openPdfNode, convertImageNode } from 'pmd-converter/node';
+import { writeFile } from 'node:fs/promises';
+const result = await convertImageNode('photo.jpg', { dpiPreset: 150 });
+await writeFile('photo.pmd', result.bytes);
+const pdf = await openPdfNode('book.pdf');
+try {
+  const page = await pdf.convertPage(1);
+  await writeFile('page-1.pmd', page.bytes);
+} finally {
+  await pdf.close();
+}
+```
 
-```bash
+The browser and Node APIs share rendering/export logic and the binary writer. Node uses PDF.js’s legacy build and native canvas; image decoding applies EXIF orientation before choosing the page geometry. No API call performs hosted online verification.
+
+## Python and Termux
+
+The existing [Python bridge](python/README.md) calls the installed CLI; its `convert_image` interface is preserved. See [Termux notes](docs/termux.md) for Android setup and native-module considerations.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install ./python
+python -m pmd_converter input.png --output output.pmd
+```
+
+## Verify or rebuild a release
+
+```sh
+npm ci --foreground-scripts
 npm run check
-npm run cli -- --help
+npm run doctor
 python3 -m py_compile python/pmd_converter/*.py
 ```
 
-Browser PDF conversion needs `public/assets/pdfjs/` and `public/assets/templates/` served from the same origin over HTTPS or localhost.
+The checked-in local app is generated from the companion site. To refresh it after building that repo:
 
-## Related projects and documentation
+```sh
+npm run bundle:web -- ../pmdconverter-site/dist
+```
 
-- Module and tools: https://github.com/gulshanhex/pmdconverter
-- Site source: https://github.com/gulshanhex/pmdconverter-site
-- Hosted site: https://pmdconverter.app
-- Site installation tutorial: https://pmdconverter.app/tutorials/cli/
-- Python bridge reference: [python/README.md](./python/README.md)
-- Architecture: [docs/architecture.md](./docs/architecture.md)
+See [architecture](docs/architecture.md), [installation troubleshooting](docs/installation.md), and [verification / changed-file map](docs/verification.md). Tests validate rendered output and PMD container geometry. Native Adobe PageMaker opening requires a machine running PageMaker 7 and is not implied by a passing binary test.
 
-## License
-
-MIT. See [LICENSE](./LICENSE) and [THIRD_PARTY.md](./THIRD_PARTY.md).
+MIT. Bundled assets and native dependencies retain their own licenses; see [THIRD_PARTY.md](THIRD_PARTY.md).

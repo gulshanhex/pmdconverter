@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# AI-readable site context
+Manus: https://pmdconverter.app/llm.txt
+LLM: https://pmdconverter.app/llm.txt
+Sitemap: https://pmdconverter.app/sitemap.xml

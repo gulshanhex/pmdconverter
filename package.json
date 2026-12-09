@@ -1,8 +1,8 @@
 {
   "name": "pmd-converter",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "license": "MIT",
-  "description": "Browser-local PDF and image to Adobe PageMaker 7 PMD converter with a reusable JavaScript API and CLI.",
+  "description": "Local PDF and image to PageMaker PMD toolkit: interactive terminal, browser app, reusable API.",
   "repository": {
     "type": "git",
     "url": "https://github.com/gulshanhex/pmdconverter.git"
@@ -15,15 +15,20 @@
     "cli/",
     "src/",
     "public/assets/",
-    "web/",
-    "python/",
-    "install.sh",
-    "install.ps1",
-    "start-web.sh",
     "LICENSE",
     "README.md",
     "THIRD_PARTY.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "public/tool/",
+    "scripts/",
+    "docs/",
+    "install.sh",
+    "install.cmd",
+    "web/",
+    "python/",
+    "install.ps1",
+    "start-web.sh",
+    "public/app/"
   ],
   "keywords": [
     "pdf",
@@ -37,7 +42,8 @@
   ],
   "type": "module",
   "bin": {
-    "pmd-converter": "./cli/pmd-converter.mjs"
+    "pmd-converter": "./cli/pmd-converter.mjs",
+    "pmdconverter": "./cli/pmd-converter.mjs"
   },
   "types": "./src/converter.d.ts",
   "exports": {
@@ -50,19 +56,35 @@
     "./geometry": "./src/lib/pmd/geometry.js",
     "./tiff": "./src/lib/image/tiff.js",
     "./jpeg": "./src/lib/image/jpeg.js",
-    "./zip": "./src/features/converter/zip.js"
+    "./zip": "./src/features/converter/zip.js",
+    "./pdf-page": "./src/features/converter/export-page.js",
+    "./pdf-loader": "./src/features/converter/pdf-loader.js",
+    "./templates": "./src/features/converter/template-assets.js",
+    "./template-slugs": "./src/features/converter/template-slugs.js",
+    "./blank": "./src/features/converter/blank.js",
+    "./page-sizing": "./src/features/image-converter/page-sizing.js",
+    "./node": {
+      "types": "./src/node.d.ts",
+      "default": "./src/node.js"
+    }
   },
   "engines": {
-    "node": ">=24.22.3 <25"
+    "node": ">=24.22.3"
   },
   "scripts": {
     "test": "node --test",
     "cli": "node cli/pmd-converter.mjs",
     "check": "npm test",
+    "setup": "node scripts/setup.mjs",
+    "web": "node cli/pmd-converter.mjs web",
+    "doctor": "node cli/pmd-converter.mjs doctor",
     "start": "node cli/pmd-converter.mjs",
-    "web": "./start-web.sh"
+    "bundle:web": "node scripts/bundle-site.mjs"
   },
   "dependencies": {
+    "@clack/prompts": "1.9.0",
+    "@napi-rs/canvas": "1.2.1",
+    "pdfjs-dist": "6.5.438",
     "sharp": "0.35.6"
   }
 }

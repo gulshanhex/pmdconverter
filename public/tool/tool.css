@@ -1,0 +1,266 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f6fb;
+  color: #1a2540;
+  font: 15px/1.6 system-ui;
+  display: flex;
+  min-height: 100vh;
+}
+aside {
+  width: 260px;
+  background: #17233b;
+  color: #edf3ff;
+  padding: 36px 25px;
+  position: fixed;
+  inset: 0 auto 0 0;
+}
+.brand {
+  font-size: 21px;
+  font-weight: 800;
+  color: inherit;
+  text-decoration: none;
+}
+.muted {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: #9aabc9;
+  margin-top: 18px;
+}
+nav {
+  display: grid;
+  gap: 10px;
+  margin-top: 45px;
+}
+button,
+a {
+  touch-action: manipulation;
+}
+nav button,
+nav a {
+  font: inherit;
+  text-align: left;
+  border: 0;
+  background: none;
+  color: #b5c4de;
+  border-radius: 10px;
+  padding: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+nav .active {
+  background: #2b4165;
+  color: white;
+}
+.aside-foot {
+  position: absolute;
+  bottom: 35px;
+  color: #cad7eb;
+  font-size: 13px;
+}
+.aside-foot small {
+  color: #90a4c5;
+}
+.dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #89dfb1;
+  margin-right: 6px;
+}
+main {
+  margin-left: 260px;
+  padding: 35px 6vw;
+  max-width: 1300px;
+  width: 100%;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.tag {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  font-weight: 800;
+  color: #5273a1;
+}
+h1 {
+  font-size: clamp(38px, 5vw, 68px);
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+  font-weight: 750;
+  margin: 50px 0 20px;
+}
+h1 span {
+  color: #537fea;
+}
+.lead {
+  color: #61718c;
+  font-size: 17px;
+}
+section {
+  background: white;
+  border: 1px solid #dce3ef;
+  border-radius: 18px;
+  padding: 26px;
+  margin-top: 38px;
+  box-shadow: 0 10px 35px #1c335408;
+}
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+h2 {
+  font-size: 20px;
+  margin: 0 0 18px;
+}
+.drop {
+  border: 1px dashed #9db3d8;
+  background: #f5f8ff;
+  border-radius: 12px;
+  padding: 30px;
+  display: grid;
+  text-align: center;
+  cursor: pointer;
+}
+.drop strong {
+  font-size: 19px;
+  color: #3769bf;
+}
+.drop span {
+  font-size: 13px;
+  color: #71829f;
+}
+.drop input {
+  margin: 18px auto 0;
+  max-width: 100%;
+}
+.settings {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 24px 0;
+}
+label {
+  font-size: 12px;
+  font-weight: 650;
+}
+input,
+select {
+  font: inherit;
+  background: transparent;
+  color: inherit;
+  padding: 10px;
+  border: 1px solid #bdcce3;
+  border-radius: 7px;
+  width: 100%;
+  margin-top: 5px;
+}
+button {
+  cursor: pointer;
+  font: inherit;
+  border: 1px solid #bdcce3;
+  border-radius: 8px;
+  padding: 10px 18px;
+  background: transparent;
+  color: inherit;
+}
+.primary {
+  background: #3469ca;
+  border-color: #3469ca;
+  color: white;
+  font-weight: 700;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+#status {
+  color: #526b90;
+  font-size: 13px;
+}
+#results a {
+  display: block;
+  padding: 10px;
+  color: #3267bb;
+}
+#template-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+#template-grid button {
+  text-align: left;
+}
+footer {
+  margin: 30px 0;
+  color: #71809b;
+  font-size: 12px;
+}
+footer a {
+  color: #3267bb;
+}
+body.dark {
+  background: #0d1729;
+  color: #e3ebf9;
+}
+body.dark section {
+  background: #152139;
+  border-color: #2a3b56;
+}
+body.dark .drop {
+  background: #1b2c48;
+}
+body.dark .lead,
+body.dark footer {
+  color: #9dafcd;
+}
+:focus-visible {
+  outline: 3px solid #6c92e3;
+  outline-offset: 3px;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 800px) {
+  aside {
+    width: 100%;
+    position: static;
+    padding: 18px;
+  }
+  body {
+    display: block;
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 15px;
+    gap: 4px;
+  }
+  nav button,
+  nav a {
+    padding: 8px;
+  }
+  .aside-foot,
+  .muted {
+    display: none;
+  }
+  main {
+    margin: 0;
+    padding: 24px;
+  }
+  .settings {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  h1 {
+    margin-top: 32px;
+  }
+  #template-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

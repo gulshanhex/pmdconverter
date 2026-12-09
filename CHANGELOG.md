@@ -18,3 +18,11 @@ All notable project changes are documented here.
 
 - Initial public release of the browser-local PDF and image to Adobe PageMaker 7 PMD converter.
 - Added 22 blank PMD templates, ZIP export, reusable browser module, tutorials, FAQ, and static Astro site.
+
+## 1.2.0 — 2026-12-09
+
+- Add a color terminal dashboard, PDF conversion, batch ZIP, templates, inspection, setup doctor and local web/Studio launchers.
+- Share browser and native conversion logic; orient EXIF images before page sizing; validate flags and protect existing outputs.
+- Show installation steps, dependency logs, heartbeats, failures and the actual launcher/PATH instructions.
+- Bundle the local Design Studio/site so installed tools work offline; preserve the Python bridge and source web entry point.
+- Add actual UI captures, installation/reference docs and integration tests.

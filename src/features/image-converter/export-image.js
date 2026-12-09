@@ -8,7 +8,9 @@ import { decodeImageSource } from './decode-image.js';
 import { resolveImageTargetGeometry } from './page-sizing.js';
 
 /** Converts a browser image input into a native Adobe PageMaker 7 (.pmd) publication. */
-export async function convertImagePage(input, opts = {}, onStage = () => {}) {
+export async function convertImagePage(input, opts = {}, onStage = () => {}, runtime = {}) {
+  const getTemplate = runtime.templateBytes || templateBytes;
+  const getSizes = runtime.blankSizes || blankSizes;
   const options = {
     pagePreset: 'auto',
     placementMode: 'margins',
@@ -21,12 +23,12 @@ export async function convertImagePage(input, opts = {}, onStage = () => {}) {
   };
 
   onStage('Decoding image…');
-  const decoded = await decodeImageSource(input, options.mimeType);
-  const canvas = document.createElement('canvas');
+  const decoded = await (runtime.decodeImageSource || decodeImageSource)(input, options.mimeType);
+  const canvas = (runtime.createCanvas ? runtime.createCanvas() : document.createElement('canvas'));
   const ctx = canvas.getContext('2d', { alpha: false, willReadFrequently: true });
 
   try {
-    const sizesMap = options.pagePreset !== 'auto' ? await blankSizes(options.templatesPath) : null;
+    const sizesMap = options.pagePreset !== 'auto' && !options.presetTwips ? await getSizes(options.templatesPath) : null;
     const geom = resolveImageTargetGeometry(decoded.width, decoded.height, options, sizesMap);
     const { width, height, effectivePtW, effectivePtH, maxSafeDpi } = geom;
 
@@ -72,7 +74,7 @@ export async function convertImagePage(input, opts = {}, onStage = () => {}) {
 
       try {
         onStage('Packaging PMD binary stream…');
-        const bytes = imagePublication(await templateBytes('image-layout.bin', options.templatesPath), {
+        const bytes = imagePublication(await getTemplate('image-layout.bin', options.templatesPath), {
           width,
           height,
           pixelsWide,

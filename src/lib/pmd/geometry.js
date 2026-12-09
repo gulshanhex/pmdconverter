@@ -10,8 +10,8 @@ function computePageGeometry(pointSize, autoFitOversized) {
   let fitScale = 1;
   let scaled = false;
 
-  if (width <= 0 || height <= 0) {
-    throw new Error("PDF page has invalid zero dimensions.");
+  if (!Number.isFinite(width) || !Number.isFinite(height) || width <= 0 || height <= 0) {
+    throw new Error("Page has invalid zero dimensions or non-finite dimensions.");
   }
 
   if (width > MAX_TWIPS_W || height > MAX_TWIPS_H) {
@@ -40,8 +40,8 @@ function computePlacementAndMargins(templateBounds, width, height, placementMode
   const pageBottom = pageTop + height;
 
   const p = Math.min(0.08, 1080 / Math.max(width, height));
-  const propMX = Math.max(40, Math.round(width * p));
-  const propMY = Math.max(40, Math.round(height * p));
+  const propMX = Math.min(Math.max(0, Math.floor((width - 1) / 2)), Math.max(40, Math.round(width * p)));
+  const propMY = Math.min(Math.max(0, Math.floor((height - 1) / 2)), Math.max(40, Math.round(height * p)));
   const propMarginBox = [propMX, pageTop + propMY, width - propMX, pageBottom - propMY];
 
   if (placementMode === "full") {

@@ -45,6 +45,8 @@ export function buildZip(entries: ZipEntry[]): Blob;
 
 export interface ConvertImageSettings {
   pagePreset?: string;
+  /** Exact output page size in twips; used by document editors. */
+  presetTwips?: [number, number];
   placementMode?: PlacementMode;
   dpiPreset?: DpiPreset;
   jpegQuality?: number;

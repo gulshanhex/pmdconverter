@@ -4,7 +4,7 @@ import subprocess
 from pathlib import Path
 
 def converter_command() -> str:
-    command = shutil.which("pmd-converter")
+    command = shutil.which("pmd-converter") or shutil.which("pmdconverter")
     if not command:
         raise RuntimeError("pmd-converter is not on PATH. Install the Node module first with install.sh or npm install.")
     return command

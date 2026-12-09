@@ -10,3 +10,5 @@ public/media/** linguist-generated
 *.pfb linguist-vendored
 *.ttf linguist-vendored
 *.icc linguist-vendored
+
+public/app/** linguist-generated=true

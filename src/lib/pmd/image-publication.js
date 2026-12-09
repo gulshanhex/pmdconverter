@@ -25,7 +25,7 @@ function imagePublication(templateBytes, { width, height, pixelsWide, pixelsHigh
     placementMode
   );
 
-  if (width > MAX_TWIPS_W || height > MAX_TWIPS_H || width <= 0 || height <= 0 || box[2] <= box[0] || box[3] <= box[1]) {
+  if (![width, height, pixelsWide, pixelsHigh].every(Number.isFinite) || width > MAX_TWIPS_W || height > MAX_TWIPS_H || width <= 0 || height <= 0 || box[2] <= box[0] || box[3] <= box[1]) {
     throw new Error("The page size does not fit the PageMaker coordinate layout.");
   }
 

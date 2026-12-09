@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "PMD Converter",
+  "short_name": "PMD Converter",
+  "description": "Convert PDF and images to Adobe PageMaker 7 documents on your device.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#f4f7fb",
+  "theme_color": "#4a2057",
+  "orientation": "any",
+  "categories": ["utilities", "productivity", "graphics"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "PDF to PMD", "short_name": "PDF to PMD", "url": "/#converter-app", "icons": [{ "src": "/icons/tools/pdf-to-pmd-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Image to PMD", "short_name": "Image to PMD", "url": "/image-to-pmd/", "icons": [{ "src": "/icons/tools/image-to-pmd-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "PageMaker templates", "short_name": "Templates", "url": "/templates/", "icons": [{ "src": "/icons/tools/templates-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

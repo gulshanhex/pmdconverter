@@ -7,7 +7,9 @@ const alignTo = (size, n) => Math.ceil(size / n) * n;
 class PublicationTooLarge extends Error {}
 
 function openTemplate(bytes) {
+  if (!(bytes instanceof Uint8Array) || bytes.length < 1024 || bytes.length > 100_000_000) throw new Error("Invalid PMD template size.");
   const header = dataView(bytes);
+  if (header.getUint16(30, true) !== 9 || header.getUint32(44, true) > 109) throw new Error("Unsupported PMD container layout.");
   const block = id => bytes.subarray((id + 1) * SECTOR, (id + 2) * SECTOR);
   const fat = [];
   for (let i = 0; i < header.getUint32(44, true); i++) {
@@ -16,7 +18,9 @@ function openTemplate(bytes) {
   }
   const directory = block(header.getUint32(48, true));
   const entry = dataView(directory);
-  const payload = new Uint8Array(entry.getUint32(248, true));
+  const length = entry.getUint32(248, true);
+  if (!length || length > bytes.length) throw new Error("Invalid PMD stream size.");
+  const payload = new Uint8Array(length);
   let id = entry.getUint32(244, true);
   for (let pos = 0; pos < payload.length; pos += SECTOR) {
     if (id >= fat.length || block(id).length !== SECTOR) {

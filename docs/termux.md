@@ -1,36 +1,18 @@
-# Android and Termux
+# Android / Termux
 
-PMD Converter can run on Android through Termux. Termux is the terminal environment; the standalone web tool opens in the phone browser.
+Install Node.js, npm, Git and curl in Termux, then run the shell installer. It prints visible progress and validates the actual native modules on your device. Node.js must meet the package engine version.
 
-## Install in Termux
-
-```bash
+```sh
 pkg update
-pkg install nodejs git python curl
+pkg install nodejs git curl
 curl -fsSL https://raw.githubusercontent.com/gulshanhex/pmdconverter/main/install.sh | bash
 export PATH="$HOME/.local/bin:$PATH"
-pmd-converter
-```
-
-The first install needs internet because npm downloads the runtime dependency. After that, the terminal UI and image conversion run on the phone. Use Termux storage permission if your files are outside its private home directory:
-
-```bash
 termux-setup-storage
-pmd-converter /sdcard/Download/input.png --output /sdcard/Download/output.pmd
+pmd-converter doctor
+pmd-converter /sdcard/Download/input.png -o /sdcard/Download/output.pmd
+pmd-converter web --port 8765 --no-open
 ```
 
-## Open the local web tool on the phone
+Open `http://127.0.0.1:8765/` in the Android browser. The packaged browser app and local Studio use browser decoding and work without internet after all dependencies/assets are installed. Keep the same port to retain access to local drafts.
 
-```bash
-cd ~/.local/share/pmd-converter
-./start-web.sh 8765
-```
-
-Open `http://127.0.0.1:8765/web/` in Chrome, Firefox, or another Android browser. The HTML/CSS/JavaScript tool runs locally and accepts PDF or image files from the phone.
-
-## Updates
-
-```bash
-export PATH="$HOME/.local/bin:$PATH"
-PMD_CONVERTER_HOME="$HOME/.local/share/pmd-converter" curl -fsSL https://raw.githubusercontent.com/gulshanhex/pmdconverter/main/install.sh | bash
-```
+Sharp and native canvas depend on platform binaries or a working native build environment; Android native CLI conversion has not been exercised in this change. Do not treat a successful desktop test as Android certification. The source-only HTML converter in `web/` can also be served with Python when a native Node installation is unavailable; see that directory’s source and asset paths.

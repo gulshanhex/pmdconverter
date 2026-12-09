@@ -1,23 +1,25 @@
 # Architecture
 
-PMD Converter is one repository with three user-facing entry points that share the same binary writer and format constraints.
+Two repositories have separate source ownership. `pmdconverter` owns the reusable engine, terminal UI, Node API, installers, Python bridge, and packaged local runtime. `pmdconverter-site` owns the Astro/PWA website and Design Studio source.
 
-## Web UI
+## Shared engine
 
-The Astro site in `src/pages/`, `src/components/`, and `src/features/` provides the browser-local PDF and image workflows, template catalog, FAQ, tutorials, and contributor-facing documentation. It builds as a static site. PDF.js and template assets are served from `public/assets/` on the same origin.
+`src/converter.js` is the browser entry point. `src/node.js` adds Node decoding and filesystem asset adapters. `convertSinglePage` and `convertImagePage` accept internal runtime adapters, so canvas selection, template loading and image decoding change without duplicating the render/retry/export pipeline. PMD/OLE2 assembly, geometry, JPEG/TIFF encoding and ZIP creation remain under `src/lib/` and the shared feature modules. Browser entry points do not import Node/native dependencies.
 
-## Reusable module
+## Terminal and installation
 
-`src/converter.js` is the public browser entry point. It exposes `openPdf`, `convertImageToPmd`, and `buildZip`; `src/converter.d.ts` describes the public API. The module does not depend on the Astro layout, but it does require a browser canvas and same-origin static PDF.js/template assets.
+`cli/lib/dashboard.mjs` owns the interactive prompts; `commands.mjs` owns command validation and batch output; `ui.mjs` owns colors and progress. Commands preserve the old image-conversion syntax. `scripts/setup.mjs` installs dependencies with visible output, emits slow-operation heartbeats, runs doctor, and reports the usable launcher. Remote shell/PowerShell installers also create a PATH command.
 
-## CLI
+## Local web runtime
 
-`cli/pmd-converter.mjs` is a Node entry point for raster image conversion. It uses Sharp for decoding and resizing, then reuses the PMD image writer, TIFF encoder, geometry solver, and bundled image template. PDF conversion remains in the browser entry points because the current PDF.js pipeline is browser-oriented.
+`cli/lib/server.mjs` serves fixed app/source/assets paths on `127.0.0.1` only. `public/app/` is a generated snapshot from the site’s static output, refreshed by `scripts/bundle-site.mjs`; it is intentionally shipped so end users do not need Astro. Shared PDF.js/templates are served from this module’s `public/assets/` rather than duplicated inside that snapshot. `public/tool/` is a small source-development fallback.
 
-## Binary core
+The local server inserts an `installed` runtime marker. On loopback only, the site uses that marker to skip hosted online verification and service worker registration. This is an availability distinction, not an authorization boundary. The public module itself has no online gate. The hosted PWA retains live same-origin verification before conversion/export.
 
-`src/lib/pmd/` owns OLE2/CFB publication assembly and PageMaker geometry. `src/lib/image/` owns JPEG metadata and RGB TIFF encoding. These modules should remain independent from UI state and should be covered by deterministic tests in `test/`.
+## Editable designs
 
-## Asset and license boundary
+Studio source lives in the site repository. Its canvas renderer is shared by preview and export, keeps document coordinates in points, and passes exact physical dimensions to image-to-PMD with `placementMode: full`. Autosaved documents remain editable; exported PMDs each contain one rasterized image. IndexedDB revisions and image Blobs commit in a single transaction; optimistic revision checks and browser locks avoid silent cross-tab overwrites.
 
-PDF.js, CMaps, fonts, ICC profiles, WASM decoders, and supplied PageMaker templates are shipped assets with their own notices. Preserve the files and notices when changing the asset pipeline. The `.gitattributes` file marks bundled runtime/generated assets so GitHub language statistics represent project source more accurately.
+## Assets and native dependencies
+
+Preserve PDF.js, CMap, font, ICC and WASM notices. Templates are checksum-verified before Node conversion. Sharp decodes input images; `@napi-rs/canvas` and `pdfjs-dist/legacy` render PDFs. CLI native support depends on the platform binaries published by those dependencies. The browser bundle needs no native decoder at runtime.

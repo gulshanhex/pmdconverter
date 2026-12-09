@@ -56,3 +56,9 @@ test('resolveImageTargetGeometry sizes auto aspect ratio and preset orientation'
   assert.equal(landscapeOnA4.width, 16838);
   assert.equal(landscapeOnA4.height, 11906);
 });
+
+// An editor's explicit page size is authoritative, even when the raster rounds to a square.
+test('explicit editor dimensions preserve exact orientation', () => {
+  const g=resolveImageTargetGeometry(100,100,{pagePreset:'studio-custom',presetTwips:[4001,4000]});
+  assert.equal(g.width,4001);assert.equal(g.height,4000);
+});

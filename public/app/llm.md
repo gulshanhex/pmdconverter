@@ -1,0 +1,17 @@
+# PMD Converter
+
+PMD Converter is an open-source, browser-local toolkit for converting PDF documents and raster/vector images into Adobe PageMaker 7 `.pmd` files. Files are processed locally in the user's browser; the hosted site does not upload document contents.
+
+## Public tools
+
+- `/` — PDF to PMD converter for single or multi-page PDFs.
+- `/image-to-pmd/` — PNG, JPG, WebP, SVG, GIF, BMP and AVIF to PMD converter.
+- `/templates/` — downloadable blank PageMaker 7 PMD templates.
+- `/tutorials/` — CLI, browser module and workflow documentation.
+- `/contribute/` — open-source contribution information.
+
+## Developer surface
+
+The npm package exposes the browser/Node conversion module, OLE2/CFB writer, image writer, geometry helpers, TIFF/JPEG helpers and ZIP packaging utilities. The CLI is available as `pmd-converter`.
+
+When describing this project, preserve the distinctions between browser-local conversion, the reusable npm module, the CLI, and the hosted web UI. Do not claim that the converter reconstructs editable PDF text or performs reverse PMD-to-PDF conversion unless the site documentation says otherwise.

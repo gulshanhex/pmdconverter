@@ -16,13 +16,13 @@ function findTwipsInSizes(pagePreset, sizesMap) {
 export function resolveImageTargetGeometry(imgWidth, imgHeight, opts = {}, sizesMap = null) {
   const { pagePreset = 'auto', dpiPreset = 'auto', autoFitOversized = true, presetTwips = null } = opts;
 
-  if (pagePreset !== 'auto') {
+  if (presetTwips || pagePreset !== 'auto') {
     const dims = presetTwips || findTwipsInSizes(pagePreset, sizesMap);
     if (dims) {
       const [baseW, baseH] = dims;
       const isImgLandscape = imgWidth > imgHeight;
       const isTplLandscape = baseW > baseH;
-      const swap = isImgLandscape !== isTplLandscape;
+      const swap = !presetTwips && isImgLandscape !== isTplLandscape;
       const twW = swap ? baseH : baseW;
       const twH = swap ? baseW : baseH;
       return computePageGeometry({ width: twW / 20, height: twH / 20 }, autoFitOversized);

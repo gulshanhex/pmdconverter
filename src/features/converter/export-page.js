@@ -6,7 +6,9 @@ import { jpegBytes } from '../../lib/image/jpeg.js';
 import { blankSizes, templateBytes } from './template-assets.js';
 import { findBlankTemplateName, isWhiteImageData } from './blank.js';
 
-export async function convertSinglePage(pdfjs, pageInfo, opts, onStage) {
+export async function convertSinglePage(pdfjs, pageInfo, opts, onStage, runtime = {}) {
+  const getTemplate = runtime.templateBytes || templateBytes;
+  const getSizes = runtime.blankSizes || blankSizes;
   const geom = computePageGeometry(pageInfo.pointSize, opts.autoFitOversized);
   const { width, height, fitScale, maxSafeDpi } = geom;
 
@@ -18,7 +20,7 @@ export async function convertSinglePage(pdfjs, pageInfo, opts, onStage) {
     ? maxSafeDpi
     : Math.min(Number(opts.dpiPreset), maxSafeDpi);
 
-  const canvas = document.createElement("canvas");
+  const canvas = (runtime.createCanvas ? runtime.createCanvas() : document.createElement("canvas"));
   const ctx = canvas.getContext("2d", { alpha: false, willReadFrequently: true });
   const annotationMode = opts.includeAnnotations
     ? pdfjs.AnnotationMode.ENABLE_STORAGE
@@ -58,10 +60,10 @@ export async function convertSinglePage(pdfjs, pageInfo, opts, onStage) {
     const pixels = ctx.getImageData(0, 0, pixelsWide, pixelsHigh);
 
     if (i === 0 && opts.useBlankTemplates && isWhiteImageData(pixels)) {
-      const blankName = findBlankTemplateName(await blankSizes(opts.templatesPath), width, height);
+      const blankName = findBlankTemplateName(await getSizes(opts.templatesPath), width, height);
       if (blankName) {
         onStage("Writing native PageMaker blank template…");
-        const template = await templateBytes(blankName, opts.templatesPath);
+        const template = await getTemplate(blankName, opts.templatesPath);
         return {
           bytes: blankPublication(template),
           width,
@@ -85,7 +87,7 @@ export async function convertSinglePage(pdfjs, pageInfo, opts, onStage) {
       const fbPixels = ctx.getImageData(0, 0, fbW, fbH);
       const fbJpeg = await jpegBytes(canvas, fallbackDpi, 0.85);
       const fbTiff = encodeTiff(fbPixels, fallbackDpi);
-      const bytes = imagePublication(await templateBytes("image-layout.bin", opts.templatesPath), {
+      const bytes = imagePublication(await getTemplate("image-layout.bin", opts.templatesPath), {
         width,
         height,
         pixelsWide: fbW,
@@ -113,7 +115,7 @@ export async function convertSinglePage(pdfjs, pageInfo, opts, onStage) {
 
     try {
       onStage("Packaging PMD binary stream…");
-      const bytes = imagePublication(await templateBytes("image-layout.bin", opts.templatesPath), {
+      const bytes = imagePublication(await getTemplate("image-layout.bin", opts.templatesPath), {
         width,
         height,
         pixelsWide,

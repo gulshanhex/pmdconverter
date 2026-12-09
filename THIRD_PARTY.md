@@ -5,3 +5,5 @@ This project's source code is released under the [MIT License](LICENSE). Third-p
 The site ships PDF.js 6.5.438 with its matching worker. Preserve its LICENSE and all resource-specific notices under `public/assets/pdfjs/`, including `cmaps/`, `standard_fonts/`, `iccs/`, and `wasm/`. Astro, Sharp, and other npm dependencies retain their respective licenses.
 
 The 22 blank publication templates and the image-layout skeleton come from the supplied PageMaker project samples. The size catalog and integrity manifest identify the bytes used by the converter. Adobe PageMaker is an Adobe product. The application installer is a separate product.
+
+The terminal dashboard uses `@clack/prompts`. Node PDF rendering uses `pdfjs-dist` (Apache-2.0) and `@napi-rs/canvas`; each dependency retains its package license. `public/app/` is generated from the companion MIT-licensed site repository. Documentation terminal captures render real PTY output using xterm.js; xterm.js is used for capture tooling only and is not a runtime dependency.
