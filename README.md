@@ -67,6 +67,10 @@ Encrypted PDFs: use the dashboard’s masked password prompt, or set `PMD_PASSWO
 
 ## Local browser workspace and Design Studio
 
+Choose **Text** to type on the canvas. Double-click an existing text frame or select it and choose **Edit text**. Use **Ctrl/Cmd+Enter** to finish. Choose a system font or import a local TTF/OTF file to carry it with the draft and backup.
+
+Use **Line** for solid, dashed or dotted rules. Enable **Transparent fill** for outline-only shapes. Layer opacity runs from 0% to 100%. **Fit page** and zoom up to 500% change the view while preserving print dimensions.
+
 ```sh
 pmd-converter web
 # or: npm run web

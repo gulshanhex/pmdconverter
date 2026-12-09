@@ -4,6 +4,7 @@
 
 - Engine: 17 Node tests pass, including real PDF rendering, EXIF rotation, strict CLI flags, batch ZIP, overwrite protection, templates, writer limits and local-server path/method restrictions. The suite passes with Node 24.22.3; development checks also ran on Node 26.14.0.
 - Site: six model/PWA tests pass and the Astro production build passes.
+- Studio editing checks cover inline typing and re-editing, undo/redo, a local TTF through reload and backup import, 500% zoom, Fit page, transparent box pixels, image opacity, dashed rotated lines, layer order, single-page export and schema 1 recovery.
 - Browser: online PDF/image conversion; Studio template entry, independently edited Front/Back, focused text autosave, reload restoration, original images/crops, two-tab conflict/copy, save failure/retry, interrupted transaction recovery, fresh-origin backup import and PMD ZIP export pass.
 - Offline distinction: hosted conversion/export is blocked when verification is unavailable and the saved draft remains intact. The installed local Studio, PDF and image converters work with `navigator.onLine` false; no upload requests are made by editing/saving/export.
 - Responsive: no page-level horizontal overflow at 320, 390, 768, 1024 and 1440 px. Desktop and touch/numeric workflows were exercised. Light/dark screenshots and the mobile tool menu were inspected; narrow-phone header overflow and tablet navigation breakpoints were fixed.

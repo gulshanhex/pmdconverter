@@ -8,6 +8,12 @@ All notable project changes are documented here.
 - Added a fresh-clone verification command and documented CLI, Web, and Module entry points.
 - Improved blog/tutorial navigation, template card links, Terms/FAQ discoverability, and the branded 404 page.
 
+## 1.2.1 — 2026-12-09
+
+- Edit text directly on the canvas and keep layer selection through undo and redo.
+- Add 500% zoom, Fit page, transparent fills, opacity controls, dashed and dotted lines, line spacing and layer shortcuts.
+- Import TTF and OTF fonts locally, include them in project backups and upgrade older drafts on open.
+
 ## 1.1.0 — 2026-12-09
 
 - Added a no-argument interactive terminal UI while preserving direct CLI conversion.
