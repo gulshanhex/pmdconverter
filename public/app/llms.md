@@ -1,18 +1,20 @@
 # PMD Converter
 
-> Browser-local PDF and image to Adobe PageMaker 7 PMD conversion, blank page templates, and an editable PMD Design Studio. Open-source MIT tools.
+> Browser-local PDF, Word DOC/DOCX and image to Adobe PageMaker 7 PMD conversion, blank page templates, and an editable PMD Design Studio. Open-source MIT tools.
 
 The hosted web application processes documents in the browser. Each exported PMD page contains one image; PDF text is not reconstructed as editable PageMaker text. Studio drafts retain editable text, shapes, image crops, pages and sides.
 
 ## Tools
 - [PDF to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/): Select PDF pages, preview, export individual PMDs or a ZIP.
+- [Word to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/word-to-pmd-converter/): Convert DOC and DOCX locally to PDF preview, select pages and export PMDs or ZIP.
 - [Image to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/image-to-pmd-converter/): Convert images into PageMaker publications.
 - [PMD Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/pmd-design-studio/): Create newspaper, visiting card, ID card, brochure, flyer, poster, certificate, invitation, letterhead and newsletter layouts.
 - [22 PageMaker 7 blank templates](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/): Verified page sizes, exact twips and direct PMD downloads.
 
 ## Tutorials
 - [Create and Recover a Layout in PMD Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/design-studio/): Design cards, newspapers, brochures and more with editable local drafts, automatic recovery, project backups and exact-size PageMaker exports.
-- [Install PMD Converter with Clear Setup Feedback](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/install-self-hosted-tools/): Install the terminal toolbox, packaged offline web app, Design Studio and Python bridge with visible progress and verification.
+- [Install PMD Converter with Clear Setup Feedback](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/install-self-hosted-tools/): Install the terminal toolbox, packaged offline web app, Design Studio and native Python package with visible progress and verification.
+- [Convert Word to PMD: DOC and DOCX to PageMaker](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/word-to-pmd-converter/): Render DOC or DOCX locally, inspect pages and export PageMaker 7 PMD files or a ZIP, including Hindi text, tables and embedded images.
 - [Use the PMD Converter Terminal Toolbox](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/pmd-converter-terminal-cli/): Install with visible progress, use the color dashboard, convert PDF pages and images, export templates, and launch the offline web app or Design Studio.
 - [Use PMD Converter as a JavaScript Module in Your Own App](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/javascript-pmd-converter-module/): Install and integrate pmd-converter as an open-source MIT-licensed ES module or low-level OLE2/CFB writer in any browser application with custom asset paths and ZIP batching.
 - [How to Convert a PDF to .pmd and Open It in Adobe PageMaker 7](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/convert-pdf-to-pmd-and-open-in-pagemaker-7/): Convert single or multi-page PDFs into one-page PageMaker 7 (.pmd) publications in your browser, understand image-based output, and inspect guides in PageMaker 7.
@@ -25,8 +27,8 @@ The hosted web application processes documents in the browser. Each exported PMD
 
 ## Privacy, storage and offline tools
 No document-upload conversion endpoint is used. Studio projects and original images autosave in IndexedDB on the current browser origin. Project backups include editable data and image assets and import as new drafts. Use backups to move from a temporary hosting domain to a permanent domain.
-The hosted PWA verifies a live same-origin endpoint before conversion/export. Installed CLI, module, local static HTML/CSS/JS workspace and local Studio work offline after installation. The visual editor requires a browser. Both pmdconverter and pmd-converter launch the terminal toolbox.
-A double-sided visiting card exports front.pmd and back.pmd at 85 × 55 mm. Each side remains editable in its Studio draft. Ready-made artwork is future work; only published designs can enter the gallery.
+The hosted PWA verifies a live same-origin endpoint before conversion/export. Installed CLI, module, local static HTML/CSS/JS workspace and local Studio work offline after installation. Native Python image/PDF conversion uses Pillow and PDFium without Node. Word conversion and the visual editor require a browser. Both pmdconverter and pmd-converter launch the terminal toolbox.
+A double-sided visiting card exports front.pmd and back.pmd at 85 × 55 mm. Each side remains editable in its Studio draft. The gallery includes 50 editable starter designs across ten categories; placeholder contact details must be replaced before printing.
 
 ## Project sources
 - [Engine, CLI and offline app](https://github.com/gulshanhex/pmdconverter)

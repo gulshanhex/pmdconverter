@@ -13,6 +13,13 @@ const mime = {
   ".wasm": "application/wasm",
   ".png": "image/png",
   ".svg": "image/svg+xml",
+  ".ico": "image/x-icon",
+  ".woff2": "font/woff2",
+  ".woff": "font/woff",
+  ".ttf": "font/ttf",
+  ".otf": "font/otf",
+  ".webmanifest": "application/manifest+json",
+  ".pdf": "application/pdf",
 };
 export async function openBrowser(url) {
   const command =

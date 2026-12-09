@@ -4,6 +4,9 @@
     <loc>https://pmdconverter-site.joanyadams3.workers.dev/</loc>
   </url>
   <url>
+    <loc>https://pmdconverter-site.joanyadams3.workers.dev/word-to-pmd-converter/</loc>
+  </url>
+  <url>
     <loc>https://pmdconverter-site.joanyadams3.workers.dev/image-to-pmd-converter/</loc>
   </url>
   <url>
@@ -105,6 +108,10 @@
   </url>
   <url>
     <loc>https://pmdconverter-site.joanyadams3.workers.dev/tutorials/install-self-hosted-tools/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://pmdconverter-site.joanyadams3.workers.dev/tutorials/word-to-pmd-converter/</loc>
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>

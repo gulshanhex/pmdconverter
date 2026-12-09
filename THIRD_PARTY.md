@@ -7,3 +7,5 @@ The site ships PDF.js 6.5.438 with its matching worker. Preserve its LICENSE and
 The 22 blank publication templates and the image-layout skeleton come from the supplied PageMaker project samples. The size catalog and integrity manifest identify the bytes used by the converter. Adobe PageMaker is an Adobe product. The application installer is a separate product.
 
 The terminal dashboard uses `@clack/prompts`. Node PDF rendering uses `pdfjs-dist` (Apache-2.0) and `@napi-rs/canvas`; each dependency retains its package license. `public/app/` is generated from the companion MIT-licensed site repository. Documentation terminal captures render real PTY output using xterm.js; xterm.js is used for capture tooling only and is not a runtime dependency.
+
+Native Python uses Pillow (MIT-CMU) and pypdfium2 (Apache-2.0/BSD-3-Clause wrapper; PDFium and its bundled dependencies retain their notices). See `python/THIRD_PARTY.md` and the installed wheels. Android image decoding can use `@img/sharp-wasm32` and its bundled libvips dependencies; retain that package's license notices.

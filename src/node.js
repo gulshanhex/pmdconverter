@@ -148,15 +148,20 @@ export async function openPdfNode(input, { password } = {}) {
     "./",
     pathToFileURL(require.resolve("pdfjs-dist/package.json")),
   );
+  // PDF.js validates resource directories with a literal trailing "/" even
+  // when its Node factory reads native Windows paths. Windows fs accepts this
+  // separator while fileURLToPath normally produces a trailing backslash.
+  const resourceDirectory = name =>
+    fileURLToPath(new URL(name, root)).replace(/[\\/]$/, "/");
   const task = pdfjs.getDocument({
     data: new Uint8Array(
       typeof input === "string" ? await readFile(input) : input,
     ),
     password,
-    cMapUrl: fileURLToPath(new URL("cmaps/", root)),
+    cMapUrl: resourceDirectory("cmaps/"),
     cMapPacked: true,
-    standardFontDataUrl: fileURLToPath(new URL("standard_fonts/", root)),
-    wasmUrl: fileURLToPath(new URL("wasm/", root)),
+    standardFontDataUrl: resourceDirectory("standard_fonts/"),
+    wasmUrl: resourceDirectory("wasm/"),
     isEvalSupported: false,
     useWorkerFetch: false,
     verbosity: 0,

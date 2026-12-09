@@ -4,16 +4,19 @@ import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 import { convertImageNode, inspectPmd, openPdfNode } from "../src/node.js";
 import { startWeb } from "../cli/lib/server.mjs";
-const cli = new URL("../cli/pmd-converter.mjs", import.meta.url).pathname;
+const cli = fileURLToPath(new URL("../cli/pmd-converter.mjs", import.meta.url));
 const pdf = () => {
+  const text = "BT /F1 14 Tf 20 90 Td (PDF resource test) Tj ET";
   const objects = [
     "<< /Type /Catalog /Pages 2 0 R >>",
     "<< /Type /Pages /Count 1 /Kids [3 0 R] >>",
-    "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 180 180] /Resources << >> /Contents 4 0 R >>",
-    "<< /Length 0 >>\nstream\n\nendstream",
+    "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 180 180] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>",
+    `<< /Length ${text.length} >>\nstream\n${text}\nendstream`,
+    "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
   ];
   let out = "%PDF-1.4\n";
   const offsets = [];
@@ -22,7 +25,7 @@ const pdf = () => {
     out += `${i + 1} 0 obj\n${o}\nendobj\n`;
   });
   const xref = out.length;
-  out += `xref\n0 5\n0000000000 65535 f \n${offsets.map((o) => String(o).padStart(10, "0") + " 00000 n \n").join("")}trailer\n<< /Size 5 /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`;
+  out += `xref\n0 6\n0000000000 65535 f \n${offsets.map((o) => String(o).padStart(10, "0") + " 00000 n \n").join("")}trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`;
   return new Uint8Array(Buffer.from(out));
 };
 test("CLI orients EXIF photos before choosing physical geometry", async () => {
@@ -38,11 +41,12 @@ test("CLI orients EXIF photos before choosing physical geometry", async () => {
   assert.equal(result.pixelsWide, 160);
   assert.equal(result.pixelsHigh, 240);
 });
-test("Node PDF conversion renders and creates a readable PMD without a browser or server", async () => {
+test("Node PDF conversion loads local standard fonts and renders without a browser or server", async () => {
   const doc = await openPdfNode(pdf());
   try {
     assert.equal(doc.pageCount, 1);
     const r = await doc.convertPage(1);
+    assert.equal(r.blank, false);
     const p = await inspectPmd(r.bytes);
     assert.equal(p.width, 3600);
     assert.equal(p.height, 3600);

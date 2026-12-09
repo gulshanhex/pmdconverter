@@ -1,35 +1,28 @@
-# Verification and changed-file map — 2026-12-09
+# Release verification — 9 December 2026
 
-## Verified behavior
+## Engine and Python
 
-- Engine: 17 Node tests pass, including real PDF rendering, EXIF rotation, strict CLI flags, batch ZIP, overwrite protection, templates, writer limits and local-server path/method restrictions. The suite passes with Node 24.22.3; development checks also ran on Node 26.14.0.
-- Site: six model/PWA tests pass and the Astro production build passes.
-- Studio editing checks cover inline typing and re-editing, undo/redo, a local TTF through reload and backup import, 500% zoom, Fit page, transparent box pixels, image opacity, dashed rotated lines, layer order, single-page export and schema 1 recovery.
-- Browser: online PDF/image conversion; Studio template entry, independently edited Front/Back, focused text autosave, reload restoration, original images/crops, two-tab conflict/copy, save failure/retry, interrupted transaction recovery, fresh-origin backup import and PMD ZIP export pass.
-- Offline distinction: hosted conversion/export is blocked when verification is unavailable and the saved draft remains intact. The installed local Studio, PDF and image converters work with `navigator.onLine` false; no upload requests are made by editing/saving/export.
-- Responsive: no page-level horizontal overflow at 320, 390, 768, 1024 and 1440 px. Desktop and touch/numeric workflows were exercised. Light/dark screenshots and the mobile tool menu were inspected; narrow-phone header overflow and tablet navigation breakpoints were fixed.
-- A two-sided card produces `front.pmd` and `back.pmd`, with dimensions 4819 × 3118 twips (85 × 55 mm within integer-twip rounding). Preview/export use the same renderer and omit editor guides.
-- Actual CLI/setup/Studio/mobile screenshots are embedded in READMEs, docs and site tutorials. Terminal captures come from real PTY runs rendered with xterm.js.
+- `npm ci` and all 17 Node tests pass on macOS. A real Windows 11 ARM64 VM running Node 24.22.3 passes the same 17 tests after fixing PDF.js resource-directory separators and a Windows test path. Actual Windows image/PDF CLI outputs are 146,432 and 1,739,264 bytes with valid CFB data. CMD setup and PowerShell-driven CLI checks pass.
+- Native Python 1.3.0: ten source tests pass, including byte-for-byte parity with the JavaScript writer for four placement modes. A fresh installed wheel outside the checkout passes nine native tests with `PATH` empty; the optional Node comparison is skipped there. Pillow/PDFium perform conversion with no JS subprocess. Tests inspect raster pixels, blank/near-white PDFs, PDF selection/ZIP, EXIF/alpha, corrupt inputs, resource limits, no-clobber and atomic replacement.
+- The actual old v1.2.1 GitHub tarball was separately downloaded and checksum-verified, globally installed under a clean isolated prefix, and tested. Both aliases, doctor, browser/Node imports, CLI PDF/image, installed browser downloads and an offline Studio draft pass. npm registry publication is not required for installation from a release tarball.
+- Android API 37 ARM64 emulator, official Termux 0.118.3, upgraded packages and Node 24.23.0: clean `npm ci` with the optional Sharp WASM package, all doctor checks, blank template, image and PDF CLI conversion pass. Local web starts on port 8765. See [Termux notes](https://github.com/gulshanhex/pmdconverter/blob/main/docs/termux.md).
+- Real standalone `/web/` served from the repository root passes PDF/PNG/EXIF-JPEG PMD downloads with `navigator.onLine=false`, corrupt input recovery, MIME fallback, page-range recovery and stale-PDF selection. No page errors, HTTP errors or document uploads occurred.
 
-## Main file groups
+## Site, Studio and discovery
 
-| Repository | Files / purpose |
-| --- | --- |
-| Engine | `cli/pmd-converter.mjs`, `cli/lib/*`: interactive toolbox, aliases, validation, progress, conversion, templates, inspector, doctor and local static server |
-| Engine | `src/node.js`, `src/node.d.ts`, export adapters and binary geometry guards: shared offline Node/browser pipeline |
-| Engine | `scripts/setup.mjs`, installers, `start-web.sh`: visible setup and both launcher names |
-| Engine | `scripts/bundle-site.mjs`, `public/app/`: generated static local web/Studio snapshot; no Astro runtime on installed machines |
-| Engine | `public/tool/`, existing `web/` and Python bridge: source fallback / compatibility |
-| Site | `src/features/studio/*`, `src/pages/studio.astro`, `src/styles/studio.css`: model/editor/storage/backup/catalog/renderer/export |
-| Site | Header, template cards/details and search index: third creation-tool entry points |
-| Site | Package/lockfile, engine re-exports and `scripts/sync-engine-assets.mjs`: one pinned, tested engine and aligned assets |
-| Site | PWA/runtime policy, responsive styles, tutorials, README, design format docs and browser/model tests |
-| Both | `.github/dependabot.yml`: one cross-ecosystem monthly maintenance group, version-PR limit 1 per ecosystem, automatic rebasing disabled |
+- Clean `npm ci`, all twelve Node model/PWA/handoff tests and the Astro production build pass.
+- All 50 published starter designs import into separate editable drafts. One design from every category exports valid PMD/ZIP. The renderer generated all thumbnails and found no clipped text frames. Two-sided layouts retain independent sides.
+- Studio editing, local fonts, autosave/reload, undo/redo, lock/hide, page duplication, legacy schema migration, conflict copy, failed/interrupted save recovery, fresh-origin backup import and PMD/ZIP export pass. Hidden layers are omitted from output; locked layers remain printable.
+- PDF, image and Word empty/loaded views plus Studio and template cards were checked at 320, 360, 390, 412, 768, 1024 and 1440 px in light/dark. No page/control overflow; template download buttons stay inside static/dynamic/filtered cards; phone pickers precede secondary controls. Cropped screenshots show actual synthetic test projects.
+- DOCX Hindi/table/image fixture renders two pages; supported Word-authored DOC renders one page with an approximation warning; natural overflow renders five pages. Actual PMD embedded artwork was visually inspected for Hindi shaping, table grid and image. Corrupt/oversized/ZIP-limit tests, all six browse/drop/paste handoffs, mixed groups, blocked/expired storage, downloads and zero external document requests pass.
+- PWA installability, icon PNG dimensions, hosted offline conversion gate, cache scope and offline template downloads pass. The cache fingerprint includes Word/fonts/design assets. Installed runtime bypasses hosted verification and the service worker.
+- 44 canonical pages pass metadata, social-image, JSON-LD, internal-link and canonical validation. Sitemap index, robots, descriptive routes/legacy redirects and `llms.txt`/`llms.md` agree on the configured origin. Supplied Ahrefs snapshots inform wording without invented volumes or ranking claims.
+- The favicon has no embedded bitmap; its committed vector reproducibly generates 16/32/48/180/192/512 px PNG/ICO/Apple/maskable assets. Small icons were visually checked against light and dark backgrounds; versioned links and revalidation headers refresh caches.
 
-## Limits of validation
+## Practical limits
 
-These checks inspect generated bytes, geometry, rendering and browser workflows. Adobe PageMaker 7 was not available on this machine, so no native-open claim is made. Sample PMDs and an editable backup are provided with the release for that check. Native Windows/PowerShell and Android/Termux execution have not been exercised. Ready-made production artwork is future work; the catalog/validation/contributor fixture are implemented and unpublished entries are hidden.
+Native Adobe PageMaker 7 opening remains **unverified**. PageMaker 7 launched in the Windows VM, but the available UI automation could not reliably control its file dialog; launching the application is not proof that a generated PMD opens. Byte/geometry/browser tests do not replace this native-open check.
 
-Browser drafts are local to their origin. Clearing site storage removes them; backups are the transfer/recovery mechanism. Security-update PRs follow GitHub's separate policy; the monthly schedule/limit here controls routine version updates.
+A physical Android device and Android-browser touch/export were not tested. Android native Python/PDFium is not claimed. Word rendering uses browser font/layout behavior and can differ from Microsoft Word; some legacy DOC files are rejected when the reader can recover only plain text. Save those as DOCX or PDF rather than losing tables/images silently. PMD exports flatten each page; editable elements stay in Studio drafts/backups. Browser storage belongs to one origin; backups transfer drafts across domains/devices.
 
-SEO follow-up: 42 canonical pages audited for titles/descriptions, social cards, structured data and internal links; sitemap index, llms.txt / llms.md, descriptive tool routes and legacy 301 mappings verified. The current temporary host is centralized in the site config.
+Exact release assets, commits, CI and automatic Cloudflare deployment results are recorded in the GitHub releases. `/version.json` identifies the hosted version, source revision and exact engine pin.

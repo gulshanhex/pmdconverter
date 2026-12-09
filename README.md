@@ -1,6 +1,6 @@
 # PMD Converter
 
-A local PageMaker 7 toolbox: a color terminal dashboard, PDF/image conversion, batch ZIP, 22 blank templates, PMD inspection, and a browser workspace with Design Studio. Source code is MIT licensed.
+A local PageMaker 7 toolbox: a color terminal dashboard, PDF/image conversion, batch ZIP, 22 blank templates, PMD inspection, and a browser workspace with local Word conversion and Design Studio. Source code is MIT licensed.
 
 ![The interactive PMD Converter dashboard](docs/screenshots/cli-dashboard.png)
 
@@ -44,6 +44,20 @@ Or run `install.cmd` inside a checkout. The PowerShell installer shows its actua
 
 ![Actual setup output with completed checks](docs/screenshots/cli-setup.png)
 
+## Install a release asset
+
+Download `pmd-converter-1.3.0.tgz` from [Releases](https://github.com/gulshanhex/pmdconverter/releases/tag/v1.3.0), open a terminal in its download folder, then run each command separately:
+
+```sh
+npm install --global ./pmd-converter-1.3.0.tgz --foreground-scripts
+pmdconverter doctor
+pmd-converter studio
+```
+
+The tarball is a standard npm package with `package.json`, module exports and both CLI `bin` entries; registry publication is not required. This command installs the downloaded asset, not a similarly named registry package. Node and npm are required, and dependency installation needs internet. The commands must be on your npm global PATH (`npm prefix -g`; `bin/` on macOS/Linux). If unavailable, use the full launcher path in that folder. Avoid joining the three commands into one line.
+
+In Windows PowerShell, use `npm.cmd`, `pmdconverter.cmd` and `pmd-converter.cmd` for the same three commands; this also avoids PowerShell script-policy restrictions. No execution-policy change is needed.
+
 ## Your terminal toolbox
 
 Run `pmd-converter` or `pmdconverter` for the same arrow-key dashboard. Both command names are installed by npm and the remote installers. Enter chooses a tool; Ctrl+C cancels. Colors respect `NO_COLOR` / `--no-color`; redirected commands use plain text.
@@ -84,7 +98,7 @@ Open the printed `http://127.0.0.1:PORT/` URL; Studio lives at `/pmd-design-stud
 
 The release contains a built snapshot of the [site repository](https://github.com/gulshanhex/pmdconverter-site). Its installed runtime skips the hosted online verification and service worker. Drafts autosave in IndexedDB for that browser, host and port. Keep the same port to return to drafts; use **Download project backup** to transfer projects between origins or devices.
 
-Design Studio supports ten publication categories, independent pages/sides, text, imported images, shapes, numeric positioning, dragging/resizing, layer order, undo/redo, guides and preview. A two-sided visiting card exports `front.pmd` and `back.pmd` in a ZIP. **The Studio draft keeps editable elements; every exported PMD page contains one image.** Ready-made artwork is future work; the versioned catalog foundation and contributor example are in the site repo.
+Design Studio supports ten publication categories, independent pages/sides, text, imported images, shapes, numeric positioning, dragging/resizing, layer order, undo/redo, guides and preview. A two-sided visiting card exports `front.pmd` and `back.pmd` in a ZIP. **The Studio draft keeps editable elements; every exported PMD page contains one image.** The gallery ships 50 original editable starter designs across ten categories, separate from the 22 blank presets. Lock/hide layers, duplicate pages and use the phone panel controls. Replace sample copy before printing.
 
 The small HTML/CSS/JS converter under `public/tool/` is retained as a fallback for source development. The older `web/` entry point remains available for compatibility; the supported launcher is `pmd-converter web`.
 
@@ -123,7 +137,7 @@ The browser and Node APIs share rendering/export logic and the binary writer. No
 
 ## Python and Termux
 
-The existing [Python bridge](python/README.md) calls the installed CLI; its `convert_image` interface is preserved. See [Termux notes](docs/termux.md) for Android setup and native-module considerations.
+The [native Python package](python/README.md) converts images with Pillow and PDFs with PDFium, with no Node or JavaScript subprocess. Its existing `convert_image` interface is preserved. See [Termux notes](docs/termux.md) for Android setup and native-module considerations.
 
 ```sh
 python3 -m venv .venv

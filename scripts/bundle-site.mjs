@@ -1,4 +1,4 @@
-import { cp, rm, mkdir, readFile } from "node:fs/promises";
+import { cp, rm, mkdir, readFile, writeFile } from "node:fs/promises";
 import { resolve, join } from "node:path";
 import { fileURLToPath } from "node:url";
 const root = fileURLToPath(new URL("../", import.meta.url));
@@ -14,6 +14,13 @@ await cp(source, target, {
     !path.includes("/assets/pdfjs") &&
     !path.includes("/assets/templates"),
 });
+const pkg = JSON.parse(await readFile(join(root, "package.json"), "utf8"));
+const site = JSON.parse(await readFile(join(source, "version.json"), "utf8"));
+// A bundled snapshot has no self-referential Git SHA. Report its real package
+// version instead of presenting the site's previous HEAD as this release.
+await writeFile(join(target, "version.json"), JSON.stringify({
+  version: pkg.version, runtime: "installed", bundledSiteVersion: site.version,
+}) + "\n");
 console.log(
   "Bundled local web app + Studio. Local runtime bypasses online verification and service workers.",
 );
