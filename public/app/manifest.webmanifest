@@ -19,7 +19,7 @@
   ],
   "shortcuts": [
     { "name": "PDF to PMD", "short_name": "PDF to PMD", "url": "/#converter-app", "icons": [{ "src": "/icons/tools/pdf-to-pmd-192.png", "sizes": "192x192", "type": "image/png" }] },
-    { "name": "Image to PMD", "short_name": "Image to PMD", "url": "/image-to-pmd/", "icons": [{ "src": "/icons/tools/image-to-pmd-192.png", "sizes": "192x192", "type": "image/png" }] },
-    { "name": "PageMaker templates", "short_name": "Templates", "url": "/templates/", "icons": [{ "src": "/icons/tools/templates-192.png", "sizes": "192x192", "type": "image/png" }] }
+    { "name": "Image to PMD", "short_name": "Image to PMD", "url": "/image-to-pmd-converter/", "icons": [{ "src": "/icons/tools/image-to-pmd-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "PageMaker templates", "short_name": "Templates", "url": "/pagemaker-7-blank-templates/", "icons": [{ "src": "/icons/tools/templates-192.png", "sizes": "192x192", "type": "image/png" }] }
   ]
 }

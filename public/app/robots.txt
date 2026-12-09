@@ -1,7 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /*?project=
+Disallow: /*?verify=
 
-# AI-readable site context
-Manus: https://pmdconverter.app/llm.txt
-LLM: https://pmdconverter.app/llm.txt
-Sitemap: https://pmdconverter.app/sitemap.xml
+Sitemap: https://pmdconverter-site.joanyadams3.workers.dev/sitemap-index.xml
+
+# Human and AI-readable site guide: /llms.txt
+# Detailed Markdown guide: /llms.md

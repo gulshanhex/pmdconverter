@@ -74,7 +74,7 @@ pmd-converter web
 pmd-converter studio --port 4178 --no-open
 ```
 
-Open the printed `http://127.0.0.1:PORT/` URL; Studio lives at `/studio/`. Keep the terminal running. There is no Astro build or Python server required on the installed machine. The server listens on loopback only and does not accept document uploads. `--no-open` is useful over SSH and in Termux.
+Open the printed `http://127.0.0.1:PORT/` URL; Studio lives at `/pmd-design-studio/`. Keep the terminal running. There is no Astro build or Python server required on the installed machine. The server listens on loopback only and does not accept document uploads. `--no-open` is useful over SSH and in Termux.
 
 ![The local browser workspace](docs/screenshots/local-web.png)
 

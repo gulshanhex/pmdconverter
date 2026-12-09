@@ -1,3 +1,3 @@
-# AI crawler guide
+# PMD Converter
 
-The canonical AI-readable description of PMD Converter is available at /llm.md. It documents the site's tools, privacy model, open-source module surface, and terminology.
+The current AI-readable site guide is /llms.txt. Detailed Markdown context is /llms.md. This legacy endpoint remains available for existing clients.

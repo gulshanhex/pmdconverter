@@ -5,8 +5,8 @@ PMD Converter is an open-source, browser-local toolkit for converting PDF docume
 ## Public tools
 
 - `/` — PDF to PMD converter for single or multi-page PDFs.
-- `/image-to-pmd/` — PNG, JPG, WebP, SVG, GIF, BMP and AVIF to PMD converter.
-- `/templates/` — downloadable blank PageMaker 7 PMD templates.
+- `/image-to-pmd-converter/` — PNG, JPG, WebP, SVG, GIF, BMP and AVIF to PMD converter.
+- `/pagemaker-7-blank-templates/` — downloadable blank PageMaker 7 PMD templates.
 - `/tutorials/` — CLI, browser module and workflow documentation.
 - `/contribute/` — open-source contribution information.
 

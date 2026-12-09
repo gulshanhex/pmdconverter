@@ -28,7 +28,7 @@ async function web(v = {}, route = "") {
   });
 }
 async function studio(v = {}) {
-  await web(v, "studio/");
+  await web(v, "pmd-design-studio/");
 }
 
 async function main() {
