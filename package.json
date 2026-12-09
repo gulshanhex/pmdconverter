@@ -1,6 +1,6 @@
 {
   "name": "pmd-converter",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
   "description": "Browser-local PDF and image to Adobe PageMaker 7 PMD converter with a reusable JavaScript API and CLI.",
   "repository": {
@@ -11,7 +11,20 @@
   "bugs": {
     "url": "https://github.com/gulshanhex/pmdconverter/issues"
   },
-  "files": ["cli/", "src/", "public/assets/", "LICENSE", "README.md", "THIRD_PARTY.md", "CHANGELOG.md"],
+  "files": [
+    "cli/",
+    "src/",
+    "public/assets/",
+    "web/",
+    "python/",
+    "install.sh",
+    "install.ps1",
+    "start-web.sh",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY.md",
+    "CHANGELOG.md"
+  ],
   "keywords": [
     "pdf",
     "pmd",
@@ -42,7 +55,13 @@
   "engines": {
     "node": ">=24.22.3 <25"
   },
-  "scripts": { "test": "node --test", "cli": "node cli/pmd-converter.mjs", "check": "npm test" },
+  "scripts": {
+    "test": "node --test",
+    "cli": "node cli/pmd-converter.mjs",
+    "check": "npm test",
+    "start": "node cli/pmd-converter.mjs",
+    "web": "./start-web.sh"
+  },
   "dependencies": {
     "sharp": "0.35.6"
   }

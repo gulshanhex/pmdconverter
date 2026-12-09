@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PMD Converter — Standalone web tool</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header><p class="eyebrow">PMD Converter</p><h1>Standalone browser tool</h1><p>Convert PDF pages and images into Adobe PageMaker 7 <code>.pmd</code> files locally in your browser.</p></header>
+    <section class="card">
+      <label for="file">Choose a PDF or image</label>
+      <input id="file" type="file" accept="application/pdf,image/*">
+      <div id="pdf-options" class="hidden"><label for="page">PDF page number</label><input id="page" type="number" min="1" value="1"></div>
+      <button id="convert" disabled>Convert to PMD</button>
+      <p id="status" role="status">Choose a file to begin.</p>
+      <a id="download" class="download hidden" download>Download PMD</a>
+    </section>
+    <section class="card note"><strong>Privacy and connectivity</strong><p>Files are processed in this browser. The standalone tool does not upload files. A hosted website may still require its own live verification policy before conversion.</p></section>
+    <section class="card"><h2>Install or run from GitHub</h2><div class="command"><code>git clone https://github.com/gulshanhex/pmdconverter.git &amp;&amp; cd pmdconverter &amp;&amp; npm install &amp;&amp; npm start</code><button data-copy="git clone https://github.com/gulshanhex/pmdconverter.git &amp;&amp; cd pmdconverter &amp;&amp; npm install &amp;&amp; npm start">Copy</button></div><div class="command"><code>curl -fsSL https://raw.githubusercontent.com/gulshanhex/pmdconverter/main/install.sh | bash</code><button data-copy="curl -fsSL https://raw.githubusercontent.com/gulshanhex/pmdconverter/main/install.sh | bash">Copy</button></div></section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
