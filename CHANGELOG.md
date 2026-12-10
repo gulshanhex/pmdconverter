@@ -1,9 +1,10 @@
 # Changelog
 
-## 1.3.0 — 2026-12-09
+## 1.3.0 — 2026-12-10
 
 - Replace the Python CLI bridge with independent Pillow/PDFium image and PDF conversion, packaged templates, PDF selection/ZIP and installed-wheel tests without Node.
 - Bundle local DOC/DOCX → PDF preview → PMD conversion, Hindi fallback fonts and six file-handoff directions; no document uploads.
+- Add custom page dimensions in mm, inches or points, orientation, page resizing with optional artwork scaling, undo and recovery.
 - Ship 50 editable Studio starter designs, phone panels, lock/hide layers and independent page duplication.
 - Replace the embedded favicon bitmap with a reproducible vector P/arrow mark and refresh discovery/keyword wording.
 - Fix standalone web PDF assets, load races and stale results; fix Windows PDF resource separators and portable CLI test paths.

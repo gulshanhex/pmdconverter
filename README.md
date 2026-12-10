@@ -83,6 +83,8 @@ Encrypted PDFs: use the dashboard’s masked password prompt, or set `PMD_PASSWO
 
 Choose **Text** to type on the canvas. Double-click an existing text frame or select it and choose **Edit text**. Use **Ctrl/Cmd+Enter** to finish. Choose a system font or import a local TTF/OTF file to carry it with the draft and backup.
 
+Choose **Custom page size** or **Page setup** for width/height in mm, inches or points, orientation and optional artwork scaling. Custom dimensions survive undo, autosave and project backups.
+
 Use **Line** for solid, dashed or dotted rules. Enable **Transparent fill** for outline-only shapes. Layer opacity runs from 0% to 100%. **Fit page** and zoom up to 500% change the view while preserving print dimensions.
 
 ```sh
@@ -103,6 +105,8 @@ Design Studio supports ten publication categories, independent pages/sides, text
 The small HTML/CSS/JS converter under `public/tool/` is retained as a fallback for source development. The older `web/` entry point remains available for compatibility; the supported launcher is `pmd-converter web`.
 
 ## JavaScript APIs
+
+In your application folder, install the release tarball locally with `npm install /path/to/pmd-converter-1.3.0.tgz`, or install the versioned GitHub package. A global installation provides terminal commands; local installation lets normal package imports resolve in your project.
 
 Browser (serve the bundled `public/assets/pdfjs/` and `public/assets/templates/` on the same origin):
 

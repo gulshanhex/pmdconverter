@@ -10,7 +10,7 @@
 
 ## Site, Studio and discovery
 
-- Clean `npm ci`, all twelve Node model/PWA/handoff tests and the Astro production build pass.
+- Clean `npm ci`, all fourteen Node model/PWA/handoff tests and the Astro production build pass.
 - All 50 published starter designs import into separate editable drafts. One design from every category exports valid PMD/ZIP. The renderer generated all thumbnails and found no clipped text frames. Two-sided layouts retain independent sides.
 - Studio editing, local fonts, autosave/reload, undo/redo, lock/hide, page duplication, legacy schema migration, conflict copy, failed/interrupted save recovery, fresh-origin backup import and PMD/ZIP export pass. Hidden layers are omitted from output; locked layers remain printable.
 - PDF, image and Word empty/loaded views plus Studio and template cards were checked at 320, 360, 390, 412, 768, 1024 and 1440 px in light/dark. No page/control overflow; template download buttons stay inside static/dynamic/filtered cards; phone pickers precede secondary controls. Cropped screenshots show actual synthetic test projects.
@@ -26,3 +26,9 @@ Native Adobe PageMaker 7 opening remains **unverified**. PageMaker 7 launched in
 A physical Android device and Android-browser touch/export were not tested. Android native Python/PDFium is not claimed. Word rendering uses browser font/layout behavior and can differ from Microsoft Word; some legacy DOC files are rejected when the reader can recover only plain text. Save those as DOCX or PDF rather than losing tables/images silently. PMD exports flatten each page; editable elements stay in Studio drafts/backups. Browser storage belongs to one origin; backups transfer drafts across domains/devices.
 
 Exact release assets, commits, CI and automatic Cloudflare deployment results are recorded in the GitHub releases. `/version.json` identifies the hosted version, source revision and exact engine pin.
+
+## 10 December follow-up
+
+Custom page setup adds mm/in/pt conversion, orientation, existing-page resizing with optional artwork scaling, undo/redo, autosave and backup support. Browser checks inspect exported PMD twips and setup-dialog bounds across the same seven widths and both themes. Windows Git checkouts preserve the hashed template JSON bytes through `.gitattributes` instead of applying CRLF conversion.
+
+Final UI evidence: 45 pages (44 canonical plus 404), 540 Chromium/WebKit captures; actual colors stay light/dark under the opposite OS preference, template/design buttons remain inside their cards, and no page errors occur. Custom size/resize/export and snapping also pass in both browser engines. The phone footer uses collapsible groups to avoid repeating long link columns.
