@@ -12,3 +12,7 @@ public/media/** linguist-generated
 *.icc linguist-vendored
 
 public/app/** linguist-generated=true
+
+# Integrity hashes cover the original LF bytes, including on Windows checkouts.
+public/assets/templates/blank-sizes.json -text
+python/pmd_converter/assets/blank-sizes.json -text
