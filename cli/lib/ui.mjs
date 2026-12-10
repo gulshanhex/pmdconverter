@@ -48,6 +48,7 @@ export function help() {
   ${color.cyan("pmd-converter inspect <file>")}  Check PMD container and dimensions
   ${color.cyan("pmd-converter web")}             Start the local browser converter
   ${color.cyan("pmd-converter studio")}          Open Design Studio in your browser
+  ${color.cyan("pmd-converter word")}            Open local DOC/DOCX converter in your browser
   ${color.cyan("pmd-converter doctor")}          Verify this installation
 
   ${color.bold("CONVERSION OPTIONS")}

@@ -81,6 +81,8 @@ Encrypted PDFs: use the dashboard’s masked password prompt, or set `PMD_PASSWO
 
 ## Local browser workspace and Design Studio
 
+Choose **Word → PMD (DOC / DOCX)** in the terminal toolbox, or run `pmd-converter word`. This opens the bundled local Word converter in your browser for DOC/DOCX preview, page selection and PMD/ZIP export. It works offline after installation; it is a browser launcher, not a native command-line Word renderer.
+
 Choose **Text** to type on the canvas. Double-click an existing text frame or select it and choose **Edit text**. Use **Ctrl/Cmd+Enter** to finish. Choose a system font or import a local TTF/OTF file to carry it with the draft and backup.
 
 Choose **Custom page size** or **Page setup** for width/height in mm, inches or points, orientation and optional artwork scaling. Custom dimensions survive undo, autosave and project backups.
@@ -182,3 +184,7 @@ MIT. Bundled assets and native dependencies retain their own licenses; see [THIR
 ![Studio quick actions](docs/screenshots/studio-quick-actions.png)
 
 Web/Studio images are actual interface captures using synthetic sample content. CLI images preserve actual PTY output rendered in a terminal, rather than invented transcripts.
+
+Choose **Word → PMD (DOC / DOCX)** in the CLI toolbox or run `pmd-converter word` to open the bundled local Word browser tool.
+
+![Actual Word converter launcher](docs/screenshots/cli-word.png)

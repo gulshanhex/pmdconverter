@@ -111,9 +111,10 @@ pmdconverter photo.png --output photo.pmd --dpi 150 --quality 92
 pmdconverter book.pdf --output pages.zip --pages 1,3-5
 pmdconverter inspect photo.pmd
 pmd-converter web --port 4177 --no-open
+pmd-converter word --no-open
 ~~~
 
-Use --force only to intentionally replace existing output. For encrypted Node CLI PDFs use PMD_PASSWORD or the dashboard's masked prompt, not a password in a public command line. Use the CLI help/README for all current flags. Word conversion and Studio editing require the bundled browser workspace; no native Word CLI is claimed.
+Use --force only to intentionally replace existing output. For encrypted Node CLI PDFs use PMD_PASSWORD or the dashboard's masked prompt, not a password in a public command line. Use the CLI help/README for all current flags. Choose Word → PMD (DOC / DOCX) in the toolbox or run pmd-converter word to launch the local Word page. Word rendering and Studio editing require the browser workspace; no native Word CLI renderer is claimed.
 
 ## JavaScript integration
 

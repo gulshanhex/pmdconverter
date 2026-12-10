@@ -4,6 +4,7 @@
 
 - Refresh bundled web/Studio screenshots, CLI captures and AI-readable tool/FAQ/API documentation.
 - Keep native Python 1.3.0 and conversion behavior unchanged.
+- Add Word DOC/DOCX to the terminal toolbox and a `word` launcher for the bundled local browser converter.
 
 
 ## 1.3.0 — 2026-12-10

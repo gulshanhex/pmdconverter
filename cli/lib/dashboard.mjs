@@ -19,6 +19,11 @@ export async function dashboard(commands) {
           hint: "pages, passwords & batch ZIP",
         },
         {
+          value: "word",
+          label: "Word → PMD (DOC / DOCX)",
+          hint: "local browser · preview, pages & ZIP",
+        },
+        {
           value: "image",
           label: "Image → PMD",
           hint: "PNG, JPEG, WebP, TIFF & more",
@@ -56,7 +61,7 @@ export async function dashboard(commands) {
     p.outro("See you next time.");
     return;
   }
-  if (["web", "studio", "doctor"].includes(choice)) {
+  if (["web", "word", "studio", "doctor"].includes(choice)) {
     await commands[choice]();
     return;
   }

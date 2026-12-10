@@ -30,6 +30,9 @@ async function web(v = {}, route = "") {
 async function studio(v = {}) {
   await web(v, "pmd-design-studio/");
 }
+async function word(v = {}) {
+  await web(v, "word-to-pmd-converter/");
+}
 
 async function main() {
   const { values: v, positionals } = parse(process.argv.slice(2));
@@ -45,7 +48,7 @@ async function main() {
   if (!command) {
     if (process.stdin.isTTY && process.stdout.isTTY) {
       const { dashboard } = await import("./lib/dashboard.mjs");
-      await dashboard({ convert, templates, doctor, web, studio });
+      await dashboard({ convert, templates, doctor, web, studio, word });
     } else help();
     return;
   }
@@ -55,6 +58,7 @@ async function main() {
     if (!(await doctor(v)).ok) process.exitCode = 1;
   } else if (command === "web") await web(v);
   else if (command === "studio") await studio(v);
+  else if (command === "word") await word(v);
   else if (command === "inspect") {
     if (rest.length !== 1)
       throw new Error("Usage: pmd-converter inspect file.pmd");
