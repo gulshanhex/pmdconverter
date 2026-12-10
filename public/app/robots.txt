@@ -1,9 +1,32 @@
+# Public search, AI search, user-requested fetches and training crawlers are allowed.
+# Wildcard also covers Manus, xAI/Grok, DeepSeek and future/unnamed agents.
+# Product names are not invented user-agent tokens. Twitterbot is a link-preview bot, not proof of Grok access.
 User-agent: *
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Googlebot-News
+User-agent: Google-Extended
+User-agent: bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: MistralAI-User
+User-agent: MistralAI-Index
+User-agent: MistralAI-Training
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: meta-webindexer
+User-agent: facebookexternalhit
+User-agent: Twitterbot
 Allow: /
-Disallow: /*?project=
-Disallow: /*?verify=
+Disallow: /*?*project=
+Disallow: /*?*verify=
 
 Sitemap: https://pmdconverter-site.joanyadams3.workers.dev/sitemap-index.xml
 
+# Crawl rules are not authentication and do not guarantee indexing or citations.
 # Human and AI-readable site guide: /llms.txt
 # Detailed Markdown guide: /llms.md

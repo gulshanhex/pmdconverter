@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1 — 2026-12-10
+
+- Refresh bundled web/Studio screenshots, CLI captures and AI-readable tool/FAQ/API documentation.
+- Keep native Python 1.3.0 and conversion behavior unchanged.
+
+
 ## 1.3.0 — 2026-12-10
 
 - Replace the Python CLI bridge with independent Pillow/PDFium image and PDF conversion, packaged templates, PDF selection/ZIP and installed-wheel tests without Node.

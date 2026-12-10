@@ -170,3 +170,15 @@ npm run bundle:web -- ../pmdconverter-site/dist
 See [architecture](docs/architecture.md), [installation troubleshooting](docs/installation.md), and [verification / changed-file map](docs/verification.md). Tests validate rendered output and PMD container geometry. Native Adobe PageMaker opening requires a machine running PageMaker 7 and is not implied by a passing binary test.
 
 MIT. Bundled assets and native dependencies retain their own licenses; see [THIRD_PARTY.md](THIRD_PARTY.md).
+
+## Current interface captures
+
+![Current PDF web workspace](docs/screenshots/site-home.png)
+
+![Image converter](docs/screenshots/image-tool.png)
+
+![Word converter](docs/screenshots/word-tool.png)
+
+![Studio quick actions](docs/screenshots/studio-quick-actions.png)
+
+Web/Studio images are actual interface captures using synthetic sample content. CLI images preserve actual PTY output rendered in a terminal, rather than invented transcripts.
