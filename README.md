@@ -85,6 +85,8 @@ Choose **Text** to type on the canvas. Double-click an existing text frame or se
 
 Choose **Custom page size** or **Page setup** for width/height in mm, inches or points, orientation and optional artwork scaling. Custom dimensions survive undo, autosave and project backups.
 
+Right-click the canvas, a layer or a page for **Quick actions**, or use its toolbar button on a phone. Copy/cut/paste between pages of the same draft, duplicate, lock/hide, reorder, insert elements, adjust pages, undo, preview/export or save a backup. Shift+F10 opens the canvas menu; arrows navigate and Escape closes it. Text fields retain normal browser editing actions.
+
 Use **Line** for solid, dashed or dotted rules. Enable **Transparent fill** for outline-only shapes. Layer opacity runs from 0% to 100%. **Fit page** and zoom up to 500% change the view while preserving print dimensions.
 
 ```sh
