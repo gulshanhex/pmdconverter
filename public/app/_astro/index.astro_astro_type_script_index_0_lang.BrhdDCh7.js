@@ -1,1 +1,0 @@
-import{t as e}from"./controller.spKNfmo8.js";e();

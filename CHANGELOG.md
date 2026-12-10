@@ -6,6 +6,7 @@
 - Bundle local DOC/DOCX → PDF preview → PMD conversion, Hindi fallback fonts and six file-handoff directions; no document uploads.
 - Add custom page dimensions in mm, inches or points, orientation, page resizing with optional artwork scaling, undo and recovery.
 - Ship 50 editable Studio starter designs, phone panels, lock/hide layers and independent page duplication.
+- Simplify template cards to one size line and equal labelled actions; collapse secondary phone options and fit navigation at larger text sizes.
 - Replace the embedded favicon bitmap with a reproducible vector P/arrow mark and refresh discovery/keyword wording.
 - Fix standalone web PDF assets, load races and stale results; fix Windows PDF resource separators and portable CLI test paths.
 - Include optional Sharp WASM fallback for Android Termux and correct local font MIME types.

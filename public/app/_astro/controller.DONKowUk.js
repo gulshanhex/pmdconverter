@@ -8,25 +8,23 @@ import{i as e,r as t,t as n}from"./image-handoff.Dsv9wMDU.js";import{t as r}from
         </button>
       </div>
       <p class="template-group-desc">${n.desc}</p>
-    `;let c=document.createElement(`div`);c.className=`template-grid`;for(let e of r){let t=document.createElement(`article`);t.className=`template-card`;let r=s(e.w).toFixed(0),i=s(e.h).toFixed(0),a=(e.w/20).toFixed(0),o=(e.h/20).toFixed(0),l=e.file.includes(`compact-disc`)?`md3-album`:n.cardIcon,u=`/pagemaker-7-blank-templates/${e.slug}/`,d=`/downloads/templates/${e.slug}.pmd`;t.innerHTML=`
+    `;let c=document.createElement(`div`);c.className=`template-grid`;for(let e of r){let t=document.createElement(`article`);t.className=`template-card`;let r=s(e.w).toFixed(1).replace(/\.0$/,``),i=s(e.h).toFixed(1).replace(/\.0$/,``),a=e.file.includes(`compact-disc`)?`md3-album`:n.cardIcon,o=`/pagemaker-7-blank-templates/${e.slug}/`,l=`/downloads/templates/${e.slug}.pmd`;t.innerHTML=`
         <div class="template-card-top">
           <div class="template-card-title">
-            <svg class="md3-icon template-card-icon" width="18" height="18"><use href="#${l}"/></svg>
-            <h4><a class="template-card-link" href="${u}"></a></h4>
+            <svg class="md3-icon template-card-icon" width="18" height="18"><use href="#${a}"/></svg>
+            <h4><a class="template-card-link" href="${o}"></a></h4>
           </div>
           <div class="template-card-actions">
-            <span class="template-cat"></span>
             <button type="button" class="info-btn info-btn-sm" aria-label="Details about ${e.name}" aria-expanded="false">
               <svg class="md3-icon" width="14" height="14"><use href="#md3-info"/></svg>
             </button>
           </div>
         </div>
-        <div class="template-dims">${r} × ${i} mm · ${a} × ${o} pt</div>
+        <div class="template-dims">${r} × ${i} mm</div>
         <div class="template-card-footer">
-          <a class="chip-mini" href="/pmd-design-studio/?template=${e.slug}">Start designing</a>
-          <span class="template-twips">${e.w}, ${e.h} twips</span>
-          <a class="tpl-dl-icon-btn" href="${d}" download="${e.slug}-pagemaker-7.pmd" aria-label="Download ${e.name} blank .pmd" title="Download ${e.name} (.pmd)">
-            <svg class="md3-icon" width="16" height="16" aria-hidden="true"><use href="#md3-download"/></svg>
+          <a class="template-design-btn" href="/pmd-design-studio/?template=${e.slug}" aria-label="Start designing with ${e.name}">Design</a>
+          <a class="tpl-dl-icon-btn" href="${l}" download="${e.slug}-pagemaker-7.pmd" aria-label="Download ${e.name} blank .pmd" title="Download ${e.name} (.pmd)">
+            <svg class="md3-icon" width="16" height="16" aria-hidden="true"><use href="#md3-download"/></svg><span>Download</span>
           </a>
         </div>
-      `,t.querySelector(`h4 a`).textContent=e.name,t.querySelector(`.template-cat`).textContent=n.badge,t.querySelector(`.info-btn`).dataset.info=`tpl:${e.file}`,c.appendChild(t)}i.append(o,c),e.appendChild(i)}}function Se(){let e=document.getElementById(`template-grid`),t=Array.from(document.querySelectorAll(`[data-tpl-filter]`));t.forEach(n=>{n.addEventListener(`click`,()=>{t.forEach(e=>e.classList.toggle(`is-active`,e===n)),xe(e,n.dataset.tplFilter),b(e)})}),b(document)}function Ce(e){pe(e),ie(fe),ue(),he(),le(),be(),_e(),Se(),S(),x()}export{k as a,A as i,Q as n,P as r,Ce as t};
+      `,t.querySelector(`h4 a`).textContent=e.name,t.querySelector(`.info-btn`).dataset.info=`tpl:${e.file}`,c.appendChild(t)}i.append(o,c),e.appendChild(i)}}function Se(){let e=document.getElementById(`template-grid`),t=Array.from(document.querySelectorAll(`[data-tpl-filter]`));t.forEach(n=>{n.addEventListener(`click`,()=>{t.forEach(e=>e.classList.toggle(`is-active`,e===n)),xe(e,n.dataset.tplFilter),b(e)})}),b(document)}function Ce(e){pe(e),ie(fe),ue(),he(),le(),be(),_e(),Se(),S(),x()}export{k as a,A as i,Q as n,P as r,Ce as t};

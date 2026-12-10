@@ -1,4 +1,4 @@
-# Release verification — 9 December 2026
+# Release verification — 10 December 2026
 
 ## Engine and Python
 
@@ -31,4 +31,8 @@ Exact release assets, commits, CI and automatic Cloudflare deployment results ar
 
 Custom page setup adds mm/in/pt conversion, orientation, existing-page resizing with optional artwork scaling, undo/redo, autosave and backup support. Browser checks inspect exported PMD twips and setup-dialog bounds across the same seven widths and both themes. Windows Git checkouts preserve the hashed template JSON bytes through `.gitattributes` instead of applying CRLF conversion.
 
+The full visual audit captures every canonical page plus 404 across Chromium phone/tablet/desktop sizes and WebKit phone/tablet sizes in both themes, using the opposite OS color preference. It checks actual page overflow, template/design action bounds, computed page colors, browser errors and screenshots. Raw captures and the review index are saved with the release work evidence.
+
 Final UI evidence: 45 pages (44 canonical plus 404), 540 Chromium/WebKit captures; actual colors stay light/dark under the opposite OS preference, template/design buttons remain inside their cards, and no page errors occur. Custom size/resize/export and snapping also pass in both browser engines. The phone footer uses collapsible groups to avoid repeating long link columns.
+
+The supplied template-card screenshot exposed clutter that the earlier bounds checks did not detect: repeated category badges, stacked twips and a wrapping action label. Cards now show a name, one mm size line and equal labelled Design/Download actions. A follow-up checks 64 combinations of Chromium/WebKit, eight widths (320–1536 px), both themes and normal/120% text. It checks line counts, action hit targets, filtered cards, picker order, collapsed options and real Studio navigation/CFB downloads. Representative phone and desktop screenshots were visually reviewed. The hidden workbench no longer leaves a blank gap below the picker.
