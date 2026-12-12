@@ -169,7 +169,7 @@ The checked-in local app is generated from the companion site. To refresh it aft
 npm run bundle:web -- ../pmdconverter-site/dist
 ```
 
-See [architecture](docs/architecture.md), [installation troubleshooting](docs/installation.md), and [verification / changed-file map](docs/verification.md). Tests validate rendered output and PMD container geometry. Native Adobe PageMaker opening requires a machine running PageMaker 7 and is not implied by a passing binary test.
+See [architecture](docs/architecture.md), [installation troubleshooting](docs/installation.md), and [verification / changed-file map](docs/verification.md). Tests validate rendered output and PMD container geometry; the project owner has also manually confirmed that generated PMD files and all shipped blank templates open natively in Adobe PageMaker 7.
 
 MIT. Bundled assets and native dependencies retain their own licenses; see [THIRD_PARTY.md](THIRD_PARTY.md).
 

@@ -21,7 +21,7 @@
 
 ## Practical limits
 
-Native Adobe PageMaker 7 opening remains **unverified**. PageMaker 7 launched in the Windows VM, but the available UI automation could not reliably control its file dialog; launching the application is not proof that a generated PMD opens. Byte/geometry/browser tests do not replace this native-open check.
+Native Adobe PageMaker 7 opening is **confirmed by the project owner's manual testing**: generated PMD files and all shipped blank templates open natively in Adobe PageMaker 7. The PMD writer uses PageMaker-compatible technology, and the tested generated files remain readable by the native application. This manual result complements the automated byte, geometry and browser checks.
 
 A physical Android device and Android-browser touch/export were not tested. Android native Python/PDFium is not claimed. Word rendering uses browser font/layout behavior and can differ from Microsoft Word; some legacy DOC files are rejected when the reader can recover only plain text. Save those as DOCX or PDF rather than losing tables/images silently. PMD exports flatten each page; editable elements stay in Studio drafts/backups. Browser storage belongs to one origin; backups transfer drafts across domains/devices.
 
