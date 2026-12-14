@@ -1,0 +1,1 @@
+import{t as e}from"./faq-controls.BHrvJa_D.js";e();

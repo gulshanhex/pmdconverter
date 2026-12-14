@@ -2,7 +2,7 @@
   "id": "/",
   "name": "PMD Converter",
   "short_name": "PMD Converter",
-  "description": "Convert PDF, Word DOC/DOCX and images to Adobe PageMaker 7 on your device.",
+  "description": "PageMaker 7 converters, a layout design studio and blank templates. Create PMD files on your device.",
   "lang": "en",
   "start_url": "/",
   "scope": "/",
@@ -43,7 +43,7 @@
     {
       "name": "PDF to PMD",
       "short_name": "PDF to PMD",
-      "url": "/#converter-app",
+      "url": "/pdf-to-pagemaker-7-pmd-converter/",
       "icons": [
         {
           "src": "/icons/tools/pdf-to-pmd-192.png",
@@ -55,7 +55,7 @@
     {
       "name": "Image to PMD",
       "short_name": "Image to PMD",
-      "url": "/image-to-pmd-converter/",
+      "url": "/jpg-png-jpeg-image-to-pagemaker-7-pmd-converter/",
       "icons": [
         {
           "src": "/icons/tools/image-to-pmd-192.png",
@@ -67,7 +67,7 @@
     {
       "name": "Word to PMD",
       "short_name": "Word to PMD",
-      "url": "/word-to-pmd-converter/",
+      "url": "/word-doc-and-docx-to-pagemaker-7-pmd-converter/",
       "icons": [
         {
           "src": "/icons/icon-192.png",

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 — 2026-12-14
+
+- Bundle 100 editable publication editions with original photography, paper textures, background artwork and typographic treatments.
+- Add publication search across full edition copy, combined category and purpose filters, and print PDF downloads.
+- Correct template action sizing, filter expansion and footer grouping.
+- Serve JPEG artwork with the appropriate content type in the local web runtime.
+
+
 ## 1.3.1 — 2026-12-10
 
 - Refresh bundled web/Studio screenshots, CLI captures and AI-readable tool/FAQ/API documentation.

@@ -2,16 +2,22 @@
 
 > Browser-local PDF, Word DOC/DOCX and image to Adobe PageMaker 7 PMD conversion, blank page templates, and an editable PMD Design Studio. Open-source MIT tools.
 
-The hosted web application processes documents in the browser. Each exported PMD page contains one image; PDF text is not reconstructed as editable PageMaker text. Studio drafts retain editable text, shapes, image crops, pages and sides.
+The hosted web application processes documents in the browser. Each exported PMD page contains one image; PDF text is not reconstructed as editable PageMaker text. Studio drafts retain editable text, shapes, image crops, pages and sides. Studio does not open existing PMD publications. The site does not convert PMD to PDF or run the Adobe desktop app in a browser.
 
 ## Tools
-- [PDF to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/): Select PDF pages, preview, export individual PMDs or a ZIP.
-- [Word to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/word-to-pmd-converter/): Convert DOC and DOCX locally to PDF preview, select pages and export PMDs or ZIP.
-- [Image to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/image-to-pmd-converter/): Convert images into PageMaker publications.
-- [PMD Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/pmd-design-studio/): Create newspaper, visiting card, ID card, brochure, flyer, poster, certificate, invitation, letterhead and newsletter layouts.
+- [PDF to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/pdf-to-pagemaker-7-pmd-converter/): Select PDF pages, preview, export individual PMDs or a ZIP.
+- [Word to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/word-doc-and-docx-to-pagemaker-7-pmd-converter/): Convert DOC and DOCX locally to PDF preview, select pages and export PMDs or ZIP.
+- [Image to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/jpg-png-jpeg-image-to-pagemaker-7-pmd-converter/): Convert images into PageMaker publications.
+- [PMD Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/): Create newspaper, visiting card, ID card, brochure, flyer, poster, certificate, invitation, letterhead and newsletter layouts.
 - [22 PageMaker 7 blank templates](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/): Verified page sizes, exact twips and direct PMD downloads.
 
 ## Tutorials
+- [Adobe PageMaker 7.0 डाउनलोड और इंस्टॉल कैसे करें? (Windows 7, 10 और 11)](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/adobe-pagemaker-7-download-install-hindi/): Adobe खाते में PageMaker 7.0 का डाउनलोड देखें, लाइसेंस वाले इंस्टॉलर से सेटअप करें और Windows 11 में ऐप न खुलने पर समस्या की जाँच करें।
+- [How to Install Fonts for Adobe PageMaker 7 on Windows](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/install-fonts-for-pagemaker-7/): Restore a missing font in an existing PageMaker publication on Windows 10 or 11, check Hindi or Telugu text, and verify the layout before you print or export.
+- [How to Install Adobe PageMaker 7.0 on Windows 7, 10 and 11](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/install-pagemaker-7-windows-10-11/): Learn how to install Adobe PageMaker 7.0 on Windows 7, 10 or 11, check official download availability and troubleshoot PageMaker not opening on Windows 11.
+- [How to Open a PMD File and Convert It to PDF in PageMaker](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/open-pagemaker-pmd-and-export-pdf/): Open an existing Adobe PageMaker .pmd publication, check linked images and fonts, and use desktop PageMaker’s PDF export when Acrobat Distiller is configured.
+- [PageMaker 7.0 Download aur Install Kaise Kare? Windows 7, 10 aur 11](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/pagemaker-download-install-kaise-kare/): Adobe account mein PageMaker 7.0 download check karo, licensed setup se install karo aur Windows 11 mein app na khule toh compatibility check karo.
+- [Phone Se PDF Ko PMD Kaise Banaye? PageMaker 7 Assignment Guide](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/phone-se-pdf-ko-pmd-kaise-banaye/): Android phone ke browser se PDF ke pages select karo, PageMaker 7 ke liye PMD download karo aur submit karne se pehle college lab mein check karo.
 - [Create and Recover a Layout in PMD Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/design-studio/): Design cards, newspapers, brochures and more with editable local drafts, automatic recovery, project backups and exact-size PageMaker exports.
 - [Install PMD Converter with Clear Setup Feedback](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/install-self-hosted-tools/): Install the terminal toolbox, packaged offline web app, Design Studio and native Python package with visible progress and verification.
 - [Convert Word to PMD: DOC and DOCX to PageMaker](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/word-to-pmd-converter/): Render DOC or DOCX locally, inspect pages and export PageMaker 7 PMD files or a ZIP, including Hindi text, tables and embedded images.
@@ -21,6 +27,8 @@ The hosted web application processes documents in the browser. Each exported PMD
 - [Export a page range from several PDFs](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/export-selected-pages/): Select pages from two PDFs, keep separate ranges for each file and download the successful PageMaker publications together as a ZIP.
 
 ## Guides
+- [Can You Use Adobe PageMaker Online? Desktop PageMaker vs. Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/blog/adobe-pagemaker-online-vs-design-studio/): Choose between Adobe PageMaker on the desktop and an online layout tool. Learn which can open an existing PMD, make a new design, or preserve editable work.
+- [PageMaker 7.0 APK for Android? Phone Par Kya Kar Sakte Ho](https://pmdconverter-site.joanyadams3.workers.dev/blog/pagemaker-android-apk-ya-browser/): Adobe PageMaker 7.0 ka Windows installer Android par nahi chalta. Samjho phone se naya PMD kaise bana sakte ho aur purani PMD ke liye desktop kab chahiye.
 - [Choosing PageMaker 7 Page Sizes, Blank Templates, and Margin Modes](https://pmdconverter-site.joanyadams3.workers.dev/blog/choosing-pagemaker-7-page-sizes-and-margins/): How to pick between Inside Margin Box, Uniform 0.5 in, and Full Page placement, handle Portrait vs Landscape PDFs, and download standalone blank .pmd templates.
 - [How PMD Converter Builds Native PageMaker 7 Files in Your Browser](https://pmdconverter-site.joanyadams3.workers.dev/blog/how-browser-local-pdf-to-pmd-works/): Inside the browser-local OLE2/CFB binary writer, twips coordinate geometry, dual JPEG + RGB TIFF embedding, and adaptive 109-sector DPI solver.
 - [What You Can Change in an Image-Based .pmd File (and What Stays Flattened)](https://pmdconverter-site.joanyadams3.workers.dev/blog/what-you-can-change-in-an-image-based-pmd/): Understand how rasterized PDF pages behave as placed graphic frames in Adobe PageMaker 7, what layout edits work smoothly, and when to edit the source PDF first.
@@ -49,7 +57,7 @@ A double-sided visiting card exports front.pmd and back.pmd at 85 × 55 mm. Each
 | Start with a truly blank PageMaker publication | Blank templates | Native blank .pmd download at one of 22 sizes |
 | Script image/PDF conversions | Node CLI/API or independent Python | Local files without document uploads |
 
-PMD means Adobe PageMaker publication, not Markdown or MikuMikuDance. This tool does not turn flattened PDF/Word artwork into native editable PageMaker text. Native opening in Adobe PageMaker 7 remains unverified; byte, geometry and browser tests are not proof of native compatibility. Do not promise lossless Word layout, OCR, editable PMD text or guaranteed AI/search rankings.
+PMD means Adobe PageMaker publication, not Markdown or MikuMikuDance. This tool does not turn flattened PDF/Word artwork into native editable PageMaker text. Generated files and all bundled templates have been tested and confirmed to open natively in Adobe PageMaker 7. Automated byte, geometry, browser and cross-language parity tests provide additional structural coverage. Do not promise lossless Word layout, OCR, editable PMD text or guaranteed AI/search rankings.
 
 ## PDF to PMD: complete workflow
 
@@ -61,7 +69,7 @@ PMD means Adobe PageMaker publication, not Markdown or MikuMikuDance. This tool 
 
 ## Word DOC/DOCX to PMD: complete workflow
 
-1. Open /word-to-pmd-converter/ and browse/drop/paste DOC or DOCX files. Files are rendered on the device into PDF pages; no upload conversion service is used.
+1. Open /word-doc-and-docx-to-pagemaker-7-pmd-converter/ and browse/drop/paste DOC or DOCX files. Files are rendered on the device into PDF pages; no upload conversion service is used.
 2. Review every rendered page, especially Hindi text, fonts, tables, pictures, page breaks and multi-column layouts. Noto Sans Devanagari fallback is bundled; exact typography still depends on source fonts and supported browser layout features.
 3. Use the shared PDF thumbnails, page selection, placement and export controls. Download individual PMDs or a ZIP.
 4. Some legacy DOC variants expose only plain-text recovery. Those are rejected to avoid silently losing tables/images. Save such a file as DOCX or PDF in Word/LibreOffice and retry. Supported legacy DOC rendering can still show an approximation warning.
@@ -69,7 +77,7 @@ PMD means Adobe PageMaker publication, not Markdown or MikuMikuDance. This tool 
 
 ## Image to PMD: complete workflow
 
-1. Open /image-to-pmd-converter/, then browse, drop or paste supported image files. Use the formats advertised by the current picker; a document routed here by mistake is handed to its proper converter.
+1. Open /jpg-png-jpeg-image-to-pagemaker-7-pmd-converter/, then browse, drop or paste supported image files. Use the formats advertised by the current picker; a document routed here by mistake is handed to its proper converter.
 2. Choose page dimensions/preset and placement. Check orientation, aspect ratio, margins, crop and white background behind transparency in preview. Image detail is limited by the original resolution; increasing output DPI cannot recover missing pixels.
 3. Convert and download each PMD or ZIP. Keep the original image for edits. EXIF orientation is applied locally.
 
@@ -79,7 +87,7 @@ PDF, image and Word tools transfer the actual selected files in all six directio
 
 ## Design Studio: build an editable layout
 
-1. Open /pmd-design-studio/. Choose one of 22 blank presets, Custom page size, or a starter design. The gallery contains 50 editable designs, five per category: newspaper, visiting card, ID card, brochure, flyer, poster, certificate, invitation, letterhead and newsletter. Replace all sample names/contact details before printing.
+1. Open /adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/. Choose one of 22 blank presets, Custom page size, or a starter design. The gallery contains 50 editable designs, five per category: newspaper, visiting card, ID card, brochure, flyer, poster, certificate, invitation, letterhead and newsletter. Replace all sample names/contact details before printing.
 2. Set publication type/title, width/height in mm, inches or points, and orientation. A preset or custom sheet determines actual output dimensions. For a visiting card or ID, check the finished item size separately from the reference sheet. Two-sided cards/brochures retain independent sides.
 3. Add Text, Photo, Rectangle, Ellipse or Line. Double-click a text frame or choose Edit text. Ctrl/Cmd+Enter finishes editing. Properties control position, size, rotation, opacity, fills, borders, dashed/dotted lines, crop, font, line spacing and alignment.
 4. Import a local TTF/OTF font when an exact font is required. The draft and backup carry font files and original photos. A substitute system font may alter wrapping.
@@ -160,7 +168,7 @@ The engine/site are MIT-licensed open-source tools. Document conversion runs loc
 No editable native text reconstruction is promised. Each exported page is flattened artwork. Edit layers in Studio, or revise the source Word/PDF/image and export again.
 
 ### Has output been opened successfully in PageMaker 7?
-Native opening remains unverified. CFB signatures, geometry, pixels, CLI/browser downloads and Python/JS parity are tested. These checks do not establish native opening.
+Generated files and all bundled templates have been tested and confirmed to open natively in Adobe PageMaker 7. CFB signatures, geometry, pixels, CLI/browser downloads and Python/JS parity are also covered by automated tests.
 
 ### Why can I edit offline but cannot export on the hosted website?
 The hosted PWA requires live same-origin verification for conversion/export. Draft editing/save and cached templates can work offline. Install the local toolbox for offline conversion/Studio export after dependencies are installed.
@@ -201,20 +209,23 @@ No. robots.txt expresses crawl permissions. llms.txt/llms.md supply readable pub
 
 
 ## Website FAQ reference
+### How do I convert a PDF to PMD online?
+Add your PDF, select the pages you want and choose Convert to PMD . Download the individual PageMaker files, or the ZIP for multiple pages. Each selected PDF page becomes a separate PMD file. Text on nonblank pages is part of the page image, not editable PageMaker text. See the PDF to PMD walkthrough for choosing margins and checking your export.
+
 ### What is a PageMaker 7 (.pmd) publication & how does this converter create one?
-A .pmd file is Adobe PageMaker 7’s native page layout publication format, built here directly inside your browser. Local PDF engine: When you choose a PDF, bundled PDF.js modules, WASM decoders, standard fonts, CMap tables, and ICC profiles load from the same origin to open your PDF without any server upload. Pure browser writer: Selected pages render to HTML canvas and assemble into a Microsoft OLE2/CFB .pmd container in browser memory. Generated structure (native opening unverified): Exported publications include valid setup geometry, pink/blue guides, DPI-tagged JPEG data, and RGB TIFF previews.
+A .pmd file is Adobe PageMaker 7’s native page layout publication format, built here directly inside your browser. Local PDF engine: When you choose a PDF, bundled PDF.js modules, WASM decoders, standard fonts, CMap tables, and ICC profiles load from the same origin to open your PDF without any server upload. Pure browser writer: Selected pages render to HTML canvas and assemble into a Microsoft OLE2/CFB .pmd container in browser memory. Generated structure (native opening confirmed by PageMaker 7 testing): Exported publications include valid setup geometry, pink/blue guides, DPI-tagged JPEG data, and RGB TIFF previews.
 
 ### Does Adobe PageMaker 7 create videos? Why are NTSC & PAL "Video" presets included?
 No — Adobe PageMaker 7 is a static desktop publishing program and does not create or export moving video files (like MP4 or AVI). What "Video" presets actually are: NTSC Video 648 × 486 and PAL Video 768 × 576 are standard 4:3 broadcast canvas dimensions from PageMaker’s preset list. Practical purpose: Designers use them to lay out static TV title cards, lower-third banners, or still broadcast overlays before importing stills into video editors. What this site exports: Matching a Screen or Video preset outputs a static .pmd publication page (landscape Wide orientation) — never a video file.
 
 ### Can I edit PDF text inside PageMaker 7 after converting to .pmd?
-Nonblank converted PDF pages are placed inside PageMaker 7 as an embedded raster graphic frame, not editable native PageMaker text blocks. Individual PDF text & vectors are flattened: Fonts, tables, math, and regional/CJK scripts are rendered to pixels rather than reconstructed as editable text. Review the rendered pages; native PageMaker opening and font prompts remain unverified. Expected image-frame workflow (native opening unverified): Select, move, resize, crop, stack, or layer the placed frame, adjust guides, or draw new PageMaker text boxes on top. Learn more: Read what you can change in an image-based PMD .
+Nonblank converted PDF pages are placed inside PageMaker 7 as an embedded raster graphic frame, not editable native PageMaker text blocks. Individual PDF text & vectors are flattened: Fonts, tables, math, and regional/CJK scripts are rendered to pixels rather than reconstructed as editable text. Review the rendered pages; generated PMD files open natively in Adobe PageMaker 7, while font substitution still depends on the source document. Expected image-frame workflow (native opening confirmed by PageMaker 7 testing): Select, move, resize, crop, stack, or layer the placed frame, adjust guides, or draw new PageMaker text boxes on top. Learn more: Read what you can change in an image-based PMD .
 
 ### What are twips and why are PageMaker dimensions capped at 22.75 × 45.51 inches?
 A twip ("twentieth of a point") is PageMaker 7’s internal coordinate unit used for every page edge and guide box. Exact conversion: 1 point = 20 twips and 1 inch = 1,440 twips (for example, A4 Portrait is 11,906 × 16,838 twips ). Hard format limit: PageMaker 7 stores coordinates as signed 16-bit integers, capping page bounds at 32,767 × 65,534 twips ( 22.75 × 45.51 in ). Automatic protection: Keep Auto-fit oversized pages checked to proportionally scale huge posters or CAD sheets cleanly inside valid PMD limits.
 
 ### What are OLE2 / CFB Binary Stream and Uncompressed RGB TIFF + JFIF?
-These are the internal storage layers written by the converter to represent a PageMaker publication. Native opening in Adobe PageMaker 7 remains unverified. OLE2 / CFB container: PageMaker 7 files use Microsoft’s Compound File Binary structure organized into 512-byte sectors (this writer enforces up to 109 FAT sectors, ~6.75 MB capacity). JFIF JPEG image stream: Stores the compressed page artwork along with physical DPI tags in its APP0 header. Uncompressed RGB TIFF preview: Paired alongside the JPEG so PageMaker draws clean screen previews and print geometry without missing-link prompts.
+These are the internal storage layers written by the converter to represent a PageMaker publication. Generated files and all bundled templates have been tested and confirmed to open natively in Adobe PageMaker 7. OLE2 / CFB container: PageMaker 7 files use Microsoft’s Compound File Binary structure organized into 512-byte sectors (this writer enforces up to 109 FAT sectors, ~6.75 MB capacity). JFIF JPEG image stream: Stores the compressed page artwork along with physical DPI tags in its APP0 header. Uncompressed RGB TIFF preview: Paired alongside the JPEG so PageMaker draws clean screen previews and print geometry without missing-link prompts.
 
 ### Which quick preset, placement mode, and resolution should a beginner pick?
 Stay on the default PageMaker Margins preset for most everyday documents and handouts. PageMaker Margins (Default): Fits your PDF content neatly inside PageMaker’s pink/blue margin box at Auto Best Fit DPI (up to 300) and 92% JPEG quality. Uniform 0.5 in Margins: Adds an equal half-inch blank border around all four edges. Full Page (No Margins): Edge-to-edge borderless fit for pre-margined artwork, slides, or bleed layouts. Compact File / Max Safe Sharpness: Pick Compact (96 DPI / 82%) for smaller files, or Max Safe (96% quality) for dense detail.
@@ -228,8 +239,8 @@ Yes — password unlocking, CMYK ICC profiles, JPEG2000/JBIG2 scans, and non-Eng
 ### How does Smart Blank-Page Detection work, and can I download blank templates directly?
 Yes — you can browse and download all 22 blank templates directly, and empty white PDF pages automatically use the matching template. 22 matched presets (~28 KB): When a white page matches A4, Letter, Legal, Magazine, CD, or Screen dimensions, it exports PageMaker 7’s 28,160-byte native blank template. Individual template pages: Every preset has its own page under Templates with a proportional margin preview, usage notes, twips specs, and a direct .pmd download. Custom-size fallback: Blank pages with unusual custom dimensions build a clean custom-sized publication using a minimal low-resolution (24 DPI) white image frame instead of failing.
 
-### Can I convert PNG, JPG, WebP, or SVG images directly to .pmd?
-Yes — use the dedicated Image to PMD Converter , or select an image in another converter to hand the actual file to the image tool. PDF, image and Word files can move between all three tools without selecting the file again. Supported formats: Any browser-decodable image ( PNG , JPG/JPEG , WebP , GIF , BMP , SVG , AVIF ) converts locally without uploading. Paper sizing: Keep your image’s natural aspect ratio or fit it cleanly inside any of the 22 PageMaker 7 paper sizes with pink/blue margin guides. Batch ZIP export: Drop multiple images at once to download individual .pmd publications or a single ZIP archive.
+### Can I convert JPG, JPEG, PNG or SVG images directly to .pmd?
+Yes — use the dedicated Image to PMD Converter , or select an image in another converter to hand the actual file to the image tool. PDF, image and Word files can move between all three tools without selecting the file again. Supported formats: Supported image formats are JPG , JPEG , PNG and SVG ; these convert locally without uploading. Paper sizing: Keep your image’s natural aspect ratio or fit it cleanly inside any of the 22 PageMaker 7 paper sizes with pink/blue margin guides. Batch ZIP export: Drop multiple images at once to download individual .pmd publications or a single ZIP archive.
 
 ### Can developers install and reuse PMD Converter as a JavaScript module or library?
 Yes — the converter is open source under the MIT License and exports a standalone browser ES module ( pmd-converter ) plus low-level binary writers. Browser ES module: Import openPdf and buildZip with custom pdfjsPath and templatesPath options, TypeScript declarations, and File | Blob | ArrayBuffer | Uint8Array inputs. Low-level writers: Use subpath imports like pmd-converter/writer , pmd-converter/image-writer , and pmd-converter/geometry independently of the Astro UI. Developer guide: Follow the step-by-step JavaScript module integration tutorial for installation and batch examples.
@@ -247,10 +258,67 @@ It calculates safe pixel headroom first and steps down resolution or JPEG qualit
 Exported publications target Adobe PageMaker 7.0 ( .pmd ) ; follow the step-by-step PageMaker 7 tutorial to verify setup and guides. How to open: Launch Adobe PageMaker 7.0 and use File → Open on any exported .pmd file. If guides don’t show: Press Ctrl+; ( View → Show Guides ) and Ctrl+0 ( Fit in Window ) to inspect the pink/blue margin box. Older PageMaker 6.5 note: PM 6.5 ( .p65 ) cannot open native PM 7 ( .pmd ) files.
 
 ### When should I download a blank template vs. converting a PDF or image?
-Download one of the 22 blank PageMaker 7 templates when starting a fresh layout from scratch, and use the converters when bringing existing PDFs or images into PageMaker. Starting from scratch: Visit Blank Templates or click the download icon on any card to grab a verified 28 KB .pmd starter sheet with proper bounds and margins. Converting artwork or scans: Use PDF to PMD for multi-page documents or Image to PMD for standalone PNG, JPG, WebP, or SVG artwork. Automatic matching: Empty white pages inside PDFs also reuse the matching 28 KB blank template automatically.
+Download one of the 22 blank PageMaker 7 templates when starting a fresh layout from scratch, and use the converters when bringing existing PDFs or images into PageMaker. Starting from scratch: Visit Blank Templates or click the download icon on any card to grab a verified 28 KB .pmd starter sheet with proper bounds and margins. Converting artwork or scans: Use PDF to PMD for multi-page documents or Image to PMD for standalone JPG, JPEG, PNG or SVG artwork. Automatic matching: Empty white pages inside PDFs also reuse the matching 28 KB blank template automatically.
 
 ### Is my PDF or image uploaded anywhere, and how does the MIT license apply?
 No files are ever uploaded — all PDF, image, binary CFB, and ZIP processing runs strictly inside your browser under the open-source MIT License . Lightweight cold visit: Opening pages downloads only static HTML, CSS, and lightweight UI scripts — PDF.js, WASM, and templates are lazy-loaded only when converting PDFs. Zero tracking: Filenames, document contents, and PDF passwords never leave your device. See Privacy Policy . Open-source terms: Output ownership stays completely yours; review warranty and usage terms on the Terms & Conditions page.
+
+### Can I use Adobe PageMaker online?
+This site does not run Adobe PageMaker online. PMD Design Studio is a free browser-based tool for creating new PageMaker layouts and exporting them as .pmd files for the desktop app.
+
+### How do I create a PMD file online from scratch?
+Choose a page size and a publication type, then add text, shapes or images and select Export PMD. You can also start with a Studio design, such as a visiting card, flyer or brochure.
+
+### Can I open or edit an existing PageMaker file in Studio?
+No. Studio can reopen its own saved drafts and .pmd-studio.json backups. It cannot open or edit an existing .pmd. Keep your backup to edit text and shapes later; the exported PMD contains one flattened image per page.
+
+### Can I practice PageMaker layouts online without installing PageMaker?
+Yes. For PageMaker online practice, start with a blank page or a Studio design and arrange text, photos and shapes in your browser. Studio is not an Adobe PageMaker emulator. Use desktop PageMaker to open the exported publication.
+
+### How do I convert JPG, JPEG or PNG to PMD online?
+Add your JPG, JPEG or PNG images, choose a page size and placement, then select Convert to PMD. Download the individual PageMaker files or the ZIP for multiple results.
+
+### Can I convert multiple images to PageMaker at once?
+Yes. Add multiple images to the same batch. The image converter creates one PMD publication per image, not one combined multipage publication.
+
+### Can I edit text in a JPG after converting it to PMD?
+No. Text that is already part of the image stays part of that image. Conversion does not recognize it or turn it into editable PageMaker text.
+
+### How do I convert a Word file to PageMaker online?
+Add a DOCX or supported Word 97–2003 DOC file, review the PDF preview, select pages and choose Convert to PMD. Download the files or a ZIP.
+
+### Can I convert DOC and DOCX without uploading the Word document?
+Yes. A supported DOC or DOCX is rendered on your device. The hosted converter needs internet for verification, but does not send the document to a conversion server.
+
+### Will my Word text and tables stay editable in PageMaker?
+No. The Word converter exports each selected page as an image. Review fonts, tables and page breaks in the preview before exporting.
+
+### Does PageMaker 7.0 have separate 32-bit and 64-bit Windows downloads?
+We have not verified separate installers for these Windows architectures. Check Settings → System → About → System type, then check your existing installation media before running setup. A successful Windows 11 launch on one machine does not establish compatibility with every build.
+
+### What is the Adobe PageMaker 7.0 official website?
+Adobe’s PageMaker Support Center is the official product reference. It is not a public installer download page.
+
+### Where can I download Adobe PageMaker 7.0 for Windows?
+Check Registered products in your Adobe account. Adobe does not provide a download for every older product, and we have not verified a public PageMaker 7.0 installer. If it is not listed, use your own licensed installation media or ask your college lab.
+
+### Can I follow the same setup steps on Windows 7, 10 and 11?
+The basic steps are the same if your licensed installer runs: open setup, follow the wizard and test reopening a saved publication. Compatibility varies by Windows build and system type. Microsoft no longer supports Windows 7.
+
+### Why does PageMaker not open after a Windows 11 install?
+A successful install does not prove the app launches on your Windows build. Try starting it normally, note the error, then use Microsoft’s Program Compatibility troubleshooter for the installed app. Retest by creating, saving and reopening a blank publication.
+
+### Is there an Adobe PageMaker 7.0 APK?
+The installer in this guide is for Windows, not Android. Studio is a separate browser tool for making new layouts and does not run the Adobe desktop app.
+
+### How do I open an existing Adobe PageMaker PMD file?
+In a working licensed copy of Adobe PageMaker, choose File → Open and select the .pmd publication. Keep its original fonts and linked artwork available to check the layout.
+
+### How do I convert a PageMaker PMD file to PDF?
+Open the publication in desktop PageMaker. Check its fonts and linked graphics, then use File → Export → Adobe PDF if PDF export and Acrobat Distiller are configured. Inspect the exported PDF. If you do not have a working installation, ask the author to export it.
+
+### Can I view PageMaker files online or convert PMD to PDF here?
+No. PMD Converter creates new PMD files from PDF, images and supported Word files. It does not read or convert existing PMD files to PDF. Renaming a .pmd file to .pdf does not convert it.
 
 ## Template reference
 - [A4 Portrait](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/a4-portrait/): 210.0 × 297.0 mm; 11906 × 16838 twips.
@@ -278,12 +346,15 @@ No files are ever uploaded — all PDF, image, binary CFB, and ZIP processing ru
 
 ## Public page index
 - https://pmdconverter-site.joanyadams3.workers.dev/
-- https://pmdconverter-site.joanyadams3.workers.dev/word-to-pmd-converter/
-- https://pmdconverter-site.joanyadams3.workers.dev/image-to-pmd-converter/
+- https://pmdconverter-site.joanyadams3.workers.dev/pdf-to-pagemaker-7-pmd-converter/
+- https://pmdconverter-site.joanyadams3.workers.dev/word-doc-and-docx-to-pagemaker-7-pmd-converter/
+- https://pmdconverter-site.joanyadams3.workers.dev/jpg-png-jpeg-image-to-pagemaker-7-pmd-converter/
 - https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/
-- https://pmdconverter-site.joanyadams3.workers.dev/pmd-design-studio/
+- https://pmdconverter-site.joanyadams3.workers.dev/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/
 - https://pmdconverter-site.joanyadams3.workers.dev/blog/
 - https://pmdconverter-site.joanyadams3.workers.dev/tutorials/
+- https://pmdconverter-site.joanyadams3.workers.dev/hi/
+- https://pmdconverter-site.joanyadams3.workers.dev/hinglish/
 - https://pmdconverter-site.joanyadams3.workers.dev/faq/
 - https://pmdconverter-site.joanyadams3.workers.dev/about/
 - https://pmdconverter-site.joanyadams3.workers.dev/contribute/

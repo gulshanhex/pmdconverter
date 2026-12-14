@@ -46,10 +46,10 @@ Or run `install.cmd` inside a checkout. The PowerShell installer shows its actua
 
 ## Install a release asset
 
-Download `pmd-converter-1.3.0.tgz` from [Releases](https://github.com/gulshanhex/pmdconverter/releases/tag/v1.3.0), open a terminal in its download folder, then run each command separately:
+Download `pmd-converter-1.4.0.tgz` from [Releases](https://github.com/gulshanhex/pmdconverter/releases/tag/v1.4.0), open a terminal in its download folder, then run each command separately:
 
 ```sh
-npm install --global ./pmd-converter-1.3.0.tgz --foreground-scripts
+npm install --global ./pmd-converter-1.4.0.tgz --foreground-scripts
 pmdconverter doctor
 pmd-converter studio
 ```
@@ -110,7 +110,7 @@ The small HTML/CSS/JS converter under `public/tool/` is retained as a fallback f
 
 ## JavaScript APIs
 
-In your application folder, install the release tarball locally with `npm install /path/to/pmd-converter-1.3.0.tgz`, or install the versioned GitHub package. A global installation provides terminal commands; local installation lets normal package imports resolve in your project.
+In your application folder, install the release tarball locally with `npm install /path/to/pmd-converter-1.4.0.tgz`, or install the versioned GitHub package. A global installation provides terminal commands; local installation lets normal package imports resolve in your project.
 
 Browser (serve the bundled `public/assets/pdfjs/` and `public/assets/templates/` on the same origin):
 
