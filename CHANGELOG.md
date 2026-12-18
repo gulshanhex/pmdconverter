@@ -35,8 +35,9 @@ All notable project changes are documented here.
 ## Unreleased
 
 - Added contributor governance documents, issue forms, pull request guidance, and security/support workflows.
-- Added a fresh-clone verification command and documented CLI, Web, and Module entry points.
-- Improved blog/tutorial navigation, template card links, Terms/FAQ discoverability, and the branded 404 page.
+- Added a fresh-clone verification command and documented the CLI, simple Web UI, and reusable Module entry points.
+- Improved blog/tutorial page switching with a side library on desktop and an off-canvas drawer on phones, icon-only template downloads with full-card links, FAQ/Terms call-to-action links, and a pasteboard 404 page.
+- Refreshed the bundled site snapshot and promoted pmdconverter.app and the GitHub repository inside the lightweight standalone web UI.
 
 ## 1.2.1 — 2026-12-09
 

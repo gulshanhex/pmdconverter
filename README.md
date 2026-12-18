@@ -2,6 +2,12 @@
 
 A local PageMaker 7 toolbox: a color terminal dashboard, PDF/image conversion, batch ZIP, 22 blank templates, PMD inspection, and a browser workspace with local Word conversion and Design Studio. Source code is MIT licensed.
 
+## Three ways to use PMD Converter
+
+1. **CLI** — `pmd-converter` (or `pmdconverter`) opens the interactive terminal toolbox. `pmd-converter convert input.pdf -o output.pmd` handles scripted conversion, with `templates`, `inspect`, `doctor`, `archive` and `word` alongside it. See [Your terminal toolbox](#your-terminal-toolbox).
+2. **Simple web UI** — run `pmd-converter web` (or `npm start` from a source checkout) to serve the local browser workspace on loopback. A source checkout without a bundled site snapshot serves the lightweight standalone converter in `public/tool/`, which includes links to [pmdconverter.app](https://pmdconverter.app/) and this GitHub repository. Release builds serve the full offline site snapshot in `public/app/`. See [Local browser workspace and Design Studio](#local-browser-workspace-and-design-studio).
+3. **Reusable module** — install the package locally and import `pmd-converter` in browser apps or `pmd-converter/node` in Node.js (`openPdfNode`, `convertImageNode`, `inspectPmd`). Low-level binary/geometry subpaths and the native Python package in `python/` are included. See [JavaScript APIs](#javascript-apis).
+
 ![The interactive PMD Converter dashboard](docs/screenshots/cli-dashboard.png)
 
 ## Install with visible progress
@@ -106,7 +112,7 @@ The release contains a built snapshot of the [site repository](https://github.co
 
 Design Studio supports ten publication categories, independent pages/sides, text, imported images, shapes, numeric positioning, dragging/resizing, layer order, undo/redo, guides and preview. A two-sided visiting card exports `front.pmd` and `back.pmd` in a ZIP. **The Studio draft keeps editable elements; every exported PMD page contains one image.** The gallery ships 50 original editable starter designs across ten categories, separate from the 22 blank presets. Lock/hide layers, duplicate pages and use the phone panel controls. Replace sample copy before printing.
 
-The small HTML/CSS/JS converter under `public/tool/` is retained as a fallback for source development. The older `web/` entry point remains available for compatibility; the supported launcher is `pmd-converter web`.
+The small HTML/CSS/JS converter under `public/tool/` is retained as a fallback for source development and links to the official site and GitHub repository. The older `web/` entry point remains available for compatibility; the supported launcher is `pmd-converter web`.
 
 ## JavaScript APIs
 
