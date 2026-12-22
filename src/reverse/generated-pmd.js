@@ -66,6 +66,11 @@ function extract(bytes){
  if(size<4096||size>bytes.length)invalid('Invalid PageMaker stream size.');
  const out=new Uint8Array(size);
  let id=d.getUint32(244,true);
+ // PageMaker 6.0 can allocate its regular stream differently from our 7.x
+ // writer. Hand off the verified native version marker before applying the
+ // generated-only chain-length invariant; never bypass the native decoder.
+ const first=block(id);
+ if(same(first.subarray(108,112),[0x4d,0x50,0x00,0x06]))unsupported('Native PageMaker 6.0 stream.');
  for(let p=0;p<size;p+=SECTOR){if(used.has(id))invalid('Repeated or overlapping stream sector.');const s=block(id);used.add(id);out.set(s.subarray(0,size-p),p);id=fat[id];}
  if(id!==END)invalid('Incorrect compound stream length.');
  // Writer has no other regular allocations. Do not quietly ignore extra live data.

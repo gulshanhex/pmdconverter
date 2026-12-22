@@ -1,6 +1,8 @@
 /** Native Adobe PageMaker layout import using libpagemaker/librevenge (WASM).
  * File bytes never leave the browser; worker termination bounds parser runtime.
  */
+import {tiffPreviewToPng} from './native-tiff.js';
+
 const NS = 'http://www.w3.org/2000/svg';
 const XLINK = 'http://www.w3.org/1999/xlink';
 const tags = new Set('svg g defs rect circle ellipse line polyline polygon path text tspan image use clipPath mask pattern linearGradient radialGradient stop marker title desc'.split(' '));
@@ -23,13 +25,19 @@ export function sanitizeNativeSvg(svg) {
   if (bounds.length !== 4 || !bounds.every(Number.isFinite) || bounds[2] <= 0 || bounds[3] <= 0 || bounds[2] > 14400 || bounds[3] > 14400) throw Error('Invalid page geometry.');
   const clean = document.implementation.createDocument(NS,'svg');
   const root = clean.documentElement;
-  let omitted = false, count=0;
+  let omitted = false, count=0, imagePixels=0;
   const copy = (from,to,depth) => {
     if (depth>100 || ++count>200000) throw Error('Publication is too complex to safely preview.');
     for (const attr of from.attributes) {
       const {localName:key,value,namespaceURI} = attr;
       if (key === 'href') {
-        if ((namespaceURI === XLINK || !namespaceURI) && validHref.test(value) && (from.localName==='use' ? value.startsWith('#') : from.localName==='image')) to.setAttribute('href',value);
+        if ((namespaceURI === XLINK || !namespaceURI) && from.localName==='image' && /^data:image\/tiff;base64,/i.test(value)) {
+          try {
+            const converted=tiffPreviewToPng(value,32_000_000-imagePixels);
+            imagePixels+=converted.pixels;
+            to.setAttribute('href',converted.href);
+          } catch { omitted=true; }
+        } else if ((namespaceURI === XLINK || !namespaceURI) && validHref.test(value) && (from.localName==='use' ? value.startsWith('#') : from.localName==='image')) to.setAttribute('href',value);
         else omitted=true;
       } else if (key === 'style' && !namespaceURI) {
         for (const declaration of value.split(';')) {

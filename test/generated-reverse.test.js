@@ -64,3 +64,9 @@ test('malformed compound files and malformed generated records fail in bounded t
  assert.throws(()=>parseGeneratedPmd(modify(v=>v.setUint32(start+tiffDesc+4,0xffffffff,true))),InvalidGeneratedPmdError);
  assert.throws(()=>parseGeneratedPmd(modify((v,b)=>{const at=v.getUint32(start+tiffDesc+4,true);b[start+at]=0;})),InvalidGeneratedPmdError);
 });
+
+test('native 6.0 marker dispatches to native reader before generated-only stream allocation checks',()=>{
+ const p=write(),v=new DataView(p.buffer),start=(v.getUint32(44,true)+2)*512;
+ p.set([0x4d,0x50,0x00,0x06],start+108);
+ assert.throws(()=>parseGeneratedPmd(p),UnsupportedGeneratedPmdError);
+});
