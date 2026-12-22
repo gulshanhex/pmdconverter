@@ -1,6 +1,6 @@
 # PMD Converter
 
-A local PageMaker 7 toolbox: a color terminal dashboard, PDF/image conversion, batch ZIP, 22 blank templates, PMD inspection, and a browser workspace with local Word conversion and Design Studio. Source code is MIT licensed.
+A local PageMaker 7 toolbox: a color terminal dashboard, PDF/image conversion, batch ZIP, 22 blank templates, PMD inspection, and a browser workspace with local Word conversion, Design Studio and browser-local reverse PageMaker recovery. Project source code is MIT licensed; the bundled native-format importer and its dependencies retain their own licenses.
 
 **Official website: [pmdconverter.app](https://pmdconverter.app/)** · [Website source](https://github.com/gulshanhex/pmdconverter-site) · [Releases](https://github.com/gulshanhex/pmdconverter/releases) · [Wiki](https://github.com/gulshanhex/pmdconverter/wiki)
 
@@ -13,8 +13,27 @@ A local PageMaker 7 toolbox: a color terminal dashboard, PDF/image conversion, b
 | Add conversion to a Node.js or browser app | [JavaScript module tutorial](docs/tutorials/javascript.md) |
 | Use an independent Python package (no Node) | [Python tutorial](python/README.md) |
 | Use Android / Termux | [Termux setup and real workflows](docs/termux.md) |
-| Learn the installed six-tool interface | [Numbered local browser guide](docs/tutorials/local-web.md) |
+| Recover a PageMaker PMD, PM6 or P65 into PDF, Word or images | [Browser recovery walkthrough](https://pmdconverter.app/tutorials/recover-pagemaker-files-to-pdf-word-images/) |
+| Learn the installed browser interface | [Numbered local browser guide](docs/tutorials/local-web.md) |
 | Make a new editable design before PMD export | [Design Studio guides](https://pmdconverter.app/tutorials/design-studio/) |
+
+## Reverse PageMaker conversion in the browser
+
+- [PMD to PDF](https://pmdconverter.app/pmd-to-pdf-converter/)
+- [PMD to Word](https://pmdconverter.app/pmd-to-word-doc-docx-converter/)
+- [PMD to images](https://pmdconverter.app/pmd-to-image-jpg-png-svg-converter/)
+- [PM6 recovery](https://pmdconverter.app/pagemaker-6-pm6-file-converter/) and [P65 recovery](https://pmdconverter.app/pagemaker-6-5-p65-file-converter/)
+
+The engine recognizes PMD Converter's own image-based output and blank templates and has a separate browser-local WebAssembly import path for supported native PageMaker files. The native importer is best-effort: check recovered fonts, linked graphics, layout and page order. Use visual PDF/DOCX/RTF or a text-only DOCX when native text was recovered; the latter does not reconstruct the visual layout. Genuine binary DOC is not exported. PNG, JPEG, SVG, WebP, BMP and TIFF/TIF output are supported, with ZIP for multiple images. The reverse module operates in modern browsers; the hosted UI performs the existing availability check but does not upload publications. The installed browser workspace supports offline import/export. No native Python or command-line reverse API is claimed.
+
+```js
+import { parsePmd, exportReverse } from 'pmd-converter/reverse';
+const document = await parsePmd(await file.arrayBuffer());
+const { blob, filename } = await exportReverse(document, 'pdf', { dpi: 150, filename: file.name });
+// Download the Blob with filename after inspecting the recovered page previews.
+```
+
+See [generated reader details](docs/generated-pmd-reverse-reader.md) and [the browser recovery tutorial](https://pmdconverter.app/tutorials/recover-pagemaker-files-to-pdf-word-images/) for constraints.
 
 ## Three ways to use PMD Converter
 
@@ -216,3 +235,5 @@ Choose **Word → PMD (DOC / DOCX)** in the CLI toolbox or run `pmd-converter wo
 ![Actual Word converter launcher](docs/screenshots/cli-word.png)
 
 See the [CLI tutorial](docs/tutorials/cli.md) for the current command walkthrough and verification screenshots. The [official tool guides](https://pmdconverter.app/tutorials/) illustrate hosted browser controls; the local packaged snapshot has the same supported workflows with its installed/offline runtime marker.
+
+[![Reverse recovery in the browser](docs/screenshots/reverse-desktop-preview.webp)](https://pmdconverter.app/tutorials/recover-pagemaker-files-to-pdf-word-images/)

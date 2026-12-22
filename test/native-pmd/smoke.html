@@ -1,0 +1,16 @@
+<!doctype html><html><body>running<script type="module">
+import {parseNativePmd,sanitizeNativeSvg} from '../../src/reverse/native-pmd.js';
+import {assertSafeReverseSvg,exportReverse} from '../../src/reverse/export-reverse.js';
+try {
+  const bytes=new Uint8Array(await (await fetch('./shapes.pmd')).arrayBuffer());
+  const imported=await parseNativePmd(bytes);
+  const pages=imported.pages.map(page=>({widthPt:page.widthPt,heightPt:page.heightPt,svgSize:assertSafeReverseSvg(page.svg).length,text:page.text,objects:(page.svg.match(/<(path|rect|ellipse|line|polygon|polyline|text)\b/g)||[]).length}));
+  const png=await exportReverse(imported,'png',{dpi:72});
+  let malformedRejected=false;
+  try{await parseNativePmd(bytes.slice(0,1024));}catch{malformedRejected=true}
+  const safe=sanitizeNativeSvg('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 30"><script>alert(1)<\/script><image href="https://example.com/a"/><rect width="1" height="1" style="fill: url(https://example.com/b);stroke: red" onclick="a()"/></svg>');
+  assertSafeReverseSvg(safe.page.svg);
+  const report={pages,warnings:imported.warnings,png:png.blob.size,malformedRejected,unsafeOmitted:safe.omitted&&!/example.com|script|onclick/.test(safe.page.svg)};
+  document.body.textContent=JSON.stringify({ok:pages.length>0&&pages.some(p=>p.objects>0)&&malformedRejected&&report.unsafeOmitted,report});
+} catch(error){document.body.textContent=JSON.stringify({ok:false,error:error.stack||error.message});}
+</script></body></html>

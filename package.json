@@ -1,8 +1,8 @@
 {
   "name": "pmd-converter",
-  "version": "1.4.1",
+  "version": "1.5.0",
   "license": "MIT",
-  "description": "Local PDF and image to PageMaker PMD toolkit: interactive terminal, browser app, reusable API.",
+  "description": "Browser-local PDF, Word and images to PageMaker PMD toolkit, PMD reverse conversion, terminal and reusable APIs.",
   "repository": {
     "type": "git",
     "url": "https://github.com/gulshanhex/pmdconverter.git"
@@ -38,7 +38,12 @@
     "ole2",
     "cfb",
     "browser",
-    "pdfjs"
+    "pdfjs",
+    "pmd-to-pdf",
+    "pmd-to-word",
+    "pmd-to-image",
+    "p65",
+    "pm6"
   ],
   "type": "module",
   "bin": {
@@ -66,6 +71,10 @@
     "./node": {
       "types": "./src/node.d.ts",
       "default": "./src/node.js"
+    },
+    "./reverse": {
+      "types": "./src/reverse/index.d.ts",
+      "default": "./src/reverse/index.js"
     }
   },
   "engines": {

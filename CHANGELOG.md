@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0 — 2026-12-22
+
+- Implement browser-local recovery of generated PageMaker PMD and native PageMaker publications through the bounded WebAssembly importer.
+- Export actual PDF, visual DOCX/RTF, text-only DOCX where recoverable, PNG/JPEG/SVG/WebP/BMP/TIFF and image ZIPs.
+- Add reverse converter pages and legacy PM6/P65 entry points to the installed browser app.
+- Preserve original file bytes; report best-effort fidelity limitations, not native editability.
+
+
 ## 1.4.1 — 2026-12-22
 
 - Refresh the bundled browser workspace and Design Studio from the companion site.
