@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.3 — 2026-12-22
+
+- Refine bundled navigation active state and tool icons; keep native APIs unchanged.
+
+
 ## 1.5.2 — 2026-12-22
 
 - Bundle unified responsive recovery UI, shared menu icons, converter backgrounds, 3D WebP cards and updated browser documentation; native Node/Python APIs remain unchanged.
