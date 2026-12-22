@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.1 — 2026-12-22
+
+- Bundle the verified v1.5.1 browser workspace: six independent legacy recovery tools and automatic same-origin file handoffs. Native Node and Python APIs remain unchanged.
+
+
 ## 1.5.0 — 2026-12-22
 
 - Implement browser-local recovery of generated PageMaker PMD and native PageMaker publications through the bounded WebAssembly importer.

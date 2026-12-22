@@ -237,3 +237,9 @@ Choose **Word → PMD (DOC / DOCX)** in the CLI toolbox or run `pmd-converter wo
 See the [CLI tutorial](docs/tutorials/cli.md) for the current command walkthrough and verification screenshots. The [official tool guides](https://pmdconverter.app/tutorials/) illustrate hosted browser controls; the local packaged snapshot has the same supported workflows with its installed/offline runtime marker.
 
 [![Reverse recovery in the browser](docs/screenshots/reverse-desktop-preview.webp)](https://pmdconverter.app/tutorials/recover-pagemaker-files-to-pdf-word-images/)
+
+### Browser workspace v1.5.1
+
+[Open PMD Converter](https://pmdconverter.app/). The installed browser workspace now has separate PDF, Word and image tools for each of PMD, PM6 and P65; the legacy cards appear last. All six supported input families show a warning and then transfer the selected file locally to the matching converter; PMD/PM6/P65 mismatches retain the output family. Mixed batches show links and unsupported input stays on the current page. This is a browser UI improvement, not a new native CLI/Python conversion capability. No publication is uploaded; hosted availability verification and native fidelity limits remain unchanged.
+
+[PM6 to PDF](https://pmdconverter.app/pm6-to-pdf-converter/) · [PM6 to Word](https://pmdconverter.app/pm6-to-word-doc-docx-converter/) · [PM6 to Images](https://pmdconverter.app/pm6-to-image-jpg-png-svg-converter/) · [P65 to PDF](https://pmdconverter.app/p65-to-pdf-converter/) · [P65 to Word](https://pmdconverter.app/p65-to-word-doc-docx-converter/) · [P65 to Images](https://pmdconverter.app/p65-to-image-jpg-png-svg-converter/)
