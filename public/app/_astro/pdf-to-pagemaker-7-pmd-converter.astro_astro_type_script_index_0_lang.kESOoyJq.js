@@ -1,1 +1,0 @@
-import{t as e}from"./controller.CorFBNeC.js";e();
