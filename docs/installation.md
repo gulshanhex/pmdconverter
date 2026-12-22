@@ -1,5 +1,7 @@
 # Installation and troubleshooting
 
+[Official online tools](https://pmdconverter.app/) · [Versioned GitHub release assets](https://github.com/gulshanhex/pmdconverter/releases) · [CLI walkthrough](tutorials/cli.md)
+
 Use `node scripts/setup.mjs` inside a checkout, `install.cmd` on Windows, or the remote installers in the README. Expect numbered steps, dependency logs, doctor results and a final success line. If a command is taking a while, setup emits “Still running” every eight seconds. A failed dependency or verification step returns a nonzero exit status.
 
 ![Installation checks](screenshots/cli-setup.png)
@@ -19,6 +21,10 @@ Choose a new output name, or intentionally replace it with `--force`. The CLI do
 ## Local web app
 
 `pmd-converter web --port 4177 --no-open` prints a loopback URL. Open it manually and leave the terminal running. If the port is busy, choose another; drafts are tied to browser + host + port, so download a project backup before switching. Local conversion and Studio export do not need internet after installation.
+
+## Python installation
+
+Use the [independent Python installation guide](../python/README.md). It is not a bridge that calls Node. Use a virtual environment and compatible Pillow/PDFium wheels, then test with `python -m pmd_converter --help`. Native Android Python is not verified; the [Termux guide](termux.md) covers the Node path.
 
 ## Hosted PWA
 

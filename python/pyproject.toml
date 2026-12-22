@@ -13,6 +13,8 @@ readme = "README.md"
 dependencies = ["Pillow>=11.3,<14", "pypdfium2>=5,<6"]
 
 [project.urls]
+Homepage = "https://pmdconverter.app/"
+Documentation = "https://github.com/gulshanhex/pmdconverter/blob/main/python/README.md"
 Repository = "https://github.com/gulshanhex/pmdconverter"
 
 [project.scripts]

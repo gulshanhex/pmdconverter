@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.1 — 2026-12-22
+
+- Refresh the bundled browser workspace and Design Studio from the companion site.
+- Expand Node CLI and JavaScript tutorials, Python examples and Android / Termux guidance. Add current command evidence and canonical website links.
+- Document editable Studio drafts separately from flattened PMD exports.
+- Fix the local Studio launcher to open the actual bundled editor; preserve the old printed launcher path as a redirect. Serve WebP and AVIF artwork with their correct image content types.
+- Preserve the native Python converter at 1.3.0; no PDF/image conversion-engine runtime change in this local workspace refresh.
+
 ## 1.4.0 — 2026-12-14
 
 - Bundle 100 editable publication editions with original photography, paper textures, background artwork and typographic treatments.

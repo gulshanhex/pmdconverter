@@ -14,6 +14,8 @@ const mime = {
   ".png": "image/png",
   ".jpg": "image/jpeg",
   ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
+  ".avif": "image/avif",
   ".svg": "image/svg+xml",
   ".ico": "image/x-icon",
   ".woff2": "font/woff2",
@@ -51,6 +53,12 @@ export async function startWeb({ port = 4177 } = {}) {
       );
       if (pathname === "/web" || pathname === "/web/") {
         response.writeHead(302, { Location: "/" });
+        response.end();
+        return;
+      }
+      // Preserve the previously printed Studio launcher URL on the installed bundle.
+      if (pathname === "/pmd-design-studio" || pathname === "/pmd-design-studio/") {
+        response.writeHead(302, { Location: "/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/" });
         response.end();
         return;
       }

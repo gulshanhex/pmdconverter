@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdtemp, readFile, rm, writeFile, readdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { spawnSync } from "node:child_process";
@@ -108,6 +108,16 @@ test("local server serves the installed app marker, rejects writes and private p
     const response = await fetch(url);
     assert.ok(response.ok);
     assert.match(await response.text(), /pmd-runtime.*installed/);
+    // The browser workspace ships compressed artwork; strict content type
+    // avoids incorrect binary metadata and keeps nosniff enabled.
+    const files = await readdir(fileURLToPath(new URL("../public/app/media/", import.meta.url)), { recursive: true });
+    const webp = files.find(file => file.endsWith(".webp"));
+    if (webp) {
+      const asset = await fetch(url + "media/" + webp.replaceAll("\\", "/"));
+      assert.equal(asset.status, 200);
+      assert.equal(asset.headers.get("content-type"), "image/webp");
+      assert.equal(asset.headers.get("x-content-type-options"), "nosniff");
+    }
     assert.equal((await fetch(url + "package.json")).status, 404);
     assert.equal(
       (await fetch(url, { method: "POST", body: "test" })).status,

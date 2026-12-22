@@ -28,10 +28,10 @@ async function web(v = {}, route = "") {
   });
 }
 async function studio(v = {}) {
-  await web(v, "pmd-design-studio/");
+  await web(v, "adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/");
 }
 async function word(v = {}) {
-  await web(v, "word-to-pmd-converter/");
+  await web(v, "word-doc-and-docx-to-pagemaker-7-pmd-converter/");
 }
 
 async function main() {

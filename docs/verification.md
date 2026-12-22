@@ -1,4 +1,10 @@
-# Release verification — 10 December 2026
+# Release verification
+
+## 22 December 2026 engine documentation refresh
+
+Linux x64 cloud test (Node v24.24.0, npm 11.21.3, Python 3.12.16): fresh npm install, 19/19 automated checks and 6/6 doctor checks passed. Real CLI image conversion and geometry inspection, selected four PDF pages to ZIP, blank template export, and Node image/PDF API conversions succeeded. The image preset rotated the source landscape artwork to A4 landscape as expected. Python 1.3.0: all ten native source tests passed, including writer parity with Node; wheel and sdist built. Actual PTY output was recorded for the numbered CLI and Python screenshots. The new Studio CLI launcher test checks the actual canonical local route and former launcher redirect; the local web server test validates correct WebP content type and nosniff. Installed loopback browser test with external requests blocked and navigator.onLine=false: six homepage cards and Editorial filter loaded; PDF, Word and image sample conversion produced valid CFB PMD downloads; desktop and 390px touch-viewport Studio created, saved and exported new PMD designs through the real controls. Captured eight numbered browser screenshots with matching controls. This refresh does not change the native conversion engine and is not a new Windows, native PageMaker, physical Android, or Termux test. See the [official website](https://pmdconverter.app/) for current browser guides.
+
+## 10 December 2026 historical verification
 
 ## Engine and Python
 

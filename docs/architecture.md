@@ -1,5 +1,7 @@
 # Architecture
 
+[Official website](https://pmdconverter.app/) · [JavaScript integration](tutorials/javascript.md) · [CLI usage](tutorials/cli.md)
+
 Two repositories have separate source ownership. `pmdconverter` owns the reusable engine, terminal UI, Node API, installers, native Python writer, and packaged local runtime. `pmdconverter-site` owns the Astro/PWA website and Design Studio source.
 
 ## Shared engine

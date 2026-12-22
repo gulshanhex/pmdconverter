@@ -2,9 +2,23 @@
 
 A local PageMaker 7 toolbox: a color terminal dashboard, PDF/image conversion, batch ZIP, 22 blank templates, PMD inspection, and a browser workspace with local Word conversion and Design Studio. Source code is MIT licensed.
 
+**Official website: [pmdconverter.app](https://pmdconverter.app/)** · [Website source](https://github.com/gulshanhex/pmdconverter-site) · [Releases](https://github.com/gulshanhex/pmdconverter/releases) · [Wiki](https://github.com/gulshanhex/pmdconverter/wiki)
+
+## Choose the right tool
+
+| Your goal | Best starting point |
+| --- | --- |
+| Convert without installing anything | [Official browser tools](https://pmdconverter.app/) |
+| Convert many PDF pages or images with a script | [Node CLI tutorial](docs/tutorials/cli.md) |
+| Add conversion to a Node.js or browser app | [JavaScript module tutorial](docs/tutorials/javascript.md) |
+| Use an independent Python package (no Node) | [Python tutorial](python/README.md) |
+| Use Android / Termux | [Termux setup and real workflows](docs/termux.md) |
+| Learn the installed six-tool interface | [Numbered local browser guide](docs/tutorials/local-web.md) |
+| Make a new editable design before PMD export | [Design Studio guides](https://pmdconverter.app/tutorials/design-studio/) |
+
 ## Three ways to use PMD Converter
 
-1. **CLI** — `pmd-converter` (or `pmdconverter`) opens the interactive terminal toolbox. `pmd-converter convert input.pdf -o output.pmd` handles scripted conversion, with `templates`, `inspect`, `doctor`, `archive` and `word` alongside it. See [Your terminal toolbox](#your-terminal-toolbox).
+1. **CLI** — `pmd-converter` (or `pmdconverter`) opens the interactive terminal toolbox. `pmd-converter convert input.pdf -o output.pmd` handles scripted conversion, with `templates`, `inspect`, `doctor` and `word` alongside it. See [Your terminal toolbox](#your-terminal-toolbox).
 2. **Simple web UI** — run `pmd-converter web` (or `npm start` from a source checkout) to serve the local browser workspace on loopback. A source checkout without a bundled site snapshot serves the lightweight standalone converter in `public/tool/`, which includes links to [pmdconverter.app](https://pmdconverter.app/) and this GitHub repository. Release builds serve the full offline site snapshot in `public/app/`. See [Local browser workspace and Design Studio](#local-browser-workspace-and-design-studio).
 3. **Reusable module** — install the package locally and import `pmd-converter` in browser apps or `pmd-converter/node` in Node.js (`openPdfNode`, `convertImageNode`, `inspectPmd`). Low-level binary/geometry subpaths and the native Python package in `python/` are included. See [JavaScript APIs](#javascript-apis).
 
@@ -12,7 +26,7 @@ A local PageMaker 7 toolbox: a color terminal dashboard, PDF/image conversion, b
 
 ## Install with visible progress
 
-Install Node.js **24.22.3 or newer**, npm, and Git first. Internet is needed for the first installation. **The installed CLI, JavaScript API, local web app and local Design Studio work offline.** The hosted PWA separately verifies its online engine before conversion/export.
+Install Node.js **24.22.3 or newer**, npm, and Git first. Internet is needed for the first installation. **The installed CLI, native Python API and locally served browser workspace can convert without an internet connection after installation.** The JavaScript browser API can run offline when its application and engine assets are available locally. The hosted PWA separately verifies its online engine before conversion/export.
 
 macOS / Linux:
 
@@ -52,10 +66,10 @@ Or run `install.cmd` inside a checkout. The PowerShell installer shows its actua
 
 ## Install a release asset
 
-Download `pmd-converter-1.4.0.tgz` from [Releases](https://github.com/gulshanhex/pmdconverter/releases/tag/v1.4.0), open a terminal in its download folder, then run each command separately:
+Download `pmd-converter-1.4.1.tgz` from [Releases](https://github.com/gulshanhex/pmdconverter/releases), open a terminal in its download folder, then run each command separately:
 
 ```sh
-npm install --global ./pmd-converter-1.4.0.tgz --foreground-scripts
+npm install --global ./pmd-converter-1.4.1.tgz --foreground-scripts
 pmdconverter doctor
 pmd-converter studio
 ```
@@ -81,7 +95,7 @@ Run `pmd-converter` or `pmdconverter` for the same arrow-key dashboard. Both com
 | Open local Design Studio | `pmd-converter studio` |
 | Installation checks | `pmd-converter doctor` |
 
-The original `pmd-converter input.png --output output.pmd` syntax still works. Use `--dpi auto` or `24..300`, `--quality 1..100`, `--preset a4-portrait`, and `--placement margins|uniform|full|template`. Existing output files need `--force` to replace. `--json` returns one final machine-readable result and uses a nonzero exit code on failure.
+The original `pmd-converter input.png --output output.pmd` syntax still works. Use `--dpi auto` or `24..300`, `--quality 1..100`, `--preset a4-portrait` (image input only), and `--placement margins|uniform|full|template`. Existing output files need `--force` to replace. `--json` returns one final machine-readable result and uses a nonzero exit code on failure.
 
 Encrypted PDFs: use the dashboard’s masked password prompt, or set `PMD_PASSWORD` in your process environment. Passwords are not put in command-line arguments. A multi-page PDF needs ZIP output or an output folder; each page produces a separate PMD.
 
@@ -104,19 +118,21 @@ pmd-converter web
 pmd-converter studio --port 4178 --no-open
 ```
 
-Open the printed `http://127.0.0.1:PORT/` URL; Studio lives at `/pmd-design-studio/`. Keep the terminal running. There is no Astro build or Python server required on the installed machine. The server listens on loopback only and does not accept document uploads. `--no-open` is useful over SSH and in Termux.
+Open the printed `http://127.0.0.1:PORT/` URL; The launcher opens the Studio route automatically; use the displayed URL if your browser does not open. Keep the terminal running. There is no Astro build or Python server required on the installed machine. The server listens on loopback only and does not accept document uploads. `--no-open` is useful over SSH and in Termux.
 
-![The local browser workspace](docs/screenshots/local-web.png)
+![The installed browser workspace with six tools](docs/screenshots/local-web.png)
+
+See the [numbered installed browser tutorial](docs/tutorials/local-web.md) for PDF/image/Word conversions, separate blank and Editorial templates, actual phone/desktop Studio controls and right-click/touch Quick actions.
 
 The release contains a built snapshot of the [site repository](https://github.com/gulshanhex/pmdconverter-site). Its installed runtime skips the hosted online verification and service worker. Drafts autosave in IndexedDB for that browser, host and port. Keep the same port to return to drafts; use **Download project backup** to transfer projects between origins or devices.
 
-Design Studio supports ten publication categories, independent pages/sides, text, imported images, shapes, numeric positioning, dragging/resizing, layer order, undo/redo, guides and preview. A two-sided visiting card exports `front.pmd` and `back.pmd` in a ZIP. **The Studio draft keeps editable elements; every exported PMD page contains one image.** The gallery ships 50 original editable starter designs across ten categories, separate from the 22 blank presets. Lock/hide layers, duplicate pages and use the phone panel controls. Replace sample copy before printing.
+Design Studio supports ten publication categories, independent pages/sides, text, imported images, shapes, numeric positioning, dragging/resizing, layer order, undo/redo, guides and preview. A two-sided visiting card exports `front.pmd` and `back.pmd` in a ZIP. **The Studio draft keeps editable elements; every exported PMD page contains one image.** The gallery includes 50 publication families and 100 editable editions across ten categories, including Editorial-purpose layouts; these are separate from the 22 blank native PMD presets. Lock/hide layers, duplicate pages and use the phone panel controls. Replace sample copy before printing. For current feature-by-feature instructions, use the [desktop Studio tutorial](https://pmdconverter.app/tutorials/design-studio-desktop/), [phone Studio tutorial](https://pmdconverter.app/tutorials/design-studio-phone/), [photo crop](https://pmdconverter.app/tutorials/design-studio-photo-crop/), [editing and arranging](https://pmdconverter.app/tutorials/design-studio-edit-and-arrange/) and [saving/exporting](https://pmdconverter.app/tutorials/design-studio-save-and-export/). The `public/app` bundle is a snapshot, so its version may differ from the continuously deployed official site.
 
 The small HTML/CSS/JS converter under `public/tool/` is retained as a fallback for source development and links to the official site and GitHub repository. The older `web/` entry point remains available for compatibility; the supported launcher is `pmd-converter web`.
 
 ## JavaScript APIs
 
-In your application folder, install the release tarball locally with `npm install /path/to/pmd-converter-1.4.0.tgz`, or install the versioned GitHub package. A global installation provides terminal commands; local installation lets normal package imports resolve in your project.
+In your application folder, install the release tarball locally with `npm install /path/to/pmd-converter-1.4.1.tgz`, or install the versioned GitHub package. A global installation provides terminal commands; local installation lets normal package imports resolve in your project.
 
 Browser (serve the bundled `public/assets/pdfjs/` and `public/assets/templates/` on the same origin):
 
@@ -147,6 +163,8 @@ try {
 }
 ```
 
+See the [complete JavaScript integration tutorial](docs/tutorials/javascript.md) for file inputs, page selections, custom options and failure handling.
+
 The browser and Node APIs share rendering/export logic and the binary writer. Node uses PDF.js’s legacy build and native canvas; image decoding applies EXIF orientation before choosing the page geometry. No API call performs hosted online verification.
 
 ## Python and Termux
@@ -175,13 +193,15 @@ The checked-in local app is generated from the companion site. To refresh it aft
 npm run bundle:web -- ../pmdconverter-site/dist
 ```
 
-See [architecture](docs/architecture.md), [installation troubleshooting](docs/installation.md), and [verification / changed-file map](docs/verification.md). Tests validate rendered output and PMD container geometry; the project owner has also manually confirmed that generated PMD files and all shipped blank templates open natively in Adobe PageMaker 7.
+See [CLI tutorial](docs/tutorials/cli.md), [JavaScript tutorial](docs/tutorials/javascript.md), [architecture](docs/architecture.md), [installation troubleshooting](docs/installation.md), and [verification / changed-file map](docs/verification.md). Tests validate rendered output and PMD container geometry; the project owner has also manually confirmed that generated PMD files and all shipped blank templates open natively in Adobe PageMaker 7.
 
 MIT. Bundled assets and native dependencies retain their own licenses; see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## Current interface captures
 
 ![Current PDF web workspace](docs/screenshots/site-home.png)
+
+Numbered screenshots and matching feature explanations for every installed tool are in the [local browser walkthrough](docs/tutorials/local-web.md).
 
 ![Image converter](docs/screenshots/image-tool.png)
 
@@ -194,3 +214,5 @@ Web/Studio images are actual interface captures using synthetic sample content. 
 Choose **Word → PMD (DOC / DOCX)** in the CLI toolbox or run `pmd-converter word` to open the bundled local Word browser tool.
 
 ![Actual Word converter launcher](docs/screenshots/cli-word.png)
+
+See the [CLI tutorial](docs/tutorials/cli.md) for the current command walkthrough and verification screenshots. The [official tool guides](https://pmdconverter.app/tutorials/) illustrate hosted browser controls; the local packaged snapshot has the same supported workflows with its installed/offline runtime marker.

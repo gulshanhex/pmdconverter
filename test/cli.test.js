@@ -31,7 +31,7 @@ test('Word command serves the bundled local DOC/DOCX tool', { timeout: 15000 }, 
     let output = '';
     child.stdout.on('data', chunk => {
       output += chunk;
-      const match = output.match(/http:\/\/127\.0\.0\.1:\d+\/word-to-pmd-converter\//);
+      const match = output.match(/http:\/\/127\.0\.0\.1:\d+\/word-doc-and-docx-to-pagemaker-7-pmd-converter\//);
       if (match) resolve(match[0]);
     });
     child.on('error', reject);
@@ -42,4 +42,25 @@ test('Word command serves the bundled local DOC/DOCX tool', { timeout: 15000 }, 
   const html = await response.text();
   assert.match(html, /Word to PMD Converter/i);
   assert.match(html, /pmd-runtime[^>]+installed/);
+});
+
+test('Studio launcher resolves to the real installed editor, including the former launcher URL', { timeout: 15000 }, async (t) => {
+  const child = spawn(process.execPath, [cli, 'studio', '--no-open', '--port', '0'], { stdio: ['ignore', 'pipe', 'pipe'] });
+  t.after(() => child.kill('SIGTERM'));
+  const url = await new Promise((resolve, reject) => {
+    let output = '';
+    child.stdout.on('data', chunk => {
+      output += chunk;
+      const match = output.match(/http:\/\/127\.0\.0\.1:\d+\/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser\//);
+      if (match) resolve(match[0]);
+    });
+    child.on('error', reject);
+    child.on('exit', code => { if (code) reject(new Error(`Studio launcher exited ${code}`)); });
+  });
+  const r = await fetch(url);
+  assert.equal(r.status, 200);
+  assert.match(await r.text(), /id="studio-create"/);
+  const old = await fetch(new URL('/pmd-design-studio/', url), { redirect: 'manual' });
+  assert.equal(old.status, 302);
+  assert.equal(new URL(old.headers.get('location'), url).href, url);
 });

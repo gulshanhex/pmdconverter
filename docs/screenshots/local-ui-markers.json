@@ -1,0 +1,47 @@
+{
+  "local-web.png": [
+    "PDF to PMD",
+    "Image to PMD",
+    "Word to PMD",
+    "Create new Design Studio layout",
+    "Browse native blank PMD presets",
+    "Browse editable Editorial layouts"
+  ],
+  "site-home.png": [
+    "Select pages",
+    "Inspect rendered page",
+    "Choose placement"
+  ],
+  "image-tool.png": [
+    "Target sheet",
+    "Image placement",
+    "Rendered artwork preview"
+  ],
+  "word-tool.png": [
+    "Select pages",
+    "Inspect rendered page",
+    "Choose placement"
+  ],
+  "studio-desktop.png": [
+    "Insert text",
+    "Quick actions",
+    "Pages and layers",
+    "Selected text font",
+    "Export PMD"
+  ],
+  "studio-quick-actions.png": [
+    "Close contextual menu",
+    "Available actions for selected layer"
+  ],
+  "studio-mobile.png": [
+    "Canvas",
+    "Pages & layers",
+    "Properties",
+    "Quick actions",
+    "Export PMD"
+  ],
+  "studio-phone-quick-actions.png": [
+    "Close contextual menu",
+    "Available actions for current selection"
+  ]
+}
