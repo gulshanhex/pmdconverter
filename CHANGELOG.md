@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.2 — 2026-12-22
+
+- Bundle unified responsive recovery UI, shared menu icons, converter backgrounds, 3D WebP cards and updated browser documentation; native Node/Python APIs remain unchanged.
+
+
 ## 1.5.1 — 2026-12-22
 
 - Bundle the verified v1.5.1 browser workspace: six independent legacy recovery tools and automatic same-origin file handoffs. Native Node and Python APIs remain unchanged.
