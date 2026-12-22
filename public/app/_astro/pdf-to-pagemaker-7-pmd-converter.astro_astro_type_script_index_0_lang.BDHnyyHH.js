@@ -1,0 +1,1 @@
+import{t as e}from"./controller.DrTnxxT3.js";e();

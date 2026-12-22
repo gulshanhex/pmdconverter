@@ -1,1 +1,0 @@
-import{t as e}from"./controller.C6wdt9YP.js";e();

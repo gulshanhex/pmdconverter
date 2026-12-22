@@ -1,0 +1,25 @@
+import{c as e}from"./geometry.Rdsc1sWb.js";var t=new Map(Object.entries(JSON.parse(`{
+  "11906,16838": "01-blank-a4-portrait.pmd",
+  "16838,23811": "02-blank-a3-portrait.pmd",
+  "8391,11906": "03-blank-a5-portrait.pmd",
+  "15840,24480": "04-blank-tabloid.pmd",
+  "12240,15840": "05-blank-letter-portrait.pmd",
+  "12240,20160": "06-blank-legal-portrait.pmd",
+  "9978,14173": "07-blank-b5.pmd",
+  "9808,13663": "08-blank-custom-173x241mm.pmd",
+  "10000,6700": "26-blank-browser-small-500x335.pmd",
+  "12000,9000": "27-blank-browser-large-600x450.pmd",
+  "12800,9600": "28-blank-640x480.pmd",
+  "16000,12000": "29-blank-svga-slide-800x600.pmd",
+  "20480,15360": "30-blank-1024x768.pmd",
+  "12960,9720": "31-blank-ntsc-video-648x486.pmd",
+  "15360,11520": "32-blank-pal-video-768x576.pmd",
+  "12060,15660": "33-blank-magazine.pmd",
+  "11700,15660": "34-blank-magazine-narrow.pmd",
+  "12960,15660": "35-blank-magazine-wide.pmd",
+  "14400,17280": "36-blank-magazine-broad.pmd",
+  "6800,6840": "37-blank-compact-disc.pmd",
+  "7920,12240": "38-blank-letterhalf.pmd",
+  "10080,12240": "39-blank-legalhalf.pmd"
+}
+`)).map(([e,t])=>[t,e.split(`,`).map(Number)])),n=e.map(e=>{let[n,r]=t.get(e.file);return{...e,w:n,h:r}}),r={print:{title:`Print & Paper`,badge:`Print`,headerIcon:`md3-print`,cardIcon:`md3-doc`,infoKey:`cat-print`,desc:`Standard office documents, legal formats, posters, and print-shop paper sizes.`},magazine:{title:`Magazine & Disc`,badge:`Magazine`,headerIcon:`md3-book`,cardIcon:`md3-book`,infoKey:`cat-magazine`,desc:`Publication trim layouts and compact disc booklet inserts.`},screen:{title:`Screen & Video`,badge:`Screen`,headerIcon:`md3-tv`,cardIcon:`md3-tv`,infoKey:`cat-screen`,desc:`Web mockups, presentation slides, and broadcast NTSC/PAL video frames.`}},i={"01-blank-a4-portrait.pmd":`Standard international office letters, invoices, books, and PDF forms (210 × 297 mm).`,"02-blank-a3-portrait.pmd":`Large posters, technical charts, wall planners, and folded brochures (297 × 420 mm).`,"03-blank-a5-portrait.pmd":`Pocket flyers, small booklets, greeting cards, and compact manuals (148 × 210 mm).`,"04-blank-tabloid.pmd":`North American 11 × 17 in ledger sheets, newsletters, and broadside layouts.`,"05-blank-letter-portrait.pmd":`Standard US & Canadian business correspondence, reports, and resumes (8.5 × 11 in).`,"06-blank-legal-portrait.pmd":`Contracts, deeds, and legal filings requiring extra vertical space (8.5 × 14 in).`,"07-blank-b5.pmd":`Books, academic journals, and technical manuals (176 × 250 mm).`,"08-blank-custom-173x241mm.pmd":`PageMaker custom regional trim sheet preset (173 × 241 mm) used for specialty workbooks and trade paperbacks.`,"38-blank-letterhalf.pmd":`Half-letter statements, invitations, and compact program booklets (5.5 × 8.5 in).`,"39-blank-legalhalf.pmd":`Half-legal receipts, ledgers, and tall slim brochures (7 × 8.5 in).`,"33-blank-magazine.pmd":`Standard retail magazine and catalog page trim (8.375 × 10.875 in).`,"34-blank-magazine-narrow.pmd":`Compact narrow editorial column layout (8.125 × 10.875 in).`,"35-blank-magazine-wide.pmd":`Wide editorial spread with extra outer margin breathing room (9 × 10.875 in).`,"36-blank-magazine-broad.pmd":`Oversized art book and tabloid-style magazine spread (10 × 12 in).`,"37-blank-compact-disc.pmd":`Square CD/DVD front booklet and tray insert (120 × 120.7 mm).`,"26-blank-browser-small-500x335.pmd":`Classic compact 500 × 335 px landscape web viewport wireframe.`,"27-blank-browser-large-600x450.pmd":`Landscape 600 × 450 px web card and desktop mockup canvas.`,"28-blank-640x480.pmd":`Standard 4:3 VGA presentation slide or kiosk frame (640 × 480 px).`,"29-blank-svga-slide-800x600.pmd":`Classic 800 × 600 px 4:3 SVGA presentation slide deck frame.`,"30-blank-1024x768.pmd":`High-resolution 4:3 XGA presentation and UI storyboard (1024 × 768 px).`,"31-blank-ntsc-video-648x486.pmd":`Static 4:3 NTSC broadcast screen frame (648 × 486 px) for still TV title cards, lower-thirds & video overlays—not moving video.`,"32-blank-pal-video-768x576.pmd":`Static 4:3 PAL/SECAM broadcast screen frame (768 × 576 px) for still TV graphics & overlays—not moving video.`};export{r as n,i as r,n as t};
