@@ -25,7 +25,7 @@ Allow: /
 Disallow: /*?*project=
 Disallow: /*?*verify=
 
-Sitemap: https://pmdconverter-site.joanyadams3.workers.dev/sitemap-index.xml
+Sitemap: https://pmdconverter.app/sitemap-index.xml
 
 # Crawl rules are not authentication and do not guarantee indexing or citations.
 # Human and AI-readable site guide: /llms.txt

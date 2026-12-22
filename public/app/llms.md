@@ -5,46 +5,54 @@
 The hosted web application processes documents in the browser. Each exported PMD page contains one image; PDF text is not reconstructed as editable PageMaker text. Studio drafts retain editable text, shapes, image crops, pages and sides. Studio does not open existing PMD publications. The site does not convert PMD to PDF or run the Adobe desktop app in a browser.
 
 ## Tools
-- [PDF to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/pdf-to-pagemaker-7-pmd-converter/): Select PDF pages, preview, export individual PMDs or a ZIP.
-- [Word to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/word-doc-and-docx-to-pagemaker-7-pmd-converter/): Convert DOC and DOCX locally to PDF preview, select pages and export PMDs or ZIP.
-- [Image to PMD converter](https://pmdconverter-site.joanyadams3.workers.dev/jpg-png-jpeg-image-to-pagemaker-7-pmd-converter/): Convert images into PageMaker publications.
-- [PMD Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/): Create newspaper, visiting card, ID card, brochure, flyer, poster, certificate, invitation, letterhead and newsletter layouts.
-- [22 PageMaker 7 blank templates](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/): Verified page sizes, exact twips and direct PMD downloads.
+- [PDF to PMD converter](https://pmdconverter.app/pdf-to-pagemaker-7-pmd-converter/): Select PDF pages, preview, export individual PMDs or a ZIP.
+- [Word to PMD converter](https://pmdconverter.app/word-doc-and-docx-to-pagemaker-7-pmd-converter/): Convert DOC and DOCX locally to PDF preview, select pages and export PMDs or ZIP.
+- [Image to PMD converter](https://pmdconverter.app/jpg-png-jpeg-image-to-pagemaker-7-pmd-converter/): Convert images into PageMaker publications.
+- [PMD Design Studio](https://pmdconverter.app/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/): Create newspaper, visiting card, ID card, brochure, flyer, poster, certificate, invitation, letterhead and newsletter layouts.
+- [22 PageMaker 7 blank templates](https://pmdconverter.app/pagemaker-7-blank-templates/): Verified page sizes, exact twips and direct PMD downloads.
 
 ## Tutorials
-- [Adobe PageMaker 7.0 डाउनलोड और इंस्टॉल कैसे करें? (Windows 7, 10 और 11)](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/adobe-pagemaker-7-download-install-hindi/): Adobe खाते में PageMaker 7.0 का डाउनलोड देखें, लाइसेंस वाले इंस्टॉलर से सेटअप करें और Windows 11 में ऐप न खुलने पर समस्या की जाँच करें।
-- [How to Install Fonts for Adobe PageMaker 7 on Windows](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/install-fonts-for-pagemaker-7/): Restore a missing font in an existing PageMaker publication on Windows 10 or 11, check Hindi or Telugu text, and verify the layout before you print or export.
-- [How to Install Adobe PageMaker 7.0 on Windows 7, 10 and 11](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/install-pagemaker-7-windows-10-11/): Learn how to install Adobe PageMaker 7.0 on Windows 7, 10 or 11, check official download availability and troubleshoot PageMaker not opening on Windows 11.
-- [How to Open a PMD File and Convert It to PDF in PageMaker](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/open-pagemaker-pmd-and-export-pdf/): Open an existing Adobe PageMaker .pmd publication, check linked images and fonts, and use desktop PageMaker’s PDF export when Acrobat Distiller is configured.
-- [PageMaker 7.0 Download aur Install Kaise Kare? Windows 7, 10 aur 11](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/pagemaker-download-install-kaise-kare/): Adobe account mein PageMaker 7.0 download check karo, licensed setup se install karo aur Windows 11 mein app na khule toh compatibility check karo.
-- [Phone Se PDF Ko PMD Kaise Banaye? PageMaker 7 Assignment Guide](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/phone-se-pdf-ko-pmd-kaise-banaye/): Android phone ke browser se PDF ke pages select karo, PageMaker 7 ke liye PMD download karo aur submit karne se pehle college lab mein check karo.
-- [Create and Recover a Layout in PMD Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/design-studio/): Design cards, newspapers, brochures and more with editable local drafts, automatic recovery, project backups and exact-size PageMaker exports.
-- [Install PMD Converter with Clear Setup Feedback](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/install-self-hosted-tools/): Install the terminal toolbox, packaged offline web app, Design Studio and native Python package with visible progress and verification.
-- [Convert Word to PMD: DOC and DOCX to PageMaker](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/word-to-pmd-converter/): Render DOC or DOCX locally, inspect pages and export PageMaker 7 PMD files or a ZIP, including Hindi text, tables and embedded images.
-- [Use the PMD Converter Terminal Toolbox](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/pmd-converter-terminal-cli/): Install with visible progress, use the color dashboard, convert PDF pages and images, export templates, and launch the offline web app or Design Studio.
-- [Use PMD Converter as a JavaScript Module in Your Own App](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/javascript-pmd-converter-module/): Install and integrate pmd-converter as an open-source MIT-licensed ES module in browser or Node.js applications, or use low-level OLE2/CFB writers with custom asset paths and ZIP batching.
-- [How to Convert a PDF to .pmd and Open It in Adobe PageMaker 7](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/convert-pdf-to-pmd-and-open-in-pagemaker-7/): Convert single or multi-page PDFs into one-page PageMaker 7 (.pmd) publications in your browser, understand image-based output, and inspect guides in PageMaker 7.
-- [Export a page range from several PDFs](https://pmdconverter-site.joanyadams3.workers.dev/tutorials/export-selected-pages/): Select pages from two PDFs, keep separate ranges for each file and download the successful PageMaker publications together as a ZIP.
+- [How to Use PMD Design Studio on a Desktop or Laptop](https://pmdconverter.app/tutorials/design-studio-desktop/): Create an editable PageMaker-style layout with the Studio desktop canvas, layers, Properties, keyboard controls, print preview and PMD export.
+- [Edit Text, Colors, Shapes and Layers in PMD Design Studio](https://pmdconverter.app/tutorials/design-studio-edit-and-arrange/): Change text and colors, position and arrange multiple objects, and distribute layers in an editable Studio draft on phone and desktop.
+- [How to Use PMD Design Studio on a Phone](https://pmdconverter.app/tutorials/design-studio-phone/): Create a PageMaker layout on your phone using Studio’s mobile canvas, tool strip, workspace panels, text editing, local backup and PMD export.
+- [How to Add and Crop a Photo in PMD Design Studio](https://pmdconverter.app/tutorials/design-studio-photo-crop/): Add a photo to a Studio layout, preview the crop, adjust percentages or drag the crop area, and apply or cancel without changing the original image.
+- [Save, Back Up, Preview and Export a PMD Studio Layout](https://pmdconverter.app/tutorials/design-studio-save-and-export/): Keep an editable Studio draft, move it with a project backup, verify dimensions in print preview and download PageMaker 7 PMD pages safely.
+- [Convert JPG, PNG or SVG to PageMaker 7 PMD on Phone and Desktop](https://pmdconverter.app/tutorials/image-to-pagemaker-7-pmd/): Try a sample image, choose PageMaker page size, review placement and download individual image-based PMD files or a ZIP on phone and desktop.
+- [Kruti Dev, DevLys vs Unicode Mangal: Fix Hindi Font Boxes in PageMaker 7](https://pmdconverter.app/tutorials/kruti-dev-devlys-unicode-mangal-pagemaker-font-fix/): Diagnose missing Hindi glyphs, legacy Kruti Dev or DevLys text encoding, and Unicode Mangal rendering in PageMaker 7; use a verified PDF or Word fallback if needed.
+- [Adobe PageMaker 7.0 डाउनलोड और इंस्टॉल कैसे करें? (Windows 7, 10 और 11)](https://pmdconverter.app/tutorials/adobe-pagemaker-7-download-install-hindi/): Adobe खाते में PageMaker 7.0 का डाउनलोड देखें, लाइसेंस वाले इंस्टॉलर से सेटअप करें और Windows 11 में ऐप न खुलने पर समस्या की जाँच करें।
+- [How to Install Fonts for Adobe PageMaker 7 on Windows](https://pmdconverter.app/tutorials/install-fonts-for-pagemaker-7/): Restore a missing font in an existing PageMaker publication on Windows 10 or 11, check Hindi or Telugu text, and verify the layout before you print or export.
+- [How to Install Adobe PageMaker 7.0 on Windows 7, 10 and 11](https://pmdconverter.app/tutorials/install-pagemaker-7-windows-10-11/): Learn how to install Adobe PageMaker 7.0 on Windows 7, 10 or 11, check official download availability and troubleshoot PageMaker not opening on Windows 11.
+- [How to Open a PMD File and Convert It to PDF in PageMaker](https://pmdconverter.app/tutorials/open-pagemaker-pmd-and-export-pdf/): Open an existing Adobe PageMaker .pmd publication, check linked images and fonts, and use desktop PageMaker’s PDF export when Acrobat Distiller is configured.
+- [PageMaker 7.0 Download aur Install Kaise Kare? Windows 7, 10 aur 11](https://pmdconverter.app/tutorials/pagemaker-download-install-kaise-kare/): Adobe account mein PageMaker 7.0 download check karo, licensed setup se install karo aur Windows 11 mein app na khule toh compatibility check karo.
+- [Phone Se PDF Ko PMD Kaise Banaye? PageMaker 7 Assignment Guide](https://pmdconverter.app/tutorials/phone-se-pdf-ko-pmd-kaise-banaye/): Android phone ke browser se PDF ke pages select karo, PageMaker 7 ke liye PMD download karo aur submit karne se pehle college lab mein check karo.
+- [PMD Design Studio Guide: Start, Edit, Save and Export](https://pmdconverter.app/tutorials/design-studio/): Choose the right Design Studio guide for phone or desktop, start from a blank page or editable publication, and keep your layout editable in a local draft.
+- [Install PMD Converter with Clear Setup Feedback](https://pmdconverter.app/tutorials/install-self-hosted-tools/): Install the terminal toolbox, packaged offline web app, Design Studio and native Python package with visible progress and verification.
+- [Convert Word to PMD: DOC and DOCX to PageMaker](https://pmdconverter.app/tutorials/word-to-pmd-converter/): Render DOC or DOCX locally, inspect pages and export PageMaker 7 PMD files or a ZIP, including Hindi text, tables and embedded images.
+- [Use the PMD Converter Terminal Toolbox](https://pmdconverter.app/tutorials/pmd-converter-terminal-cli/): Install with visible progress, use the color dashboard, convert PDF pages and images, export templates, and launch the offline web app or Design Studio.
+- [Use PMD Converter as a JavaScript Module in Your Own App](https://pmdconverter.app/tutorials/javascript-pmd-converter-module/): Install and integrate pmd-converter as an open-source MIT-licensed ES module in browser or Node.js applications, or use low-level OLE2/CFB writers with custom asset paths and ZIP batching.
+- [How to Convert a PDF to .pmd and Open It in Adobe PageMaker 7](https://pmdconverter.app/tutorials/convert-pdf-to-pmd-and-open-in-pagemaker-7/): Convert single or multi-page PDFs into one-page PageMaker 7 (.pmd) publications in your browser, understand image-based output, and inspect guides in PageMaker 7.
+- [Export a page range from several PDFs](https://pmdconverter.app/tutorials/export-selected-pages/): Select pages from two PDFs, keep separate ranges for each file and download the successful PageMaker publications together as a ZIP.
 
 ## Guides
-- [Can You Use Adobe PageMaker Online? Desktop PageMaker vs. Design Studio](https://pmdconverter-site.joanyadams3.workers.dev/blog/adobe-pagemaker-online-vs-design-studio/): Choose between Adobe PageMaker on the desktop and an online layout tool. Learn which can open an existing PMD, make a new design, or preserve editable work.
-- [PageMaker 7.0 APK for Android? Phone Par Kya Kar Sakte Ho](https://pmdconverter-site.joanyadams3.workers.dev/blog/pagemaker-android-apk-ya-browser/): Adobe PageMaker 7.0 ka Windows installer Android par nahi chalta. Samjho phone se naya PMD kaise bana sakte ho aur purani PMD ke liye desktop kab chahiye.
-- [Choosing PageMaker 7 Page Sizes, Blank Templates, and Margin Modes](https://pmdconverter-site.joanyadams3.workers.dev/blog/choosing-pagemaker-7-page-sizes-and-margins/): How to pick between Inside Margin Box, Uniform 0.5 in, and Full Page placement, handle Portrait vs Landscape PDFs, and download standalone blank .pmd templates.
-- [How PMD Converter Builds Native PageMaker 7 Files in Your Browser](https://pmdconverter-site.joanyadams3.workers.dev/blog/how-browser-local-pdf-to-pmd-works/): Inside the browser-local OLE2/CFB binary writer, twips coordinate geometry, dual JPEG + RGB TIFF embedding, and adaptive 109-sector DPI solver.
-- [What You Can Change in an Image-Based .pmd File (and What Stays Flattened)](https://pmdconverter-site.joanyadams3.workers.dev/blog/what-you-can-change-in-an-image-based-pmd/): Understand how rasterized PDF pages behave as placed graphic frames in Adobe PageMaker 7, what layout edits work smoothly, and when to edit the source PDF first.
+- [Blank Page or Editable Publication? Choose a PMD Studio Layout](https://pmdconverter.app/blog/design-studio-blank-page-vs-editable-publication/): Compare PageMaker blank page presets and editable Studio publications. Find Editorial-purpose editions and choose the right starting point for your design.
+- [Can You Use Adobe PageMaker Online? Desktop PageMaker vs. Design Studio](https://pmdconverter.app/blog/adobe-pagemaker-online-vs-design-studio/): Choose between Adobe PageMaker on the desktop and an online layout tool. Learn which can open an existing PMD, make a new design, or preserve editable work.
+- [PageMaker 7.0 APK for Android? Phone Par Kya Kar Sakte Ho](https://pmdconverter.app/blog/pagemaker-android-apk-ya-browser/): Adobe PageMaker 7.0 ka Windows installer Android par nahi chalta. Samjho phone se naya PMD kaise bana sakte ho aur purani PMD ke liye desktop kab chahiye.
+- [Choosing PageMaker 7 Page Sizes, Blank Templates, and Margin Modes](https://pmdconverter.app/blog/choosing-pagemaker-7-page-sizes-and-margins/): How to pick between Inside Margin Box, Uniform 0.5 in, and Full Page placement, handle Portrait vs Landscape PDFs, and download standalone blank .pmd templates.
+- [How PMD Converter Builds Native PageMaker 7 Files in Your Browser](https://pmdconverter.app/blog/how-browser-local-pdf-to-pmd-works/): Inside the browser-local OLE2/CFB binary writer, twips coordinate geometry, dual JPEG + RGB TIFF embedding, and adaptive 109-sector DPI solver.
+- [What You Can Change in an Image-Based .pmd File (and What Stays Flattened)](https://pmdconverter.app/blog/what-you-can-change-in-an-image-based-pmd/): Understand flattened PMD pages exported from PDF, Word, image converters and Design Studio, what can be edited in PageMaker 7, and what remains editable in the source or Studio backup.
 
 ## Privacy, storage and offline tools
 No document-upload conversion endpoint is used. Studio projects and original images autosave in IndexedDB on the current browser origin. Project backups include editable data and image assets and import as new drafts. Use backups to move from a temporary hosting domain to a permanent domain.
 The hosted PWA verifies a live same-origin endpoint before conversion/export. Installed CLI, module, local static HTML/CSS/JS workspace and local Studio work offline after installation. Native Python image/PDF conversion uses Pillow and PDFium without Node. Word conversion and the visual editor require a browser. Both pmdconverter and pmd-converter launch the terminal toolbox.
-A double-sided visiting card exports front.pmd and back.pmd at 85 × 55 mm. Each side remains editable in its Studio draft. The gallery includes 50 editable starter designs across ten categories; placeholder contact details must be replaced before printing.
+A double-sided visiting card exports front.pmd and back.pmd at 85 × 55 mm. Each side remains editable in its Studio draft. The gallery includes 50 editable publications and 100 editions across ten categories, with a separate purpose filter including Editorial. Choose an edition to open a new Studio draft; replace all sample details before printing.
 
 ## Project sources
 - [Engine, CLI and offline app](https://github.com/gulshanhex/pmdconverter)
 - [Website and Studio source](https://github.com/gulshanhex/pmdconverter-site)
-- [FAQ](https://pmdconverter-site.joanyadams3.workers.dev/faq/)
-- [Privacy](https://pmdconverter-site.joanyadams3.workers.dev/privacy/)
-- [Sitemap index](https://pmdconverter-site.joanyadams3.workers.dev/sitemap-index.xml)
-- [Full Markdown guide](https://pmdconverter-site.joanyadams3.workers.dev/llms.md)
+- [FAQ](https://pmdconverter.app/faq/)
+- [Privacy](https://pmdconverter.app/privacy/)
+- [Sitemap index](https://pmdconverter.app/sitemap-index.xml)
+- [Full Markdown guide](https://pmdconverter.app/llms.md)
 
 ## Choose the correct tool
 
@@ -87,20 +95,21 @@ PDF, image and Word tools transfer the actual selected files in all six directio
 
 ## Design Studio: build an editable layout
 
-1. Open /adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/. Choose one of 22 blank presets, Custom page size, or a starter design. The gallery contains 50 editable designs, five per category: newspaper, visiting card, ID card, brochure, flyer, poster, certificate, invitation, letterhead and newsletter. Replace all sample names/contact details before printing.
+1. Open /adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/. Choose one of 22 blank presets, Custom page size, or a starter design. The gallery contains 50 editable publications and 100 editions (two editions per publication), five publications per category: newspaper, visiting card, ID card, brochure, flyer, poster, certificate, invitation, letterhead and newsletter. Use Publication type and Purpose to filter; the homepage Editorial Templates card opens /adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/?purpose=Editorial#studio-designs with Editorial selected. Editorial is a purpose, not a separate editor. Choose an edition and Use this design to create a new editable draft, or Print PDF for the original sample print PDF. Replace all sample names/contact details before printing.
 2. Set publication type/title, width/height in mm, inches or points, and orientation. A preset or custom sheet determines actual output dimensions. For a visiting card or ID, check the finished item size separately from the reference sheet. Two-sided cards/brochures retain independent sides.
-3. Add Text, Photo, Rectangle, Ellipse or Line. Double-click a text frame or choose Edit text. Ctrl/Cmd+Enter finishes editing. Properties control position, size, rotation, opacity, fills, borders, dashed/dotted lines, crop, font, line spacing and alignment.
+3. Add Text, Photo, Rectangle, Ellipse or Line. Double-click a text frame or choose Edit text. Ctrl/Cmd+Enter finishes editing. Properties exposes the selected layer’s common text, photo and color controls first. Use Position & size for exact coordinates/rotation, Advanced typography for detailed text settings, and Stroke options for border width/style. Native color pickers or HEX inputs edit the supported layer colors, and Align to page positions one selected object at an edge or center. Select multiple in Pages & layers (or Shift-click on desktop) for contextual batch alignment, equal spacing where at least three objects fit, duplicate, reorder, lock, hide and delete. Drag a selected object to move the selection together; this is not persistent grouping. Page background changes the active page only; reset returns it to white.
 4. Import a local TTF/OTF font when an exact font is required. The draft and backup carry font files and original photos. A substitute system font may alter wrapping.
-5. Use the layer list to select, reorder, duplicate, lock/unlock and hide/show elements. Locked layers cannot move/edit; hidden layers do not export. Duplicate/add pages for independent layouts. Undo/redo reverse supported edits.
-6. Right-click a canvas element, layer or page tab, or tap Quick actions. Copy/cut/paste layers between pages of this draft, insert elements, reorder, adjust pages, preview/export or save an editable backup. Text inputs retain their normal browser text menu. Shift+F10 opens the canvas menu; arrows navigate; Escape/Close dismisses it.
-7. Enable Snap at 1, 5 or 10 pt for dragging/resizing; Alt bypasses it. Arrow keys nudge 1 pt, Shift moves 10 pt. Fit page and zoom up to 500% affect only the view. On phones use Canvas, Pages & layers and Properties tabs.
-8. Page setup changes existing width/height/orientation across all pages/sides. Keep element positions or scale artwork proportionally. Inspect edges: elements beyond the page are cropped on export. Undo can restore dimensions/artwork. Custom sizes survive reload and backups.
-9. Wait for Saved on this device. Drafts autosave to IndexedDB. Download an editable JSON project backup before moving devices/domains or clearing browser data. Import creates a new draft; older drafts upgrade on open. New photo/font storage also reads older Blob records.
-10. Preview, check dimensions, then export. A two-sided visiting card exports front.pmd and back.pmd at the finished size. Every PMD page contains one rendered image; individual editable layers remain in the Studio draft/backup.
+5. Select a photo and choose Crop photo (in Properties or Quick actions). Choose a source crop ratio (Original, Square, Portrait, Landscape or Freeform), drag the source selection or its handle, or adjust the percentages. Presets do not resize the existing photo frame. The separate frame preview uses the same cover-fit logic as the page renderer. Apply crop records one undoable edit, Cancel discards it, and the original image stays in the draft.
+6. Use the layer list to select, reorder, duplicate, lock/unlock and hide/show elements. Locked layers cannot move/edit; hidden layers do not export. Duplicate/add pages for independent layouts. Undo/redo reverse supported edits.
+7. Right-click a canvas element, layer or page tab, or tap Quick actions. Copy/cut/paste layers between pages of this draft, insert elements, reorder, adjust pages, preview/export or save an editable backup. Text inputs retain their normal browser text menu. Shift+F10 opens the canvas menu; arrows navigate; Escape/Close dismisses it.
+8. Enable Snap at 1, 5 or 10 pt for dragging/resizing; Alt bypasses it. Arrow keys nudge 1 pt, Shift moves 10 pt. Fit page and zoom up to 500% affect only the view. On phones the common action row keeps Undo, Redo, Preview, Export PMD and Quick actions reachable; swipe the secondary Design & page tools strip for insert, view and page controls. Use Canvas, Pages & layers and Properties workspace buttons.
+9. Page setup changes existing width/height/orientation across all pages/sides. Keep element positions or scale artwork proportionally. Inspect edges: elements beyond the page are cropped on export. Undo can restore dimensions/artwork. Custom sizes survive reload and backups.
+10. Wait for Saved on this device. Drafts autosave to IndexedDB. Download an editable JSON project backup before moving devices/domains or clearing browser data. Import creates a new draft; older drafts upgrade on open. New photo/font storage also reads older Blob records.
+11. Preview, check dimensions, then export. A two-sided visiting card exports front.pmd and back.pmd at the finished size. Every PMD page contains one rendered image; individual editable layers remain in the Studio draft/backup.
 
 ## Blank templates
 
-Open /pagemaker-7-blank-templates/. Filter Print, Magazine or Screen. Design starts a Studio draft at that size; Download saves the native blank PMD. Open a template detail page for mm, points, inches, twips and usage notes. One inch is 72 points or 1,440 twips; one point is 20 twips. Do not confuse the 22 blank presets with the 50 finished editable starter designs.
+Open /pagemaker-7-blank-templates/. Filter Print, Magazine or Screen. Design starts a Studio draft at that size; Download saves the native blank PMD. Open a template detail page for mm, points, inches, twips and usage notes. One inch is 72 points or 1,440 twips; one point is 20 twips. Do not confuse the 22 blank presets with the 50 editable publications with 100 editions.
 
 ## CLI installation and automation
 
@@ -212,6 +221,9 @@ No. robots.txt expresses crawl permissions. llms.txt/llms.md supply readable pub
 ### How do I convert a PDF to PMD online?
 Add your PDF, select the pages you want and choose Convert to PMD . Download the individual PageMaker files, or the ZIP for multiple pages. Each selected PDF page becomes a separate PMD file. Text on nonblank pages is part of the page image, not editable PageMaker text. See the PDF to PMD walkthrough for choosing margins and checking your export.
 
+### Who developed PMD Converter?
+PMD Converter is owned and developed by Gulshan Kumar (GitHub @gulshanhex) .
+
 ### What is a PageMaker 7 (.pmd) publication & how does this converter create one?
 A .pmd file is Adobe PageMaker 7’s native page layout publication format, built here directly inside your browser. Local PDF engine: When you choose a PDF, bundled PDF.js modules, WASM decoders, standard fonts, CMap tables, and ICC profiles load from the same origin to open your PDF without any server upload. Pure browser writer: Selected pages render to HTML canvas and assemble into a Microsoft OLE2/CFB .pmd container in browser memory. Generated structure (native opening confirmed by PageMaker 7 testing): Exported publications include valid setup geometry, pink/blue guides, DPI-tagged JPEG data, and RGB TIFF previews.
 
@@ -225,7 +237,7 @@ Nonblank converted PDF pages are placed inside PageMaker 7 as an embedded raster
 A twip ("twentieth of a point") is PageMaker 7’s internal coordinate unit used for every page edge and guide box. Exact conversion: 1 point = 20 twips and 1 inch = 1,440 twips (for example, A4 Portrait is 11,906 × 16,838 twips ). Hard format limit: PageMaker 7 stores coordinates as signed 16-bit integers, capping page bounds at 32,767 × 65,534 twips ( 22.75 × 45.51 in ). Automatic protection: Keep Auto-fit oversized pages checked to proportionally scale huge posters or CAD sheets cleanly inside valid PMD limits.
 
 ### What are OLE2 / CFB Binary Stream and Uncompressed RGB TIFF + JFIF?
-These are the internal storage layers written by the converter to represent a PageMaker publication. Generated files and all bundled templates have been tested and confirmed to open natively in Adobe PageMaker 7. OLE2 / CFB container: PageMaker 7 files use Microsoft’s Compound File Binary structure organized into 512-byte sectors (this writer enforces up to 109 FAT sectors, ~6.75 MB capacity). JFIF JPEG image stream: Stores the compressed page artwork along with physical DPI tags in its APP0 header. Uncompressed RGB TIFF preview: Paired alongside the JPEG so PageMaker draws clean screen previews and print geometry without missing-link prompts.
+Simply put, the converter puts a picture of your page into a PageMaker-compatible file. These are the internal formats used to store the picture and its preview. Generated files and all bundled templates have been tested and confirmed to open natively in Adobe PageMaker 7. OLE2 / CFB container: PageMaker 7 files use Microsoft’s Compound File Binary structure organized into 512-byte sectors (this writer enforces up to 109 FAT sectors, ~6.75 MB capacity). JFIF JPEG image stream: Stores the compressed page artwork along with physical DPI tags in its APP0 header. Uncompressed RGB TIFF preview: Paired alongside the JPEG so PageMaker draws clean screen previews and print geometry without missing-link prompts.
 
 ### Which quick preset, placement mode, and resolution should a beginner pick?
 Stay on the default PageMaker Margins preset for most everyday documents and handouts. PageMaker Margins (Default): Fits your PDF content neatly inside PageMaker’s pink/blue margin box at Auto Best Fit DPI (up to 300) and 92% JPEG quality. Uniform 0.5 in Margins: Adds an equal half-inch blank border around all four edges. Full Page (No Margins): Edge-to-edge borderless fit for pre-margined artwork, slides, or bleed layouts. Compact File / Max Safe Sharpness: Pick Compact (96 DPI / 82%) for smaller files, or Max Safe (96% quality) for dense detail.
@@ -252,7 +264,7 @@ Use Auto Best Fit DPI with 92% JPEG quality so small pages hit up to 300 DPI and
 Each exported .pmd synchronizes page orientation, paper bounds, and PageMaker’s pink/blue margin rectangle automatically. Orientation detection: Sets PageMaker’s setup flag to Tall (Portrait) when height ≥ width, or Wide (Landscape) when width > height. Margin guide sync: Writes matching margin coordinates into setup and master spread records so pink/blue lines frame your actual page size. Inside Margin Box alignment: Places your page artwork strictly inside the margin box with zero aspect-ratio distortion.
 
 ### How does the Adaptive 300 DPI Solver prevent 6.75 MB overflow errors?
-It calculates safe pixel headroom first and steps down resolution or JPEG quality only if a dense page exceeds the 109-sector limit. Stream capacity limit: This implementation enforces fatCount ≤ 109 (~6.75 MB total payload for RGB TIFF preview + JFIF JPEG stream). Area-based start DPI: Caps initial pixel count safely below ~2.18M pixels so uncompressed RGB TIFF fits reliably. Multi-pass retry: Automatically steps across up to 6 resolution/quality passes for extra-dense pages.
+In plain language, the converter automatically chooses the sharpest safe resolution and reduces it if necessary so the PageMaker file does not exceed its size limit. The technical process calculates safe pixel headroom and retries with lower resolution or JPEG quality. Stream capacity limit: This implementation enforces fatCount ≤ 109 (~6.75 MB total payload for RGB TIFF preview + JFIF JPEG stream). Area-based start DPI: Caps initial pixel count safely below ~2.18M pixels so uncompressed RGB TIFF fits reliably. Multi-pass retry: Automatically steps across up to 6 resolution/quality passes for extra-dense pages.
 
 ### Which PageMaker versions can open these files, and how do I view guides?
 Exported publications target Adobe PageMaker 7.0 ( .pmd ) ; follow the step-by-step PageMaker 7 tutorial to verify setup and guides. How to open: Launch Adobe PageMaker 7.0 and use File → Open on any exported .pmd file. If guides don’t show: Press Ctrl+; ( View → Show Guides ) and Ctrl+0 ( Fit in Window ) to inspect the pink/blue margin box. Older PageMaker 6.5 note: PM 6.5 ( .p65 ) cannot open native PM 7 ( .pmd ) files.
@@ -271,6 +283,18 @@ Choose a page size and a publication type, then add text, shapes or images and s
 
 ### Can I open or edit an existing PageMaker file in Studio?
 No. Studio can reopen its own saved drafts and .pmd-studio.json backups. It cannot open or edit an existing .pmd. Keep your backup to edit text and shapes later; the exported PMD contains one flattened image per page.
+
+### How do I use Design Studio on a phone or desktop?
+Phone users switch between Canvas, Pages & layers and Properties and swipe the design tool strip. Wide desktop windows show the canvas and side panels together. Start with the guide for your device.
+
+### How do I crop a photo in Design Studio?
+Select a photo, open Properties and choose Crop photo. Choose a source ratio or drag the crop area, enter percentages, check the photo-frame preview, then apply or cancel. The source image stays unchanged.
+
+### Can I select and align more than one object in Design Studio?
+Yes. Use Select multiple in Pages & layers or Shift-click on desktop. With several selected layers, Properties shows batch alignment, equal spacing when there are at least three objects with enough room, and arrange actions. Selection is temporary and the layers remain independent.
+
+### How do I find Editorial-purpose Studio publications?
+Open Editorial Templates from the homepage or browse the editable publications and set Purpose to Editorial. The gallery has 50 publication families with 100 editions in total. Choose an edition and Use this design to open it as a separate draft.
 
 ### Can I practice PageMaker layouts online without installing PageMaker?
 Yes. For PageMaker online practice, start with a blank page or a Studio design and arrange text, photos and shapes in your browser. Studio is not an Adobe PageMaker emulator. Use desktop PageMaker to open the exported publication.
@@ -321,42 +345,42 @@ Open the publication in desktop PageMaker. Check its fonts and linked graphics, 
 No. PMD Converter creates new PMD files from PDF, images and supported Word files. It does not read or convert existing PMD files to PDF. Renaming a .pmd file to .pdf does not convert it.
 
 ## Template reference
-- [A4 Portrait](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/a4-portrait/): 210.0 × 297.0 mm; 11906 × 16838 twips.
-- [A3 Portrait](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/a3-portrait/): 297.0 × 420.0 mm; 16838 × 23811 twips.
-- [A5 Portrait](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/a5-portrait/): 148.0 × 210.0 mm; 8391 × 11906 twips.
-- [Tabloid](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/tabloid/): 279.4 × 431.8 mm; 15840 × 24480 twips.
-- [US Letter Portrait](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/us-letter-portrait/): 215.9 × 279.4 mm; 12240 × 15840 twips.
-- [US Legal Portrait](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/us-legal-portrait/): 215.9 × 355.6 mm; 12240 × 20160 twips.
-- [B5](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/b5/): 176.0 × 250.0 mm; 9978 × 14173 twips.
-- [Custom 173 × 241 mm](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/custom-173x241mm/): 173.0 × 241.0 mm; 9808 × 13663 twips.
-- [Letter Half](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/letter-half/): 139.7 × 215.9 mm; 7920 × 12240 twips.
-- [Legal Half](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/legal-half/): 177.8 × 215.9 mm; 10080 × 12240 twips.
-- [Magazine Standard](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/magazine-standard/): 212.7 × 276.2 mm; 12060 × 15660 twips.
-- [Magazine Narrow](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/magazine-narrow/): 206.4 × 276.2 mm; 11700 × 15660 twips.
-- [Magazine Wide](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/magazine-wide/): 228.6 × 276.2 mm; 12960 × 15660 twips.
-- [Magazine Broad](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/magazine-broad/): 254.0 × 304.8 mm; 14400 × 17280 twips.
-- [Compact Disc Insert](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/compact-disc-insert/): 119.9 × 120.6 mm; 6800 × 6840 twips.
-- [Browser Small (500×335)](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/browser-small-500x335/): 176.4 × 118.2 mm; 10000 × 6700 twips.
-- [Browser Large (600×450)](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/browser-large-600x450/): 211.7 × 158.8 mm; 12000 × 9000 twips.
-- [VGA 640 × 480](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/vga-640x480/): 225.8 × 169.3 mm; 12800 × 9600 twips.
-- [SVGA Slide 800 × 600](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/svga-slide-800x600/): 282.2 × 211.7 mm; 16000 × 12000 twips.
-- [XGA 1024 × 768](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/xga-1024x768/): 361.2 × 270.9 mm; 20480 × 15360 twips.
-- [NTSC Video 648 × 486](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/ntsc-video-648x486/): 228.6 × 171.4 mm; 12960 × 9720 twips.
-- [PAL Video 768 × 576](https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/pal-video-768x576/): 270.9 × 203.2 mm; 15360 × 11520 twips.
+- [A4 Portrait](https://pmdconverter.app/pagemaker-7-blank-templates/a4-portrait/): 210.0 × 297.0 mm; 11906 × 16838 twips.
+- [A3 Portrait](https://pmdconverter.app/pagemaker-7-blank-templates/a3-portrait/): 297.0 × 420.0 mm; 16838 × 23811 twips.
+- [A5 Portrait](https://pmdconverter.app/pagemaker-7-blank-templates/a5-portrait/): 148.0 × 210.0 mm; 8391 × 11906 twips.
+- [Tabloid](https://pmdconverter.app/pagemaker-7-blank-templates/tabloid/): 279.4 × 431.8 mm; 15840 × 24480 twips.
+- [US Letter Portrait](https://pmdconverter.app/pagemaker-7-blank-templates/us-letter-portrait/): 215.9 × 279.4 mm; 12240 × 15840 twips.
+- [US Legal Portrait](https://pmdconverter.app/pagemaker-7-blank-templates/us-legal-portrait/): 215.9 × 355.6 mm; 12240 × 20160 twips.
+- [B5](https://pmdconverter.app/pagemaker-7-blank-templates/b5/): 176.0 × 250.0 mm; 9978 × 14173 twips.
+- [Custom 173 × 241 mm](https://pmdconverter.app/pagemaker-7-blank-templates/custom-173x241mm/): 173.0 × 241.0 mm; 9808 × 13663 twips.
+- [Letter Half](https://pmdconverter.app/pagemaker-7-blank-templates/letter-half/): 139.7 × 215.9 mm; 7920 × 12240 twips.
+- [Legal Half](https://pmdconverter.app/pagemaker-7-blank-templates/legal-half/): 177.8 × 215.9 mm; 10080 × 12240 twips.
+- [Magazine Standard](https://pmdconverter.app/pagemaker-7-blank-templates/magazine-standard/): 212.7 × 276.2 mm; 12060 × 15660 twips.
+- [Magazine Narrow](https://pmdconverter.app/pagemaker-7-blank-templates/magazine-narrow/): 206.4 × 276.2 mm; 11700 × 15660 twips.
+- [Magazine Wide](https://pmdconverter.app/pagemaker-7-blank-templates/magazine-wide/): 228.6 × 276.2 mm; 12960 × 15660 twips.
+- [Magazine Broad](https://pmdconverter.app/pagemaker-7-blank-templates/magazine-broad/): 254.0 × 304.8 mm; 14400 × 17280 twips.
+- [Compact Disc Insert](https://pmdconverter.app/pagemaker-7-blank-templates/compact-disc-insert/): 119.9 × 120.6 mm; 6800 × 6840 twips.
+- [Browser Small (500×335)](https://pmdconverter.app/pagemaker-7-blank-templates/browser-small-500x335/): 176.4 × 118.2 mm; 10000 × 6700 twips.
+- [Browser Large (600×450)](https://pmdconverter.app/pagemaker-7-blank-templates/browser-large-600x450/): 211.7 × 158.8 mm; 12000 × 9000 twips.
+- [VGA 640 × 480](https://pmdconverter.app/pagemaker-7-blank-templates/vga-640x480/): 225.8 × 169.3 mm; 12800 × 9600 twips.
+- [SVGA Slide 800 × 600](https://pmdconverter.app/pagemaker-7-blank-templates/svga-slide-800x600/): 282.2 × 211.7 mm; 16000 × 12000 twips.
+- [XGA 1024 × 768](https://pmdconverter.app/pagemaker-7-blank-templates/xga-1024x768/): 361.2 × 270.9 mm; 20480 × 15360 twips.
+- [NTSC Video 648 × 486](https://pmdconverter.app/pagemaker-7-blank-templates/ntsc-video-648x486/): 228.6 × 171.4 mm; 12960 × 9720 twips.
+- [PAL Video 768 × 576](https://pmdconverter.app/pagemaker-7-blank-templates/pal-video-768x576/): 270.9 × 203.2 mm; 15360 × 11520 twips.
 
 ## Public page index
-- https://pmdconverter-site.joanyadams3.workers.dev/
-- https://pmdconverter-site.joanyadams3.workers.dev/pdf-to-pagemaker-7-pmd-converter/
-- https://pmdconverter-site.joanyadams3.workers.dev/word-doc-and-docx-to-pagemaker-7-pmd-converter/
-- https://pmdconverter-site.joanyadams3.workers.dev/jpg-png-jpeg-image-to-pagemaker-7-pmd-converter/
-- https://pmdconverter-site.joanyadams3.workers.dev/pagemaker-7-blank-templates/
-- https://pmdconverter-site.joanyadams3.workers.dev/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/
-- https://pmdconverter-site.joanyadams3.workers.dev/blog/
-- https://pmdconverter-site.joanyadams3.workers.dev/tutorials/
-- https://pmdconverter-site.joanyadams3.workers.dev/hi/
-- https://pmdconverter-site.joanyadams3.workers.dev/hinglish/
-- https://pmdconverter-site.joanyadams3.workers.dev/faq/
-- https://pmdconverter-site.joanyadams3.workers.dev/about/
-- https://pmdconverter-site.joanyadams3.workers.dev/contribute/
-- https://pmdconverter-site.joanyadams3.workers.dev/privacy/
-- https://pmdconverter-site.joanyadams3.workers.dev/terms/
+- https://pmdconverter.app/
+- https://pmdconverter.app/pdf-to-pagemaker-7-pmd-converter/
+- https://pmdconverter.app/word-doc-and-docx-to-pagemaker-7-pmd-converter/
+- https://pmdconverter.app/jpg-png-jpeg-image-to-pagemaker-7-pmd-converter/
+- https://pmdconverter.app/pagemaker-7-blank-templates/
+- https://pmdconverter.app/adobe-pagemaker-7-layout-maker-and-editor-online-in-browser/
+- https://pmdconverter.app/blog/
+- https://pmdconverter.app/tutorials/
+- https://pmdconverter.app/hi/
+- https://pmdconverter.app/hinglish/
+- https://pmdconverter.app/faq/
+- https://pmdconverter.app/about/
+- https://pmdconverter.app/contribute/
+- https://pmdconverter.app/privacy/
+- https://pmdconverter.app/terms/
