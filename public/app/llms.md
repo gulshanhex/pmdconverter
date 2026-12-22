@@ -14,6 +14,12 @@ The hosted web application processes documents in the browser. Each exported PMD
 - [PMD → PDF Converter](https://pmdconverter.app/pmd-to-pdf-converter/): Preview readable PageMaker files and export their pages as a PDF.
 - [PMD → Word Converter](https://pmdconverter.app/pmd-to-word-doc-docx-converter/): Recover page layouts as DOCX or extract readable text into Word.
 - [PMD → Image Converter](https://pmdconverter.app/pmd-to-image-jpg-png-svg-converter/): Export recovered pages to image files or download a ZIP.
+- [PM6 → PDF Converter](https://pmdconverter.app/pm6-to-pdf-converter/): PageMaker 6.0 experimental browser recovery: recover readable pages as PDF from .pm6 publications.
+- [PM6 → Word Converter](https://pmdconverter.app/pm6-to-word-doc-docx-converter/): PageMaker 6.0 experimental browser recovery: recover visual DOCX, RTF or available text from .pm6 publications.
+- [PM6 → Images Converter](https://pmdconverter.app/pm6-to-image-jpg-png-svg-converter/): PageMaker 6.0 experimental browser recovery: recover pages as images or ZIP from .pm6 publications.
+- [P65 → PDF Converter](https://pmdconverter.app/p65-to-pdf-converter/): PageMaker 6.5 experimental browser recovery: recover readable pages as PDF from .p65 publications.
+- [P65 → Word Converter](https://pmdconverter.app/p65-to-word-doc-docx-converter/): PageMaker 6.5 experimental browser recovery: recover visual DOCX, RTF or available text from .p65 publications.
+- [P65 → Images Converter](https://pmdconverter.app/p65-to-image-jpg-png-svg-converter/): PageMaker 6.5 experimental browser recovery: recover pages as images or ZIP from .p65 publications.
 - [PageMaker 6.0 (.pm6)](https://pmdconverter.app/pagemaker-6-pm6-file-converter/): Experimental recovery of readable pages from older PageMaker 6.0 files.
 - [PageMaker 6.5 (.p65)](https://pmdconverter.app/pagemaker-6-5-p65-file-converter/): Experimental recovery of readable pages from older PageMaker 6.5 files.
 
@@ -77,7 +83,7 @@ PMD means Adobe PageMaker publication, not Markdown or MikuMikuDance. This tool 
 
 ## Reverse PageMaker recovery: complete workflow
 
-1. Choose the matching tool: /pmd-to-pdf-converter/, /pmd-to-word-doc-docx-converter/, /pmd-to-image-jpg-png-svg-converter/; for legacy extensions use /pagemaker-6-pm6-file-converter/ or /pagemaker-6-5-p65-file-converter/.
+1. Choose the matching tool: /pmd-to-pdf-converter/, /pmd-to-word-doc-docx-converter/, /pmd-to-image-jpg-png-svg-converter/; for legacy extensions use /pm6-to-pdf-converter/, /pm6-to-word-doc-docx-converter/, /pm6-to-image-jpg-png-svg-converter/, /p65-to-pdf-converter/, /p65-to-word-doc-docx-converter/ or /p65-to-image-jpg-png-svg-converter/. Supported wrong-file selections warn and then transfer locally to the matching converter.
 2. Select the original publication on the device. A recognized generated PMD or blank template is decoded locally; other readable PageMaker publications use the browser WebAssembly importer.
 3. Review recovered page count, geometry, preview and limitations. Font substitution, missing linked graphics and unsupported effects can change the result.
 4. Download PDF, image-based DOCX or genuine Word-compatible RTF, or extracted-text DOCX only when native text was recovered. Binary .doc export is not supported. Image options: PNG, JPG/JPEG, SVG, WebP, BMP, TIFF/TIF; multiple image pages download in a ZIP. Higher DPI cannot restore lost detail. SVG may embed original raster artwork.
@@ -403,5 +409,11 @@ Yes, the separate recovery converter can preview readable PMD pages and export a
 - https://pmdconverter.app/pmd-to-pdf-converter/
 - https://pmdconverter.app/pmd-to-word-doc-docx-converter/
 - https://pmdconverter.app/pmd-to-image-jpg-png-svg-converter/
+- https://pmdconverter.app/pm6-to-pdf-converter/
+- https://pmdconverter.app/pm6-to-word-doc-docx-converter/
+- https://pmdconverter.app/pm6-to-image-jpg-png-svg-converter/
+- https://pmdconverter.app/p65-to-pdf-converter/
+- https://pmdconverter.app/p65-to-word-doc-docx-converter/
+- https://pmdconverter.app/p65-to-image-jpg-png-svg-converter/
 - https://pmdconverter.app/pagemaker-6-pm6-file-converter/
 - https://pmdconverter.app/pagemaker-6-5-p65-file-converter/

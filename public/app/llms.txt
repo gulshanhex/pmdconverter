@@ -14,6 +14,12 @@ The hosted web application processes documents in the browser. Each exported PMD
 - [PMD → PDF Converter](https://pmdconverter.app/pmd-to-pdf-converter/): Preview readable PageMaker files and export their pages as a PDF.
 - [PMD → Word Converter](https://pmdconverter.app/pmd-to-word-doc-docx-converter/): Recover page layouts as DOCX or extract readable text into Word.
 - [PMD → Image Converter](https://pmdconverter.app/pmd-to-image-jpg-png-svg-converter/): Export recovered pages to image files or download a ZIP.
+- [PM6 → PDF Converter](https://pmdconverter.app/pm6-to-pdf-converter/): PageMaker 6.0 experimental browser recovery: recover readable pages as PDF from .pm6 publications.
+- [PM6 → Word Converter](https://pmdconverter.app/pm6-to-word-doc-docx-converter/): PageMaker 6.0 experimental browser recovery: recover visual DOCX, RTF or available text from .pm6 publications.
+- [PM6 → Images Converter](https://pmdconverter.app/pm6-to-image-jpg-png-svg-converter/): PageMaker 6.0 experimental browser recovery: recover pages as images or ZIP from .pm6 publications.
+- [P65 → PDF Converter](https://pmdconverter.app/p65-to-pdf-converter/): PageMaker 6.5 experimental browser recovery: recover readable pages as PDF from .p65 publications.
+- [P65 → Word Converter](https://pmdconverter.app/p65-to-word-doc-docx-converter/): PageMaker 6.5 experimental browser recovery: recover visual DOCX, RTF or available text from .p65 publications.
+- [P65 → Images Converter](https://pmdconverter.app/p65-to-image-jpg-png-svg-converter/): PageMaker 6.5 experimental browser recovery: recover pages as images or ZIP from .p65 publications.
 - [PageMaker 6.0 (.pm6)](https://pmdconverter.app/pagemaker-6-pm6-file-converter/): Experimental recovery of readable pages from older PageMaker 6.0 files.
 - [PageMaker 6.5 (.p65)](https://pmdconverter.app/pagemaker-6-5-p65-file-converter/): Experimental recovery of readable pages from older PageMaker 6.5 files.
 
