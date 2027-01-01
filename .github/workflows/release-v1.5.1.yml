@@ -57,7 +57,7 @@ jobs:
           npm run check
           node scripts/verify-scheduled-content.mjs
           test "$(node -p 'require("./dist/version.json").revision')" = "$SITE_REVISION"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - name: Verify native Python mode and build distribution artifacts
